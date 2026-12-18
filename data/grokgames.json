@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-17",
+  "updated_at": "2026-12-18",
   "scoring_rubric": "screenshot_score 1-10: visual clarity, composition, how well the still shows the game, production polish. NOT gameplay quality.",
   "games": [
     {
@@ -1672,7 +1672,7 @@
       "page_url": "https://sangoku.tokyoaivisuals.club/",
       "iframe": true,
       "iframe_block_reason": null,
-      "checked_at": "2026-11-05",
+      "checked_at": "2026-12-18",
       "check_result": "working",
       "tags": [
         "cards"
@@ -2294,9 +2294,7 @@
       "comment_count": 0,
       "likes_checked": "2026-10-12",
       "tags": [
-        "mobile",
-        "sports",
-        "multiplayer"
+        "mobile"
       ],
       "checked_at": "2026-10-31",
       "check_result": "working"
@@ -2800,9 +2798,7 @@
       "remote_likes": 6799,
       "likes_source": "x",
       "tags": [
-        "mobile",
-        "sports",
-        "racing"
+        "mobile"
       ],
       "checked_at": "2026-11-05",
       "check_result": "working",
@@ -4782,7 +4778,8 @@
         }
       ],
       "tags": [
-        "screenshots"
+        "screenshots",
+        "shooter"
       ],
       "checked_at": "2026-11-01",
       "check_result": "working"
@@ -4842,7 +4839,8 @@
         }
       ],
       "tags": [
-        "screenshots"
+        "screenshots",
+        "fighting"
       ],
       "checked_at": "2026-11-01",
       "check_result": "working"
@@ -4902,7 +4900,8 @@
         }
       ],
       "tags": [
-        "screenshots"
+        "screenshots",
+        "shooter"
       ],
       "checked_at": "2026-11-01",
       "check_result": "working"
@@ -4938,7 +4937,7 @@
       "tags": [
         "soonlab"
       ],
-      "checked_at": "2026-11-05",
+      "checked_at": "2026-12-18",
       "check_result": "wrapper_only",
       "play_url_note": "SoonLab wrapper page: banners, then Play Now starts the game",
       "check_note": "Igor marked broken; loads only inside soonlab page with promo popups"
@@ -5065,7 +5064,8 @@
         }
       ],
       "tags": [
-        "screenshots"
+        "screenshots",
+        "daily"
       ],
       "checked_at": "2026-11-01",
       "check_result": "working"
@@ -5755,7 +5755,8 @@
       "screenshot_score": 4,
       "screenshot_score_notes": "screenshots: rated from 4 screenshots - LCD-handheld plinko battle royale: monochrome green peg board inside a device frame, pucks dropping, upgrade picks; cohesive retro look but tiny playfield.",
       "tags": [
-        "screenshots"
+        "screenshots",
+        "roguelite"
       ],
       "checked_at": "2026-11-01",
       "check_result": "working"
@@ -6061,7 +6062,8 @@
       "likes_source_url": "https://github.com/jonclegg/pacman-bakeoff",
       "likes_checked": "2026-10-12",
       "tags": [
-        "screenshots"
+        "screenshots",
+        "retro"
       ],
       "checked_at": "2026-11-01",
       "check_result": "working"
@@ -6415,7 +6417,8 @@
         }
       ],
       "tags": [
-        "screenshots"
+        "screenshots",
+        "shooter"
       ],
       "checked_at": "2026-10-30",
       "check_result": "working"
@@ -6799,7 +6802,8 @@
       "first_seen": "2026-09-30T04:45:00.000Z",
       "last_seen": "2026-09-30T07:51:31.000Z",
       "tags": [
-        "screenshots"
+        "screenshots",
+        "puzzle"
       ],
       "checked_at": "2026-11-01",
       "check_result": "working"
@@ -6854,7 +6858,10 @@
       "likes_source": "github_stars",
       "likes_checked": "2026-10-12",
       "tags": [
-        "screenshots"
+        "screenshots",
+        "adventure",
+        "puzzle",
+        "retro"
       ],
       "checked_at": "2026-11-01",
       "check_result": "working"
@@ -7446,7 +7453,8 @@
       "likes_source": "github_stars",
       "likes_checked": "2026-10-12",
       "tags": [
-        "screenshots"
+        "screenshots",
+        "leaderboard"
       ],
       "checked_at": "2026-11-01",
       "check_result": "working"
@@ -7640,11 +7648,12 @@
           "created_at": "2026-10-01T03:03:31Z"
         }
       ],
-      "checked_at": "2026-11-02",
-      "check_result": "working",
+      "checked_at": "2026-12-18",
+      "check_result": "broken",
       "tags": [
         "2-player"
-      ]
+      ],
+      "check_note": "play_url https://halo.omgithub.com/ now 302-redirects to the games.omgithub.com feed (?search=halo&g=halo-ce-phone); halo.lolgames.net redirects to lolgames.net the same way; repo homepage still halo.omgithub.com; no mirror found (2026-12-18)"
     },
     {
       "id": "kals-valley",
@@ -8069,7 +8078,8 @@
       ],
       "screenshot_path": "screenshots/rocket-arena-1.jpg",
       "tags": [
-        "screenshots"
+        "screenshots",
+        "sports"
       ],
       "checked_at": "2026-11-02",
       "check_result": "working"
@@ -8753,7 +8763,8 @@
       "screenshot_score": 5,
       "screenshot_score_notes": "screenshots: rated from 4 screenshots - 8-bit parody platformer: pixel lab leaders running along a sunset port with 'GPUs sold out' signs and crates, compute/energy/funding HUD; charming retro art, sparse level.",
       "tags": [
-        "screenshots"
+        "screenshots",
+        "platformer"
       ],
       "checked_at": "2026-11-02",
       "check_result": "working"
@@ -8816,7 +8827,8 @@
       "screenshot_score": 6,
       "screenshot_score_notes": "screenshots: rated from 4 screenshots - cute first-person blaster: blue toy gun popping goofy round Grinnies in a pastel garden with trees and signs; bright, toy-like, simple.",
       "tags": [
-        "screenshots"
+        "screenshots",
+        "shooter"
       ],
       "checked_at": "2026-11-02",
       "check_result": "working"
@@ -9438,7 +9450,10 @@
       "screenshot_score": 5,
       "screenshot_score_notes": "multi-frame: Gold EMPIRE TYCOON: RISE OF NOVA ROMA logo and BEGIN YOUR LEGACY button over a slowly flying 3D countryside of green hills, cypress and umbrella pines, fields and a dirt road; pleasant low-poly scenery but every frame is the title screen. Rated from 5 screenshots.",
       "tags": [
-        "screenshots"
+        "screenshots",
+        "simulation",
+        "strategy",
+        "cozy"
       ],
       "checked_at": "2026-11-02",
       "check_result": "working"
@@ -9792,7 +9807,8 @@
       "screenshot_score": 4.5,
       "screenshot_score_notes": "multi-frame: Character art with the \"Sign in\" panel on every capture (2026-10-30 recheck too); gameplay is behind a login so only the landing was captured. Rated from 4 screenshots.",
       "tags": [
-        "screenshots"
+        "screenshots",
+        "rpg"
       ],
       "checked_at": "2026-10-30",
       "check_result": "needs_login"
@@ -10078,7 +10094,7 @@
       ],
       "screenshot_score": 4.0,
       "screenshot_score_notes": "Isometric snowy Devias scene with a winged hero, monsters and full hotbar is unmistakably MU Online, though textures are low-res and the HUD is cluttered. | report: Igor marked broken; page loads to LOG IN / PLAY NOW, account needed to play (2026-11-01)",
-      "checked_at": "2026-11-05",
+      "checked_at": "2026-12-18",
       "check_result": "needs_login",
       "requires_login": true,
       "tags": [
@@ -13016,10 +13032,10 @@
           "notes": "Hearthstone-like board with hero portraits, minions and a hand of cards inside a purple phone frame; recognisable, but small and framed."
         }
       ],
-      "screenshot_score": 6,
-      "screenshot_score_notes": "Hearthstone-like board with hero portraits, minions and a hand of cards inside a purple phone frame; recognisable, but small and framed.",
+      "screenshot_score": 8.3,
+      "screenshot_score_notes": "Hearthstone-like board with hero portraits, minions and a hand of cards inside a purple phone frame; recognisable, but small and framed. | admin: Igor set 8.3 on 2026-11-22 (bot score was 6)",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-11-05",
+      "checked_at": "2026-12-18",
       "check_result": "working",
       "tags": [
         "cards"
@@ -20174,7 +20190,9 @@
           "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/pfd86n6/",
           "created_at": "2026-10-12T02:04:45Z"
         }
-      ]
+      ],
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "star-fox-project-arwing",
@@ -20382,7 +20400,9 @@
           "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/pfd86n6/",
           "created_at": "2026-10-12T02:04:45Z"
         }
-      ]
+      ],
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "star-fox-2-project-arwing",
@@ -20573,7 +20593,9 @@
           "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/pfd86n6/",
           "created_at": "2026-10-12T02:04:45Z"
         }
-      ]
+      ],
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "clash-karts",
@@ -21373,7 +21395,9 @@
           "created_at": "2026-10-12T05:11:57Z"
         }
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "nightshoal",
@@ -21568,7 +21592,9 @@
       "tags": [
         "itchio"
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "stunts-hd",
@@ -21948,7 +21974,9 @@
           "created_at": "2026-10-13T00:03:32Z"
         }
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "nyc-subway-sim",
@@ -22205,7 +22233,9 @@
       "tags": [
         "itchio"
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "cave-drop",
@@ -22273,7 +22303,9 @@
       ],
       "tags": [
         "itchio"
-      ]
+      ],
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "elderwild",
@@ -22803,7 +22835,9 @@
       ],
       "tags": [
         "itchio"
-      ]
+      ],
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "monolith",
@@ -23165,7 +23199,9 @@
           "url": "https://www.reddit.com/r/SimGolf/comments/1x4fovq/simgolf_remastered_a_free_open_source_modded/pge0trs/",
           "created_at": "2026-10-13T00:53:59Z"
         }
-      ]
+      ],
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "little-prince-across-stars",
@@ -25236,7 +25272,9 @@
           "source": "reddit"
         }
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "nebula-smg",
@@ -25426,7 +25464,9 @@
           "source": "reddit"
         }
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "nhl24-pc",
@@ -25710,7 +25750,9 @@
       "likes_source_url": "https://www.reddit.com/r/decomps/comments/1x54bmy/",
       "likes_source": "reddit",
       "first_seen": "2026-10-14T01:30:00.000Z",
-      "last_seen": "2026-10-14T01:30:00.000Z"
+      "last_seen": "2026-10-14T01:30:00.000Z",
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "digimon-world-2-pc",
@@ -25774,7 +25816,9 @@
       "likes_source_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1x42oam/",
       "likes_source": "reddit",
       "first_seen": "2026-10-14T01:30:00.000Z",
-      "last_seen": "2026-10-14T01:30:00.000Z"
+      "last_seen": "2026-10-14T01:30:00.000Z",
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "gta-vi-ps1-demake",
@@ -27349,7 +27393,9 @@
       ],
       "first_seen": "2026-10-15T01:30:00.000Z",
       "last_seen": "2026-10-15T01:30:00.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-18",
+      "check_result": "working"
     },
     {
       "id": "neon-kaido",
@@ -34712,7 +34758,7 @@
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-18T16:03:00Z",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-18",
       "check_result": "working",
       "tags": [
         "mobile",
@@ -53326,7 +53372,7 @@
       "published_at": "2026-10-26T23:17:52.000Z",
       "author_note": "Poster @prodsystems_ shared it; the creator is described only as a solo developer in Korea.",
       "tags": [],
-      "checked_at": "2026-11-05",
+      "checked_at": "2026-12-18",
       "check_result": "working"
     },
     {
@@ -68397,14 +68443,285 @@
         "vibegamedev",
         "sports"
       ]
+    },
+    {
+      "id": "woolgathering",
+      "title": "Woolgathering",
+      "description": "Interactive sheep meadow: fluffy sheep wander a flower field under soft clouds and react to touch. By @imcharlsy, featured by @threejs and bookmarked by Igor.",
+      "play_url": "https://woolgathering.charlsyang.com/",
+      "source_url": "https://x.com/threejs/status/2132825012218593554",
+      "likes_source_url": "https://x.com/threejs/status/2132825012218593554",
+      "found_via": "X @threejs feature of Woolgathering by @imcharlsy (creator post https://x.com/imcharlsy/status/2132294232258023530); also in @friuns2 bookmarks",
+      "found_via_network": "x-threejs",
+      "made_with": "unknown",
+      "author": "imcharlsy",
+      "x_handle": "imcharlsy",
+      "remote_likes": 1672,
+      "likes_source": "x",
+      "comment_count": 29,
+      "likes_checked": "2026-12-18",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "threejs",
+        "cozy",
+        "simulation"
+      ],
+      "video_path": "videos/woolgathering.mp4",
+      "video_poster": "videos/woolgathering.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/threejs/status/2132825012218593554",
+      "videos": [
+        {
+          "path": "videos/woolgathering.mp4",
+          "source": "x"
+        }
+      ],
+      "video_note": "found X clip 17s, portrait 406x720 H.264 CRF28 +faststart; poster at t=3s",
+      "screenshot_path": "videos/woolgathering.jpg",
+      "screenshot_score": 7.0,
+      "screenshot_score_notes": "multi-frame: soft painterly meadow with fluffy sheep and flowers, shown on a phone held in hand; calm and charming, gentle toy-like interaction rather than a scored game. Rated from 5 frames across the creator clip.",
+      "checked_at": "2026-12-18",
+      "check_result": "working",
+      "added_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "id": "bonbon-rally",
+      "title": "Bonbon Rally (糖果拉力赛)",
+      "description": "Candy-styled kart racer with pink tracks, sweets obstacles and lap timing. lxfater recreated it with GPT-6.3 Astra in 20 minutes from @akokoi1's original Astra 6.3 candy racing game. Bookmarked by Igor.",
+      "play_url": "https://lxfater.github.io/bonbon-rally/",
+      "source_url": "https://x.com/lxfater/status/2131691205637657029",
+      "likes_source_url": "https://x.com/lxfater/status/2131691205637657029",
+      "found_via": "X @friuns2 bookmark of @lxfater post (Astra 6.3 recreation of @akokoi1 candy racer)",
+      "found_via_network": "x-bookmarks",
+      "made_with": "astra",
+      "author": "lxfater",
+      "x_handle": "lxfater",
+      "remote_likes": 395,
+      "likes_source": "x",
+      "comment_count": 33,
+      "likes_checked": "2026-12-18",
+      "platforms": [
+        "desktop"
+      ],
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "racing"
+      ],
+      "video_path": "videos/bonbon-rally.mp4",
+      "video_poster": "videos/bonbon-rally.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/lxfater/status/2131691205637657029",
+      "videos": [
+        {
+          "path": "videos/bonbon-rally.mp4",
+          "source": "x"
+        }
+      ],
+      "video_note": "found X clip 29s, 1080x720 H.264 CRF28 +faststart; poster at t=3s",
+      "screenshot_path": "videos/bonbon-rally.jpg",
+      "screenshot_score": 8.0,
+      "screenshot_score_notes": "multi-frame: bright candy world with pink karts, lollipop and cake obstacles, lap/position HUD and minimap; colourful and readable racing. Rated from 5 frames across the creator clip.",
+      "checked_at": "2026-12-18",
+      "check_result": "working",
+      "added_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "id": "storm-game",
+      "title": "Storm",
+      "description": "Multiplayer jet combat: 8v8 dogfights, 5 maps, a giant boss shared by every player, leaderboards and prestige. Browser game by @creativedash. Bookmarked by Igor.",
+      "play_url": "https://storm.game/",
+      "source_url": "https://x.com/creativedash/status/2125640833462653100",
+      "likes_source_url": "https://x.com/creativedash/status/2125640833462653100",
+      "found_via": "X @friuns2 bookmark of @creativedash post",
+      "found_via_network": "x-bookmarks",
+      "made_with": "unknown",
+      "author": "creativedash",
+      "x_handle": "creativedash",
+      "remote_likes": 4879,
+      "likes_source": "x",
+      "comment_count": 143,
+      "likes_checked": "2026-12-18",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "multiplayer",
+        "shooter"
+      ],
+      "video_path": "videos/storm-game.mp4",
+      "video_poster": "videos/storm-game.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/creativedash/status/2125640833462653100",
+      "videos": [
+        {
+          "path": "videos/storm-game.mp4",
+          "source": "x"
+        }
+      ],
+      "video_note": "found X clip 14.5s, square 720x720 H.264 CRF28 +faststart; poster at t=3s",
+      "screenshot_path": "videos/storm-game.jpg",
+      "screenshot_score": 8.2,
+      "screenshot_score_notes": "multi-frame: jets dogfighting over a neon city at dusk, canyon flight, snowy mountain run and carrier deck; flashy effects and readable HUD. Rated from 5 frames across the creator clip.",
+      "checked_at": "2026-12-18",
+      "check_result": "working",
+      "added_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "id": "gta-lisbon",
+      "title": "Sete Colinas (GTA Lisbon)",
+      "description": "1-to-1 Lisbon open-city driving game in the browser; radio stations are live streams. Work in progress by @goncalo_canhoto. Bookmarked by Igor.",
+      "play_url": "https://gtalisbon.vercel.app/",
+      "source_url": "https://x.com/goncalo_canhoto/status/2127895970377601367",
+      "likes_source_url": "https://x.com/goncalo_canhoto/status/2127895970377601367",
+      "found_via": "X @friuns2 bookmark of @goncalo_canhoto post",
+      "found_via_network": "x-bookmarks",
+      "made_with": "unknown",
+      "author": "goncalo_canhoto",
+      "x_handle": "goncalo_canhoto",
+      "remote_likes": 10497,
+      "likes_source": "x",
+      "comment_count": 289,
+      "likes_checked": "2026-12-18",
+      "platforms": [
+        "desktop"
+      ],
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "sandbox"
+      ],
+      "video_path": "videos/gta-lisbon.mp4",
+      "video_poster": "videos/gta-lisbon.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/goncalo_canhoto/status/2127895970377601367",
+      "videos": [
+        {
+          "path": "videos/gta-lisbon.mp4",
+          "source": "x"
+        }
+      ],
+      "video_note": "found X clip (4.8 min) trimmed to 30s from t=40s, 1280x720 H.264 CRF28 +faststart; poster at t=43s",
+      "screenshot_path": "videos/gta-lisbon.jpg",
+      "screenshot_score": 7.2,
+      "screenshot_score_notes": "multi-frame: third-person driving through Lisbon streets, tram lines, plazas and waterfront with simple HUD; recognisable city layout, plain textures, WIP. Rated from 5 frames across the creator clip.",
+      "checked_at": "2026-12-18",
+      "check_result": "working",
+      "added_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "id": "hollowcore",
+      "title": "Hollowcore",
+      "description": "Anime bullet-hell shooter: nine floors down, clear the lockdowns and find the lift, with procedural levels. Made with fal and Fable 5.2 by @kevin_t_ngo. Bookmarked by Igor.",
+      "play_url": "https://kevintngo.github.io/hollowcore/",
+      "source_url": "https://x.com/kevin_t_ngo/status/2129620714445844975",
+      "likes_source_url": "https://x.com/kevin_t_ngo/status/2129620714445844975",
+      "found_via": "X @friuns2 bookmark of @kevin_t_ngo post",
+      "found_via_network": "x-bookmarks",
+      "made_with": "unknown",
+      "made_with_note": "creator names fal and Fable 5.2; Fable is not an allowed made_with value",
+      "author": "kevin_t_ngo",
+      "x_handle": "kevin_t_ngo",
+      "remote_likes": 1135,
+      "likes_source": "x",
+      "comment_count": 73,
+      "likes_checked": "2026-12-18",
+      "platforms": [
+        "desktop"
+      ],
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "shooter",
+        "roguelite"
+      ],
+      "video_path": "videos/hollowcore.mp4",
+      "video_poster": "videos/hollowcore.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/kevin_t_ngo/status/2129620714445844975",
+      "videos": [
+        {
+          "path": "videos/hollowcore.mp4",
+          "source": "x"
+        }
+      ],
+      "video_note": "found X clip 40s trimmed to 30s from t=6s, square 720x720 H.264 CRF28 +faststart; poster at t=9s",
+      "screenshot_path": "videos/hollowcore.jpg",
+      "screenshot_score": 8.0,
+      "screenshot_score_notes": "multi-frame: top-down anime shooter in moody industrial rooms, dense bullet patterns, explosions and pickups with compact HUD; atmospheric and busy. Rated from 5 frames across the creator clip.",
+      "checked_at": "2026-12-18",
+      "check_result": "working",
+      "added_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "id": "formula-racer",
+      "title": "Formula Racer",
+      "description": "Formula racing game in the browser with night circuits, made with GPT-6.3 Astra and three.js by @mindblown_ai. Bookmarked by Igor.",
+      "play_url": "https://formula.mindblown.ai/",
+      "source_url": "https://x.com/mindblown_ai/status/2131832153688113499",
+      "likes_source_url": "https://x.com/mindblown_ai/status/2131832153688113499",
+      "found_via": "X @friuns2 bookmark of @mindblown_ai post",
+      "found_via_network": "x-bookmarks",
+      "made_with": "astra",
+      "author": "mindblown_ai",
+      "x_handle": "mindblown_ai",
+      "remote_likes": 2409,
+      "likes_source": "x",
+      "comment_count": 67,
+      "likes_checked": "2026-12-18",
+      "platforms": [
+        "desktop"
+      ],
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "racing"
+      ],
+      "video_path": "videos/formula-racer.mp4",
+      "video_poster": "videos/formula-racer.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/mindblown_ai/status/2131832153688113499",
+      "videos": [
+        {
+          "path": "videos/formula-racer.mp4",
+          "source": "x"
+        }
+      ],
+      "video_note": "found X clip 67s trimmed to 30s from t=8s, 1280x720 H.264 CRF28 +faststart; poster at t=11s",
+      "screenshot_path": "videos/formula-racer.jpg",
+      "screenshot_score": 8.3,
+      "screenshot_score_notes": "multi-frame: chase-cam formula car on lit night street circuits with barriers, grandstands and timing HUD; polished lighting and clear racing view. Rated from 5 frames across the creator clip.",
+      "checked_at": "2026-12-18",
+      "check_result": "working",
+      "added_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     }
   ],
   "totals": {
-    "count": 856,
+    "count": 862,
     "made_with": {
-      "unknown": 416,
+      "unknown": 420,
       "opus-5.5": 343,
-      "astra": 71,
+      "astra": 73,
       "sonnet-5.5": 12,
       "uncertain": 7,
       "gemini-4-argon": 7
