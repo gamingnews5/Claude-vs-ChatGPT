@@ -7571,6 +7571,91 @@
       "check_result": "working"
     },
     {
+      "id": "halo-ce-mobile-sol61",
+      "title": "Sol 6.1 Halo CE mobile (touch controls)",
+      "description": "Halo: Combat Evolved in the browser with mobile touch controls — Reddit post by u/friuns claiming Sol 6.1. Features splitscreen co-op and multiplayer; play https://halo.omgithub.com/ (preferred embed host; same deployment as halo.lolgames.net). Source https://github.com/OMG-Guest/Halo-Mobile. made_with uncertain (Sol 6.1 claim — not opus/sonnet/astra).",
+      "play_url": "https://halo.omgithub.com/",
+      "source_url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/",
+      "github_url": "https://github.com/OMG-Guest/Halo-Mobile",
+      "github_user": "OMG-Guest",
+      "screenshot_path": "screenshots/283-halo-ce-mobile-sol61.jpg",
+      "screenshot_score": 7.8,
+      "screenshot_score_notes": "Phone-framed Halo CE FPS gameplay from Reddit trailer; HUD and outdoor map legible; touch UI not fully shown in this still.",
+      "screenshots": [
+        {
+          "path": "screenshots/283-halo-ce-mobile-sol61.jpg",
+          "score": 7.8,
+          "notes": "Frame from Reddit v.redd.it trailer (mgibbpdpsosh1)"
+        }
+      ],
+      "found_via": "Reddit r/ChatGPT u/friuns Sol 6.1 Halo mobile touch; play preferred https://halo.omgithub.com/ (selftext had https://halo.lolgames.net/); github OMG-Guest/Halo-Mobile; video v.redd.it/mgibbpdpsosh1",
+      "found_via_network": "reddit",
+      "made_with": "uncertain",
+      "category": "fps",
+      "platforms": [
+        "mobile",
+        "desktop"
+      ],
+      "remote_likes": 127,
+      "likes_source": "reddit",
+      "published_at": "2026-09-30T16:48:13.000Z",
+      "listed_at": "2026-10-01T05:01:39.000Z",
+      "first_seen": "2026-10-01T05:01:39.000Z",
+      "last_seen": "2026-10-02T01:50:14.000Z",
+      "video_path": "videos/halo-ce-mobile-sol61.mp4",
+      "video_source": "reddit",
+      "videos": [
+        {
+          "path": "videos/halo-ce-mobile-sol61.mp4",
+          "source": "reddit"
+        }
+      ],
+      "iframe": true,
+      "comments": [
+        {
+          "author": "ImNeoJD",
+          "text": "wat",
+          "likes": 21,
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd1gjj3/",
+          "created_at": "2026-09-30T17:09:33Z"
+        },
+        {
+          "author": "miomidas",
+          "text": "not bad for a browsergame\n\nthe web game devs are getting really creative nowadays, reminds me of the early 2000's /s",
+          "likes": 7,
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd1iyvn/",
+          "created_at": "2026-09-30T17:19:35Z"
+        },
+        {
+          "author": "neoskateur",
+          "text": "But how ? When I try to setup things with chatgpt I often get Block for some 'security' reason. ",
+          "likes": 1,
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd3vepo/",
+          "created_at": "2026-09-30T23:38:34Z"
+        },
+        {
+          "author": "packet1",
+          "text": "Oh yeah?  Well have it recreate Web dude vs Sales Guy. ",
+          "likes": 1,
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd423go/",
+          "created_at": "2026-10-01T00:15:18Z"
+        },
+        {
+          "author": "Stikes",
+          "text": "Goddamn nice work",
+          "likes": 1,
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd4x2cq/",
+          "created_at": "2026-10-01T03:03:31Z"
+        }
+      ],
+      "checked_at": "2026-12-18",
+      "check_result": "broken",
+      "tags": [
+        "2-player"
+      ],
+      "check_note": "play_url https://halo.omgithub.com/ now 302-redirects to the games.omgithub.com feed (?search=halo&g=halo-ce-phone); halo.lolgames.net redirects to lolgames.net the same way; repo homepage still halo.omgithub.com; no mirror found (2026-12-18)"
+    },
+    {
       "id": "kals-valley",
       "title": "Kal's Valley",
       "description": "Solarpunk WebGL village with rideable airships; Blender assets + Kimodo anims + ElevenLabs audio. Almost entirely Claude Opus 5.5 (yajiv).",
@@ -26421,6 +26506,63 @@
       "checked_at": "2026-11-16",
       "check_result": "needs_login",
       "requires_login": true
+    },
+    {
+      "id": "the-near-future",
+      "title": "The Near Future: Incremental",
+      "description": "Incremental civilization game with an orbital view of Earth: build power, computation and materials and expand toward the stars. Made with AI by everythingSung.",
+      "play_url": "https://www.thenearfuturegame.com/",
+      "found_via": "X @everythingSung The Near Future incremental",
+      "made_with": "unknown",
+      "iframe": true,
+      "category": "strategy",
+      "platforms": [
+        "desktop"
+      ],
+      "video_path": "videos/the-near-future-30s.mp4",
+      "video_source": "recorded",
+      "videos": [
+        {
+          "path": "videos/the-near-future-30s.mp4",
+          "source": "recorded"
+        }
+      ],
+      "screenshot_path": "videos/the-near-future-30s.jpg",
+      "screenshots": [
+        {
+          "path": "videos/the-near-future.jpg",
+          "score": 5,
+          "notes": "Dashboard UI panels around a rendered Earth globe; tidy but mostly static menus. Rated from 5 frames sampled across the gameplay clip plus the poster. Multi-frame rating."
+        }
+      ],
+      "screenshot_score": 5,
+      "screenshot_score_notes": "Dashboard UI panels around a rendered Earth globe; tidy but mostly static menus. Rated from 5 frames sampled across the gameplay clip plus the poster. Multi-frame rating.",
+      "found_via_network": "x",
+      "x_handle": "everythingSung",
+      "source_url": "https://x.com/everythingSung/status/2110426815982698611",
+      "likes_source_url": "https://x.com/everythingSung/status/2110426815982698611",
+      "likes_source": "x",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2090443336750657536/nk_rQfyu_normal.jpg",
+      "remote_likes": 4,
+      "comment_count": 1,
+      "comments": [
+        {
+          "author": "LauraLoumd",
+          "text": "Hey there, using AI to accelerate silly prototype games on EverythingSings is such a joyful way to ship faster. Would love to connect! :)",
+          "likes": 0,
+          "url": "https://x.com/LauraLoumd/status/2110431183188451715",
+          "created_at": "2026-10-14T18:02:58Z"
+        }
+      ],
+      "first_seen": "2026-10-15T01:30:00.000Z",
+      "last_seen": "2026-10-15T01:30:00.000Z",
+      "published_at": "2026-10-14T17:45:37.000Z",
+      "tags": [
+        "rec"
+      ],
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-11-16",
+      "check_result": "broken"
     },
     {
       "id": "slipface",
@@ -69107,13 +69249,13 @@
     }
   ],
   "totals": {
-    "count": 866,
+    "count": 868,
     "made_with": {
-      "unknown": 419,
+      "unknown": 420,
       "opus-5.5": 344,
       "astra": 77,
       "sonnet-5.5": 12,
-      "uncertain": 6,
+      "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 1
     }
@@ -69551,152 +69693,6 @@
       "check_result": "broken",
       "removed_at": "2026-11-13",
       "removal_reason": "Hard gone: paulbarby.github.io/frontier-habitat and the repo both 404 on two consecutive checks (2026-11-11, 2026-11-13); no mirror"
-    },
-    {
-      "id": "halo-ce-mobile-sol61",
-      "title": "Sol 6.1 Halo CE mobile (touch controls)",
-      "description": "Halo: Combat Evolved in the browser with mobile touch controls — Reddit post by u/friuns claiming Sol 6.1. Features splitscreen co-op and multiplayer; play https://halo.omgithub.com/ (preferred embed host; same deployment as halo.lolgames.net). Source https://github.com/OMG-Guest/Halo-Mobile. made_with uncertain (Sol 6.1 claim — not opus/sonnet/astra).",
-      "play_url": "https://halo.omgithub.com/",
-      "source_url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/",
-      "github_url": "https://github.com/OMG-Guest/Halo-Mobile",
-      "github_user": "OMG-Guest",
-      "screenshot_path": "screenshots/283-halo-ce-mobile-sol61.jpg",
-      "screenshot_score": 7.8,
-      "screenshot_score_notes": "Phone-framed Halo CE FPS gameplay from Reddit trailer; HUD and outdoor map legible; touch UI not fully shown in this still.",
-      "screenshots": [
-        {
-          "path": "screenshots/283-halo-ce-mobile-sol61.jpg",
-          "score": 7.8,
-          "notes": "Frame from Reddit v.redd.it trailer (mgibbpdpsosh1)"
-        }
-      ],
-      "found_via": "Reddit r/ChatGPT u/friuns Sol 6.1 Halo mobile touch; play preferred https://halo.omgithub.com/ (selftext had https://halo.lolgames.net/); github OMG-Guest/Halo-Mobile; video v.redd.it/mgibbpdpsosh1",
-      "found_via_network": "reddit",
-      "made_with": "uncertain",
-      "category": "fps",
-      "platforms": [
-        "mobile",
-        "desktop"
-      ],
-      "remote_likes": 127,
-      "likes_source": "reddit",
-      "published_at": "2026-09-30T16:48:13.000Z",
-      "listed_at": "2026-10-01T05:01:39.000Z",
-      "first_seen": "2026-10-01T05:01:39.000Z",
-      "last_seen": "2026-10-02T01:50:14.000Z",
-      "video_path": "videos/halo-ce-mobile-sol61.mp4",
-      "video_source": "reddit",
-      "videos": [
-        {
-          "path": "videos/halo-ce-mobile-sol61.mp4",
-          "source": "reddit"
-        }
-      ],
-      "iframe": true,
-      "comments": [
-        {
-          "author": "ImNeoJD",
-          "text": "wat",
-          "likes": 21,
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd1gjj3/",
-          "created_at": "2026-09-30T17:09:33Z"
-        },
-        {
-          "author": "miomidas",
-          "text": "not bad for a browsergame\n\nthe web game devs are getting really creative nowadays, reminds me of the early 2000's /s",
-          "likes": 7,
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd1iyvn/",
-          "created_at": "2026-09-30T17:19:35Z"
-        },
-        {
-          "author": "neoskateur",
-          "text": "But how ? When I try to setup things with chatgpt I often get Block for some 'security' reason. ",
-          "likes": 1,
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd3vepo/",
-          "created_at": "2026-09-30T23:38:34Z"
-        },
-        {
-          "author": "packet1",
-          "text": "Oh yeah?  Well have it recreate Web dude vs Sales Guy. ",
-          "likes": 1,
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd423go/",
-          "created_at": "2026-10-01T00:15:18Z"
-        },
-        {
-          "author": "Stikes",
-          "text": "Goddamn nice work",
-          "likes": 1,
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd4x2cq/",
-          "created_at": "2026-10-01T03:03:31Z"
-        }
-      ],
-      "checked_at": "2026-12-19",
-      "check_result": "broken",
-      "tags": [
-        "2-player"
-      ],
-      "check_note": "play_url https://halo.omgithub.com/ now 302-redirects to the games.omgithub.com feed (?search=halo&g=halo-ce-phone); halo.lolgames.net redirects to lolgames.net the same way; repo homepage still halo.omgithub.com; no mirror found (2026-12-18)",
-      "reason": "broken",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "the-near-future",
-      "title": "The Near Future: Incremental",
-      "description": "Incremental civilization game with an orbital view of Earth: build power, computation and materials and expand toward the stars. Made with AI by everythingSung.",
-      "play_url": "https://www.thenearfuturegame.com/",
-      "found_via": "X @everythingSung The Near Future incremental",
-      "made_with": "unknown",
-      "iframe": true,
-      "category": "strategy",
-      "platforms": [
-        "desktop"
-      ],
-      "video_path": "videos/the-near-future-30s.mp4",
-      "video_source": "recorded",
-      "videos": [
-        {
-          "path": "videos/the-near-future-30s.mp4",
-          "source": "recorded"
-        }
-      ],
-      "screenshot_path": "videos/the-near-future-30s.jpg",
-      "screenshots": [
-        {
-          "path": "videos/the-near-future.jpg",
-          "score": 5,
-          "notes": "Dashboard UI panels around a rendered Earth globe; tidy but mostly static menus. Rated from 5 frames sampled across the gameplay clip plus the poster. Multi-frame rating."
-        }
-      ],
-      "screenshot_score": 5,
-      "screenshot_score_notes": "Dashboard UI panels around a rendered Earth globe; tidy but mostly static menus. Rated from 5 frames sampled across the gameplay clip plus the poster. Multi-frame rating.",
-      "found_via_network": "x",
-      "x_handle": "everythingSung",
-      "source_url": "https://x.com/everythingSung/status/2110426815982698611",
-      "likes_source_url": "https://x.com/everythingSung/status/2110426815982698611",
-      "likes_source": "x",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2090443336750657536/nk_rQfyu_normal.jpg",
-      "remote_likes": 4,
-      "comment_count": 1,
-      "comments": [
-        {
-          "author": "LauraLoumd",
-          "text": "Hey there, using AI to accelerate silly prototype games on EverythingSings is such a joyful way to ship faster. Would love to connect! :)",
-          "likes": 0,
-          "url": "https://x.com/LauraLoumd/status/2110431183188451715",
-          "created_at": "2026-10-14T18:02:58Z"
-        }
-      ],
-      "first_seen": "2026-10-15T01:30:00.000Z",
-      "last_seen": "2026-10-15T01:30:00.000Z",
-      "published_at": "2026-10-14T17:45:37.000Z",
-      "tags": [
-        "rec"
-      ],
-      "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-19",
-      "check_result": "broken",
-      "reason": "404",
-      "date": "2026-12-19"
     }
   ]
 }
