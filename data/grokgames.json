@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "scoring_rubric": "screenshot_score 1-10: visual clarity, composition, how well the still shows the game, production polish. NOT gameplay quality.",
   "games": [
     {
@@ -7569,91 +7569,6 @@
       "embed_url": "https://html-classic.itch.zone/html/19405252/index.html?v=1790395652",
       "checked_at": "2026-11-02",
       "check_result": "working"
-    },
-    {
-      "id": "halo-ce-mobile-sol61",
-      "title": "Sol 6.1 Halo CE mobile (touch controls)",
-      "description": "Halo: Combat Evolved in the browser with mobile touch controls — Reddit post by u/friuns claiming Sol 6.1. Features splitscreen co-op and multiplayer; play https://halo.omgithub.com/ (preferred embed host; same deployment as halo.lolgames.net). Source https://github.com/OMG-Guest/Halo-Mobile. made_with uncertain (Sol 6.1 claim — not opus/sonnet/astra).",
-      "play_url": "https://halo.omgithub.com/",
-      "source_url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/",
-      "github_url": "https://github.com/OMG-Guest/Halo-Mobile",
-      "github_user": "OMG-Guest",
-      "screenshot_path": "screenshots/283-halo-ce-mobile-sol61.jpg",
-      "screenshot_score": 7.8,
-      "screenshot_score_notes": "Phone-framed Halo CE FPS gameplay from Reddit trailer; HUD and outdoor map legible; touch UI not fully shown in this still.",
-      "screenshots": [
-        {
-          "path": "screenshots/283-halo-ce-mobile-sol61.jpg",
-          "score": 7.8,
-          "notes": "Frame from Reddit v.redd.it trailer (mgibbpdpsosh1)"
-        }
-      ],
-      "found_via": "Reddit r/ChatGPT u/friuns Sol 6.1 Halo mobile touch; play preferred https://halo.omgithub.com/ (selftext had https://halo.lolgames.net/); github OMG-Guest/Halo-Mobile; video v.redd.it/mgibbpdpsosh1",
-      "found_via_network": "reddit",
-      "made_with": "uncertain",
-      "category": "fps",
-      "platforms": [
-        "mobile",
-        "desktop"
-      ],
-      "remote_likes": 127,
-      "likes_source": "reddit",
-      "published_at": "2026-09-30T16:48:13.000Z",
-      "listed_at": "2026-10-01T05:01:39.000Z",
-      "first_seen": "2026-10-01T05:01:39.000Z",
-      "last_seen": "2026-10-02T01:50:14.000Z",
-      "video_path": "videos/halo-ce-mobile-sol61.mp4",
-      "video_source": "reddit",
-      "videos": [
-        {
-          "path": "videos/halo-ce-mobile-sol61.mp4",
-          "source": "reddit"
-        }
-      ],
-      "iframe": true,
-      "comments": [
-        {
-          "author": "ImNeoJD",
-          "text": "wat",
-          "likes": 21,
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd1gjj3/",
-          "created_at": "2026-09-30T17:09:33Z"
-        },
-        {
-          "author": "miomidas",
-          "text": "not bad for a browsergame\n\nthe web game devs are getting really creative nowadays, reminds me of the early 2000's /s",
-          "likes": 7,
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd1iyvn/",
-          "created_at": "2026-09-30T17:19:35Z"
-        },
-        {
-          "author": "neoskateur",
-          "text": "But how ? When I try to setup things with chatgpt I often get Block for some 'security' reason. ",
-          "likes": 1,
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd3vepo/",
-          "created_at": "2026-09-30T23:38:34Z"
-        },
-        {
-          "author": "packet1",
-          "text": "Oh yeah?  Well have it recreate Web dude vs Sales Guy. ",
-          "likes": 1,
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd423go/",
-          "created_at": "2026-10-01T00:15:18Z"
-        },
-        {
-          "author": "Stikes",
-          "text": "Goddamn nice work",
-          "likes": 1,
-          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd4x2cq/",
-          "created_at": "2026-10-01T03:03:31Z"
-        }
-      ],
-      "checked_at": "2026-12-18",
-      "check_result": "broken",
-      "tags": [
-        "2-player"
-      ],
-      "check_note": "play_url https://halo.omgithub.com/ now 302-redirects to the games.omgithub.com feed (?search=halo&g=halo-ce-phone); halo.lolgames.net redirects to lolgames.net the same way; repo homepage still halo.omgithub.com; no mirror found (2026-12-18)"
     },
     {
       "id": "kals-valley",
@@ -26506,63 +26421,6 @@
       "checked_at": "2026-11-16",
       "check_result": "needs_login",
       "requires_login": true
-    },
-    {
-      "id": "the-near-future",
-      "title": "The Near Future: Incremental",
-      "description": "Incremental civilization game with an orbital view of Earth: build power, computation and materials and expand toward the stars. Made with AI by everythingSung.",
-      "play_url": "https://www.thenearfuturegame.com/",
-      "found_via": "X @everythingSung The Near Future incremental",
-      "made_with": "unknown",
-      "iframe": true,
-      "category": "strategy",
-      "platforms": [
-        "desktop"
-      ],
-      "video_path": "videos/the-near-future-30s.mp4",
-      "video_source": "recorded",
-      "videos": [
-        {
-          "path": "videos/the-near-future-30s.mp4",
-          "source": "recorded"
-        }
-      ],
-      "screenshot_path": "videos/the-near-future-30s.jpg",
-      "screenshots": [
-        {
-          "path": "videos/the-near-future.jpg",
-          "score": 5,
-          "notes": "Dashboard UI panels around a rendered Earth globe; tidy but mostly static menus. Rated from 5 frames sampled across the gameplay clip plus the poster. Multi-frame rating."
-        }
-      ],
-      "screenshot_score": 5,
-      "screenshot_score_notes": "Dashboard UI panels around a rendered Earth globe; tidy but mostly static menus. Rated from 5 frames sampled across the gameplay clip plus the poster. Multi-frame rating.",
-      "found_via_network": "x",
-      "x_handle": "everythingSung",
-      "source_url": "https://x.com/everythingSung/status/2110426815982698611",
-      "likes_source_url": "https://x.com/everythingSung/status/2110426815982698611",
-      "likes_source": "x",
-      "avatar_url": "https://pbs.twimg.com/profile_images/2090443336750657536/nk_rQfyu_normal.jpg",
-      "remote_likes": 4,
-      "comment_count": 1,
-      "comments": [
-        {
-          "author": "LauraLoumd",
-          "text": "Hey there, using AI to accelerate silly prototype games on EverythingSings is such a joyful way to ship faster. Would love to connect! :)",
-          "likes": 0,
-          "url": "https://x.com/LauraLoumd/status/2110431183188451715",
-          "created_at": "2026-10-14T18:02:58Z"
-        }
-      ],
-      "first_seen": "2026-10-15T01:30:00.000Z",
-      "last_seen": "2026-10-15T01:30:00.000Z",
-      "published_at": "2026-10-14T17:45:37.000Z",
-      "tags": [
-        "rec"
-      ],
-      "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-11-16",
-      "check_result": "broken"
     },
     {
       "id": "slipface",
@@ -68714,17 +68572,550 @@
       "added_at": "2026-12-18",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18"
+    },
+    {
+      "id": "siberia-rally",
+      "title": "Siberia Rally",
+      "description": "Guest rally driving on forest dirt roads with route calls and timed stages.",
+      "play_url": "https://siberia-rally-web.genex.technology/",
+      "source_url": "https://x.com/TheAstrayDev/status/2132480732182479056",
+      "likes_source_url": "https://x.com/TheAstrayDev/status/2132480732182479056",
+      "found_via": "X @friuns2 bookmark of @TheAstrayDev",
+      "found_via_network": "x-bookmarks",
+      "made_with": "astra",
+      "author": "TheAstrayDev",
+      "x_handle": "TheAstrayDev",
+      "remote_likes": 2,
+      "likes_source": "x",
+      "comment_count": 0,
+      "comments": [],
+      "likes_checked": "2026-12-19",
+      "platforms": [
+        "desktop"
+      ],
+      "browser_playable": true,
+      "iframe": false,
+      "tags": [
+        "racing",
+        "genex"
+      ],
+      "video_path": "videos/siberia-rally.mp4",
+      "video_poster": "videos/siberia-rally.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/TheAstrayDev/status/2132480732182479056",
+      "videos": [
+        {
+          "path": "videos/siberia-rally.mp4",
+          "source": "x"
+        }
+      ],
+      "video_note": "Creator X clip starting at 10s, H.264 CRF 28, faststart",
+      "screenshot_path": "videos/siberia-rally.jpg",
+      "screenshot_score": 7.6,
+      "screenshot_score_notes": "multi-frame: Red hatchback, route calls and timer stay readable as the road moves from bright clearings into shade.",
+      "checked_at": "2026-12-19",
+      "check_result": "working",
+      "added_at": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "page_url": "https://genex.games/siberia-rally-web"
+    },
+    {
+      "id": "low-sun",
+      "title": "Low Sun 3.0",
+      "description": "Browser arcade racer with driving and crash junctions. Built with Astra 6.3 and fal.",
+      "play_url": "https://low-sun-five.vercel.app/",
+      "source_url": "https://x.com/OdinLovis/status/2132738320530919862",
+      "likes_source_url": "https://x.com/OdinLovis/status/2132738320530919862",
+      "found_via": "X @friuns2 bookmark of @OdinLovis",
+      "found_via_network": "x-bookmarks",
+      "made_with": "astra",
+      "author": "OdinLovis",
+      "x_handle": "OdinLovis",
+      "remote_likes": 459,
+      "likes_source": "x",
+      "comment_count": 41,
+      "comments": [
+        {
+          "author": "OdinLovis",
+          "text": "github.com/lovisdotio/low… fully open source ;)",
+          "url": "https://x.com/OdinLovis/status/2132740106708746320"
+        },
+        {
+          "author": "goda_sam",
+          "text": "Love the game but I don’t still understand the benefits of Fal. Am I missing something ?",
+          "url": "https://x.com/goda_sam/status/2132790297952444807"
+        },
+        {
+          "author": "OdinLovis",
+          "text": "All the 3d assets , sound , music , image , interface..",
+          "url": "https://x.com/OdinLovis/status/2132872161773961476"
+        },
+        {
+          "author": "ClipCenter101",
+          "text": "Absolutely wonderful. Can you share some of the best ways that you made it work better any tips?",
+          "url": "https://x.com/ClipCenter101/status/2132975200132313504"
+        },
+        {
+          "author": "OdinLovis",
+          "text": "you can share the full repo, will give you some tips :)",
+          "url": "https://x.com/OdinLovis/status/2132976452874514676"
+        },
+        {
+          "author": "formula1gamer88",
+          "text": "This is the version you really wanted to create!",
+          "url": "https://x.com/formula1gamer88/status/2133079236546322816"
+        }
+      ],
+      "likes_checked": "2026-12-19",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "racing",
+        "mobile"
+      ],
+      "video_path": "videos/low-sun.mp4",
+      "video_poster": "videos/low-sun.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/OdinLovis/status/2132738320530919862",
+      "videos": [
+        {
+          "path": "videos/low-sun.mp4",
+          "source": "x"
+        }
+      ],
+      "video_note": "Creator X clip starting at 1s, H.264 CRF 28, faststart",
+      "screenshot_path": "videos/low-sun.jpg",
+      "screenshot_score": 8.3,
+      "screenshot_score_notes": "multi-frame: Five sampled frames show distinct day and neon streets, drifting and airborne crashes with strong car silhouettes.",
+      "checked_at": "2026-12-19",
+      "check_result": "working",
+      "added_at": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "id": "powderline",
+      "title": "Powderline",
+      "description": "Snowboard the Sierra or Livigno superpipe in arcade or simulation mode.",
+      "play_url": "https://powderline.island-digital.net/",
+      "source_url": "https://x.com/bazilbin/status/2132593137474547921",
+      "likes_source_url": "https://x.com/bazilbin/status/2132593137474547921",
+      "found_via": "X @friuns2 bookmark of @bazilbin",
+      "found_via_network": "x-bookmarks",
+      "made_with": "astra",
+      "author": "bazilbin",
+      "x_handle": "bazilbin",
+      "remote_likes": 117,
+      "likes_source": "x",
+      "comment_count": 11,
+      "comments": [
+        {
+          "author": "ultima_centauri",
+          "text": "what tech stack did it use? how did it build the models and animations? terrain, trees, etc. how did it get it to such quality, did it just import existing game or models?",
+          "url": "https://x.com/ultima_centauri/status/2132803508474651133"
+        },
+        {
+          "author": "bazilbin",
+          "text": "I said something along the lines of, do you remember the classic DOS game from the 90s, California Games? In California Games there's a snowboarding halfpipe. I want you to take inspiration from that and make a modern, more polished version.",
+          "url": "https://x.com/bazilbin/status/2132936835949048258"
+        },
+        {
+          "author": "ctrlshiftmike",
+          "text": "Gotta love Astra 6.3 dude sick build",
+          "url": "https://x.com/ctrlshiftmike/status/2132655077886435367"
+        },
+        {
+          "author": "ninth_signal",
+          "text": "The cold breath was a nice touch",
+          "url": "https://x.com/ninth_signal/status/2132835850618617900"
+        },
+        {
+          "author": "a_ferron",
+          "text": "👏\nBiggest bug is the buddy ass is a big hole. 😂",
+          "url": "https://x.com/a_ferron/status/2132917949099106793"
+        },
+        {
+          "author": "ultima_centauri",
+          "text": "no freaking way bro",
+          "url": "https://x.com/ultima_centauri/status/2132798146333790617"
+        }
+      ],
+      "likes_checked": "2026-12-19",
+      "platforms": [
+        "desktop"
+      ],
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "sports",
+        "simulation"
+      ],
+      "video_path": "videos/powderline.mp4",
+      "video_poster": "videos/powderline.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/bazilbin/status/2132593137474547921",
+      "videos": [
+        {
+          "path": "videos/powderline.mp4",
+          "source": "x"
+        }
+      ],
+      "video_note": "Creator X clip starting at 1s, H.264 CRF 28, faststart",
+      "screenshot_path": "videos/powderline.jpg",
+      "screenshot_score": 7.8,
+      "screenshot_score_notes": "multi-frame: Blue snow shadows, readable rider tricks and bright pipe markings across the opening run. Few HUD distractions.",
+      "checked_at": "2026-12-19",
+      "check_result": "working",
+      "added_at": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "id": "sunwind",
+      "title": "Sunwind",
+      "description": "Pedal through Aurelia Valley past sunflower fields, deer and windmills. Steer, brake or let cruise mode carry you along the trail.",
+      "play_url": "https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/",
+      "source_url": "https://x.com/TokenGremlin/status/2131553197080576035",
+      "likes_source_url": "https://x.com/TokenGremlin/status/2131553197080576035",
+      "found_via": "X keyword Astra 6.3 Top @TokenGremlin",
+      "found_via_network": "x",
+      "made_with": "astra",
+      "author": "TokenGremlin",
+      "x_handle": "TokenGremlin",
+      "remote_likes": 10998,
+      "likes_source": "x",
+      "comment_count": 730,
+      "comments": [
+        {
+          "url": "https://x.com/TokenGremlin/status/2131553260503019527",
+          "author": "TokenGremlin",
+          "text": "Link: …ycling-h7k9.tokengremlin.chatgpt.site"
+        },
+        {
+          "url": "https://x.com/AmirMushich/status/2131556149505782063",
+          "author": "AmirMushich",
+          "text": "yeah man, this is wild to experiment with..."
+        },
+        {
+          "url": "https://x.com/TokenGremlin/status/2131556550066241839",
+          "author": "TokenGremlin",
+          "text": "What an incredible result!!!!!!!!!!!"
+        },
+        {
+          "url": "https://x.com/Edwin_Bubble/status/2131766039944036368",
+          "author": "Edwin_Bubble",
+          "text": "Nothing says cozy countryside cycling like ducking under a live 500kV clothesline. Massive health and safety violation. Literally unplayable."
+        },
+        {
+          "url": "https://x.com/TokenGremlin/status/2131769557698203806",
+          "author": "TokenGremlin",
+          "text": "LMAO 🤣🤣🤣🤣🤣🤣🤣"
+        },
+        {
+          "url": "https://x.com/dexhorthy/status/2131843490556567867",
+          "author": "dexhorthy",
+          "text": "is it fun?"
+        },
+        {
+          "url": "https://x.com/TokenGremlin/status/2131884743377518940",
+          "author": "TokenGremlin",
+          "text": "Yes. Please try it. 😊"
+        },
+        {
+          "url": "https://x.com/vikktorrrre/status/2131718891571151066",
+          "author": "vikktorrrre",
+          "text": "And it works on mobile?\n\nWow"
+        },
+        {
+          "url": "https://x.com/TokenGremlin/status/2131719160837075010",
+          "author": "TokenGremlin",
+          "text": "Yes!!!! ♥️"
+        },
+        {
+          "url": "https://x.com/xiaozhang0218/status/2131553387217059937",
+          "author": "xiaozhang0218",
+          "text": "Wow!!!! 6.3Astra is truly mind-blowing!"
+        },
+        {
+          "url": "https://x.com/TokenGremlin/status/2131554059136254198",
+          "author": "TokenGremlin",
+          "text": "It's the best model I've tested so far for game development."
+        },
+        {
+          "url": "https://x.com/Seerupy/status/2131554293065081080",
+          "author": "Seerupy",
+          "text": "What strength did you use? Was this prompted on Max or a lower mode?"
+        },
+        {
+          "url": "https://x.com/TokenGremlin/status/2131556617552539845",
+          "author": "TokenGremlin",
+          "text": "Max."
+        },
+        {
+          "url": "https://x.com/VeknQAQ/status/2131553511385202982",
+          "author": "VeknQAQ",
+          "text": "The teacher is so amazing!!"
+        },
+        {
+          "url": "https://x.com/TokenGremlin/status/2131553967314211272",
+          "author": "TokenGremlin",
+          "text": "Thank you so much!!!!"
+        },
+        {
+          "url": "https://x.com/AI_alchemy/status/2131633225428836424",
+          "author": "AI_alchemy",
+          "text": "What plan do you use bro?  Plus or pro ?"
+        },
+        {
+          "url": "https://x.com/TokenGremlin/status/2131655124791476371",
+          "author": "TokenGremlin",
+          "text": "Pro $200"
+        },
+        {
+          "url": "https://x.com/DimssGPT/status/2131777571431837897",
+          "author": "DimssGPT",
+          "text": "Wtf you this in GPT?"
+        }
+      ],
+      "likes_checked": "2026-12-19",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "sports",
+        "cozy",
+        "mobile"
+      ],
+      "video_path": "videos/sunwind.mp4",
+      "video_poster": "videos/sunwind.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/TokenGremlin/status/2131553197080576035",
+      "videos": [
+        {
+          "path": "videos/sunwind.mp4",
+          "source": "x"
+        }
+      ],
+      "video_note": "Creator clip, 2s offset, H.264 CRF 28 faststart",
+      "screenshot_path": "videos/sunwind.jpg",
+      "screenshot_score": 8.4,
+      "screenshot_score_notes": "multi-frame: The red scarf stays visible through fields, roadside animals and water scenes. Strong warm light and a clear path, with some clutter from power lines.",
+      "checked_at": "2026-12-19",
+      "check_result": "working",
+      "added_at": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "play_url_note": "Creator reply https://x.com/TokenGremlin/status/2131553260503019527. Canvas at 5.47 s. Slow local GPU, mobile loading overlay cleared at 58 s. Verify motion before release."
+    },
+    {
+      "id": "starwatch",
+      "title": "Starwatch",
+      "description": "Place towers on floating islands and upgrade defenses against incoming waves.",
+      "play_url": "https://starwatch-game.vercel.app/",
+      "source_url": "https://x.com/kevin_t_ngo/status/2125706215699460335",
+      "likes_source_url": "https://x.com/kevin_t_ngo/status/2125706215699460335",
+      "found_via": "X keyword Gemini Neon Top @kevin_t_ngo",
+      "found_via_network": "x",
+      "made_with": "gemini-neon",
+      "author": "kevin_t_ngo",
+      "x_handle": "kevin_t_ngo",
+      "remote_likes": 602,
+      "likes_source": "x",
+      "comment_count": 56,
+      "comments": [
+        {
+          "url": "https://x.com/dprophecyguy/status/2125712362955264014",
+          "author": "dprophecyguy",
+          "text": "you should make a tutorial on how to make assets with @fal i would instantly jump on to platform if i can make similar quality assets for myself."
+        },
+        {
+          "url": "https://x.com/kevin_t_ngo/status/2125714169769164843",
+          "author": "kevin_t_ngo",
+          "text": "ill make a tutorial when i get a chance!"
+        },
+        {
+          "url": "https://x.com/dysmemic/status/2125746969062576152",
+          "author": "dysmemic",
+          "text": "looks awesome, but you can just build endless railguns and max them out and win. money is never tight after the first level"
+        },
+        {
+          "url": "https://x.com/kevin_t_ngo/status/2125758998255468706",
+          "author": "kevin_t_ngo",
+          "text": "i did some balancing so hopefully its better now, but lmk. thanks for feedback!"
+        },
+        {
+          "url": "https://x.com/FatalExit/status/2125731879454433600",
+          "author": "FatalExit",
+          "text": "Beautiful game well done 💛💛💛"
+        },
+        {
+          "url": "https://x.com/kevin_t_ngo/status/2125732193628737962",
+          "author": "kevin_t_ngo",
+          "text": "ty!"
+        },
+        {
+          "url": "https://x.com/420_gunna/status/2125713649675477084",
+          "author": "420_gunna",
+          "text": "Pretty cool, but doesn't really matter what you build, etc\nAssets look nice though"
+        },
+        {
+          "url": "https://x.com/kevin_t_ngo/status/2125714081080549784",
+          "author": "kevin_t_ngo",
+          "text": "lmao i will fix balance"
+        },
+        {
+          "url": "https://x.com/eickegao/status/2125742340656582673",
+          "author": "eickegao",
+          "text": "so cool. how to make those 3d models?"
+        },
+        {
+          "url": "https://x.com/kevin_t_ngo/status/2125742991675646316",
+          "author": "kevin_t_ngo",
+          "text": "i used image 2.6 (sunburst) for concept art, and then fed it to tripo3d in fal, then had ai rig/animate the models"
+        },
+        {
+          "url": "https://x.com/ammaar/status/2125733203067457927",
+          "author": "ammaar",
+          "text": "Love all of the effects around lighting and smoke plumes."
+        },
+        {
+          "url": "https://x.com/myprojectpluto/status/2126002568220586326",
+          "author": "myprojectpluto",
+          "text": "This was great. Short but fun. Insane to think its browser based."
+        },
+        {
+          "url": "https://x.com/a_kind_dev/status/2125720921759691004",
+          "author": "a_kind_dev",
+          "text": "Hey Kevin, can you please tell me how we can make assets from Fal and how agents can make directly autonomously?"
+        },
+        {
+          "url": "https://x.com/rkdshrua6428/status/2125891331067363336",
+          "author": "rkdshrua6428",
+          "text": "these are more 'scenes that could be games', and not games. Looks nice, but game feel and performance hasn't been touched on evidently."
+        },
+        {
+          "url": "https://x.com/andrewcampher/status/2125888401224368469",
+          "author": "andrewcampher",
+          "text": "Like to see a start round button - atleast for the first round."
+        },
+        {
+          "url": "https://x.com/ByLazaar/status/2125724234072678467",
+          "author": "ByLazaar",
+          "text": "they're too close to video models just with code"
+        },
+        {
+          "url": "https://x.com/iroyballer/status/2125717508921381066",
+          "author": "iroyballer",
+          "text": "how creative is neon ?"
+        },
+        {
+          "url": "https://x.com/ajaxships/status/2125846880538235159",
+          "author": "ajaxships",
+          "text": "neon is crushing it"
+        },
+        {
+          "url": "https://x.com/studiodemotion/status/2125944729506382257",
+          "author": "studiodemotion",
+          "text": "This is nuts, it looks so cool !"
+        }
+      ],
+      "likes_checked": "2026-12-19",
+      "platforms": [
+        "desktop"
+      ],
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "strategy"
+      ],
+      "video_path": "videos/starwatch.mp4",
+      "video_poster": "videos/starwatch.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/kevin_t_ngo/status/2125706215699460335",
+      "videos": [
+        {
+          "path": "videos/starwatch.mp4",
+          "source": "x"
+        }
+      ],
+      "video_note": "Creator clip, 2s offset, H.264 CRF 28 faststart",
+      "screenshot_path": "videos/starwatch.jpg",
+      "screenshot_score": 8.2,
+      "screenshot_score_notes": "multi-frame: Orbiting island layouts, lit projectiles and changing skies make the battles legible, though individual units are small.",
+      "checked_at": "2026-12-19",
+      "check_result": "working",
+      "added_at": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "play_url_note": "Canvas at 13.97 s. Mobile reached Play and Tutorial at 100% on a longer retry. Check input before release."
+    },
+    {
+      "id": "rapidline",
+      "title": "Rapidline",
+      "description": "Guide a raft downriver. Paddle through holes, brace for rapids and use eddies to get through upstream gates.",
+      "play_url": "https://rapidline.vercel.app/",
+      "source_url": "https://x.com/Declan_on_X/status/2134078744319209958",
+      "likes_source_url": "https://x.com/Declan_on_X/status/2134078744319209958",
+      "found_via": "X keyword Opus 5.5 Latest @Declan_on_X",
+      "found_via_network": "x",
+      "made_with": "opus-5.5",
+      "author": "Declan_on_X",
+      "x_handle": "Declan_on_X",
+      "remote_likes": 3,
+      "likes_source": "x",
+      "comment_count": 0,
+      "comments": [],
+      "likes_checked": "2026-12-19",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "sports",
+        "mobile",
+        "rec"
+      ],
+      "video_path": "videos/rapidline.mp4",
+      "video_poster": "videos/rapidline.jpg",
+      "video_source": "playwright",
+      "video_source_url": "https://rapidline.vercel.app/",
+      "videos": [
+        {
+          "path": "videos/rapidline.mp4",
+          "source": "playwright"
+        }
+      ],
+      "video_note": "Local Chromium. 100 distinct canvas frames, measured 3.097 fps. 6.46x to 20 fps matching the five-second game clock. H.264 CRF 28 faststart.",
+      "screenshot_path": "videos/rapidline.jpg",
+      "screenshot_score": 6.3,
+      "screenshot_score_notes": "multi-frame: Whitewater stands out against the walls and the raft is easy to track, but the low-poly cliffs repeat and the river is sparse.",
+      "checked_at": "2026-12-19",
+      "check_result": "working",
+      "added_at": "2026-12-19",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     }
   ],
   "totals": {
-    "count": 862,
+    "count": 866,
     "made_with": {
-      "unknown": 420,
-      "opus-5.5": 343,
-      "astra": 73,
+      "unknown": 419,
+      "opus-5.5": 344,
+      "astra": 77,
       "sonnet-5.5": 12,
-      "uncertain": 7,
-      "gemini-4-argon": 7
+      "uncertain": 6,
+      "gemini-4-argon": 7,
+      "gemini-neon": 1
     }
   },
   "removed": [
@@ -69160,6 +69551,152 @@
       "check_result": "broken",
       "removed_at": "2026-11-13",
       "removal_reason": "Hard gone: paulbarby.github.io/frontier-habitat and the repo both 404 on two consecutive checks (2026-11-11, 2026-11-13); no mirror"
+    },
+    {
+      "id": "halo-ce-mobile-sol61",
+      "title": "Sol 6.1 Halo CE mobile (touch controls)",
+      "description": "Halo: Combat Evolved in the browser with mobile touch controls — Reddit post by u/friuns claiming Sol 6.1. Features splitscreen co-op and multiplayer; play https://halo.omgithub.com/ (preferred embed host; same deployment as halo.lolgames.net). Source https://github.com/OMG-Guest/Halo-Mobile. made_with uncertain (Sol 6.1 claim — not opus/sonnet/astra).",
+      "play_url": "https://halo.omgithub.com/",
+      "source_url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/",
+      "github_url": "https://github.com/OMG-Guest/Halo-Mobile",
+      "github_user": "OMG-Guest",
+      "screenshot_path": "screenshots/283-halo-ce-mobile-sol61.jpg",
+      "screenshot_score": 7.8,
+      "screenshot_score_notes": "Phone-framed Halo CE FPS gameplay from Reddit trailer; HUD and outdoor map legible; touch UI not fully shown in this still.",
+      "screenshots": [
+        {
+          "path": "screenshots/283-halo-ce-mobile-sol61.jpg",
+          "score": 7.8,
+          "notes": "Frame from Reddit v.redd.it trailer (mgibbpdpsosh1)"
+        }
+      ],
+      "found_via": "Reddit r/ChatGPT u/friuns Sol 6.1 Halo mobile touch; play preferred https://halo.omgithub.com/ (selftext had https://halo.lolgames.net/); github OMG-Guest/Halo-Mobile; video v.redd.it/mgibbpdpsosh1",
+      "found_via_network": "reddit",
+      "made_with": "uncertain",
+      "category": "fps",
+      "platforms": [
+        "mobile",
+        "desktop"
+      ],
+      "remote_likes": 127,
+      "likes_source": "reddit",
+      "published_at": "2026-09-30T16:48:13.000Z",
+      "listed_at": "2026-10-01T05:01:39.000Z",
+      "first_seen": "2026-10-01T05:01:39.000Z",
+      "last_seen": "2026-10-02T01:50:14.000Z",
+      "video_path": "videos/halo-ce-mobile-sol61.mp4",
+      "video_source": "reddit",
+      "videos": [
+        {
+          "path": "videos/halo-ce-mobile-sol61.mp4",
+          "source": "reddit"
+        }
+      ],
+      "iframe": true,
+      "comments": [
+        {
+          "author": "ImNeoJD",
+          "text": "wat",
+          "likes": 21,
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd1gjj3/",
+          "created_at": "2026-09-30T17:09:33Z"
+        },
+        {
+          "author": "miomidas",
+          "text": "not bad for a browsergame\n\nthe web game devs are getting really creative nowadays, reminds me of the early 2000's /s",
+          "likes": 7,
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd1iyvn/",
+          "created_at": "2026-09-30T17:19:35Z"
+        },
+        {
+          "author": "neoskateur",
+          "text": "But how ? When I try to setup things with chatgpt I often get Block for some 'security' reason. ",
+          "likes": 1,
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd3vepo/",
+          "created_at": "2026-09-30T23:38:34Z"
+        },
+        {
+          "author": "packet1",
+          "text": "Oh yeah?  Well have it recreate Web dude vs Sales Guy. ",
+          "likes": 1,
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd423go/",
+          "created_at": "2026-10-01T00:15:18Z"
+        },
+        {
+          "author": "Stikes",
+          "text": "Goddamn nice work",
+          "likes": 1,
+          "url": "https://www.reddit.com/r/ChatGPT/comments/1wua170/sol_61_made_halo_run_on_mobile_with_touch_controls/pd4x2cq/",
+          "created_at": "2026-10-01T03:03:31Z"
+        }
+      ],
+      "checked_at": "2026-12-19",
+      "check_result": "broken",
+      "tags": [
+        "2-player"
+      ],
+      "check_note": "play_url https://halo.omgithub.com/ now 302-redirects to the games.omgithub.com feed (?search=halo&g=halo-ce-phone); halo.lolgames.net redirects to lolgames.net the same way; repo homepage still halo.omgithub.com; no mirror found (2026-12-18)",
+      "reason": "broken",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "the-near-future",
+      "title": "The Near Future: Incremental",
+      "description": "Incremental civilization game with an orbital view of Earth: build power, computation and materials and expand toward the stars. Made with AI by everythingSung.",
+      "play_url": "https://www.thenearfuturegame.com/",
+      "found_via": "X @everythingSung The Near Future incremental",
+      "made_with": "unknown",
+      "iframe": true,
+      "category": "strategy",
+      "platforms": [
+        "desktop"
+      ],
+      "video_path": "videos/the-near-future-30s.mp4",
+      "video_source": "recorded",
+      "videos": [
+        {
+          "path": "videos/the-near-future-30s.mp4",
+          "source": "recorded"
+        }
+      ],
+      "screenshot_path": "videos/the-near-future-30s.jpg",
+      "screenshots": [
+        {
+          "path": "videos/the-near-future.jpg",
+          "score": 5,
+          "notes": "Dashboard UI panels around a rendered Earth globe; tidy but mostly static menus. Rated from 5 frames sampled across the gameplay clip plus the poster. Multi-frame rating."
+        }
+      ],
+      "screenshot_score": 5,
+      "screenshot_score_notes": "Dashboard UI panels around a rendered Earth globe; tidy but mostly static menus. Rated from 5 frames sampled across the gameplay clip plus the poster. Multi-frame rating.",
+      "found_via_network": "x",
+      "x_handle": "everythingSung",
+      "source_url": "https://x.com/everythingSung/status/2110426815982698611",
+      "likes_source_url": "https://x.com/everythingSung/status/2110426815982698611",
+      "likes_source": "x",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2090443336750657536/nk_rQfyu_normal.jpg",
+      "remote_likes": 4,
+      "comment_count": 1,
+      "comments": [
+        {
+          "author": "LauraLoumd",
+          "text": "Hey there, using AI to accelerate silly prototype games on EverythingSings is such a joyful way to ship faster. Would love to connect! :)",
+          "likes": 0,
+          "url": "https://x.com/LauraLoumd/status/2110431183188451715",
+          "created_at": "2026-10-14T18:02:58Z"
+        }
+      ],
+      "first_seen": "2026-10-15T01:30:00.000Z",
+      "last_seen": "2026-10-15T01:30:00.000Z",
+      "published_at": "2026-10-14T17:45:37.000Z",
+      "tags": [
+        "rec"
+      ],
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-19",
+      "check_result": "broken",
+      "reason": "404",
+      "date": "2026-12-19"
     }
   ]
 }
