@@ -69861,14 +69861,205 @@
       ],
       "added_at": "2026-12-22T00:55:15.709519Z",
       "published_at": "2026-12-21T12:53:32.705Z"
+    },
+    {
+      "id": "no-flat-ground",
+      "title": "No Flat Ground",
+      "description": "Race a mountain bike down an urban course in first person. Steer through narrow stairways, take jumps and squeeze past barriers.",
+      "play_url": "https://split82.itch.io/no-flat-ground",
+      "source_url": "https://x.com/Split82/status/2133258388536701074",
+      "likes_source_url": "https://x.com/Split82/status/2133258388536701074",
+      "found_via": "X Astra 6.3 Top and @friuns2 bookmark",
+      "found_via_network": "x",
+      "author": "Split82",
+      "x_handle": "Split82",
+      "remote_likes": 10198,
+      "comment_count": 382,
+      "comments": [
+        {
+          "author": "superlemma",
+          "text": "@Split82 Addicting! Used this to create my own downhill skiing game. Play it at: https://t.co/g8evTfFTaa https://t.co/VVF9H7WFRU",
+          "likes": 0,
+          "url": "https://x.com/superlemma/status/2135471649520513217",
+          "created_at": "Tue Dec 22 20:24:51 +0000 2026"
+        },
+        {
+          "author": "Split82",
+          "text": "@superlemma Great job. You should add the whole body physics and independent legs. That would make it much more interesting.",
+          "likes": 1,
+          "url": "https://x.com/Split82/status/2135475820949111152",
+          "created_at": "Tue Dec 22 20:41:25 +0000 2026"
+        },
+        {
+          "author": "pickledgoatz",
+          "text": "@Split82 A friend of mine found an exploit to fake records and add them into the leaderboard, I wanted to send u a dm on how they do it so u could fix it but your dms are closed.",
+          "likes": 0,
+          "url": "https://x.com/pickledgoatz/status/2135014920966062533",
+          "created_at": "Mon Dec 21 14:09:58 +0000 2026"
+        },
+        {
+          "author": "Split82",
+          "text": "@pickledgoatz I'm not going to implement any super real protection against fake scores. It's just a small prototype and making it perfect is out of the scope. But thanks for letting me know :)",
+          "likes": 0,
+          "url": "https://x.com/Split82/status/2135020961149735361",
+          "created_at": "Mon Dec 21 14:33:58 +0000 2026"
+        },
+        {
+          "author": "pickledgoatz",
+          "text": "@Split82 Totally understandable. I just wanted to flag it because a few friends and I have really been enjoying the game. The leaderboard adds a fun speedrun-like challenge to an already immersive experience, and this exploit takes away some of the motivation to grind for legit times.",
+          "likes": 1,
+          "url": "https://x.com/pickledgoatz/status/2135022939401773388",
+          "created_at": "Mon Dec 21 14:41:50 +0000 2026"
+        },
+        {
+          "author": "Split82",
+          "text": "@pickledgoatz I know. I definitely plan to do propper implementation for scores if I make this a full game. I could verify replays even for this demo, but I saw guys running bots, really playing the game and that's even harder to solve.",
+          "likes": 0,
+          "url": "https://x.com/Split82/status/2135023887368814633",
+          "created_at": "Mon Dec 21 14:45:36 +0000 2026"
+        },
+        {
+          "author": "pickledgoatz",
+          "text": "@Split82 Cheats and exploits are frustrating in games like this, but your game has real potential. I showed it to a few friends, and within hours they were already grinding to beat their times. The immersion is amazing, and I think many would love to see it become a full game.",
+          "likes": 1,
+          "url": "https://x.com/pickledgoatz/status/2135025892175008179",
+          "created_at": "Mon Dec 21 14:53:34 +0000 2026"
+        },
+        {
+          "author": "pickledgoatz",
+          "text": "@Split82 A replay feature like Aim Lab's could be great too: letting players watch the run behind each leaderboard entry would help even casual players get a sense of whether a record is a real player's run or something scripted.",
+          "likes": 0,
+          "url": "https://x.com/pickledgoatz/status/2135026006813815034",
+          "created_at": "Mon Dec 21 14:54:01 +0000 2026"
+        },
+        {
+          "author": "Split82",
+          "text": "@pickledgoatz I had this implemented actually, but didn't want to invest in handling any server code right now. But in full game I will definitely have all of this.",
+          "likes": 1,
+          "url": "https://x.com/Split82/status/2135027220779290961",
+          "created_at": "Mon Dec 21 14:58:50 +0000 2026"
+        },
+        {
+          "author": "pickledgoatz",
+          "text": "@Split82 Sounds good, are u already working on making this a full game or u just had the idea?",
+          "likes": 0,
+          "url": "https://x.com/pickledgoatz/status/2135028363362488798",
+          "created_at": "Mon Dec 21 15:03:23 +0000 2026"
+        },
+        {
+          "author": "Sumaiya4a",
+          "text": "@Split82 Wonderfull",
+          "likes": 1,
+          "url": "https://x.com/Sumaiya4a/status/2134967990772998315",
+          "created_at": "Mon Dec 21 11:03:29 +0000 2026"
+        },
+        {
+          "author": "0hmslice",
+          "text": "@Split82 This is great and inspired me. I made a free browser game that's NotCounterStrike if everyone was concussed. There's a rubber chicken killstreak. No download. Break the Cloudflare free limits. https://t.co/r828o5Bk7A",
+          "likes": 1,
+          "url": "https://x.com/0hmslice/status/2134847226681659712",
+          "created_at": "Mon Dec 21 03:03:37 +0000 2026"
+        },
+        {
+          "author": "MikeTomGotJokes",
+          "text": "@Split82 bro you need to make this a full game bro or give the repo to someone else",
+          "likes": 0,
+          "url": "https://x.com/MikeTomGotJokes/status/2134690532005728629",
+          "created_at": "Sun Dec 20 16:40:58 +0000 2026"
+        },
+        {
+          "author": "DamirEatsPreds",
+          "text": "@Split82 Just got this, any tips how to impove: PB 0:26.46 https://t.co/C4fhzV4I8B",
+          "likes": 3,
+          "url": "https://x.com/DamirEatsPreds/status/2134635660875268302",
+          "created_at": "Sun Dec 20 13:02:55 +0000 2026"
+        },
+        {
+          "author": "libllvm_so",
+          "text": "@Split82 I didn't realize it's a game because your extremely low video bitrate",
+          "likes": 0,
+          "url": "https://x.com/libllvm_so/status/2134562576277315648",
+          "created_at": "Sun Dec 20 08:12:31 +0000 2026"
+        },
+        {
+          "author": "Split82",
+          "text": "@libllvm_so Damn X :) Check youtube, there it is in 4K",
+          "likes": 0,
+          "url": "https://x.com/Split82/status/2134573531232907452",
+          "created_at": "Sun Dec 20 08:56:02 +0000 2026"
+        },
+        {
+          "author": "whynotcode2023",
+          "text": "@Split82 GGs 🫣",
+          "likes": 0,
+          "url": "https://x.com/whynotcode2023/status/2134428480498446678",
+          "created_at": "Sat Dec 19 23:19:40 +0000 2026"
+        },
+        {
+          "author": "benny001",
+          "text": "@Split82 this looks incredible. so good 🙂",
+          "likes": 1,
+          "url": "https://x.com/benny001/status/2134407666185445393",
+          "created_at": "Sat Dec 19 21:56:57 +0000 2026"
+        },
+        {
+          "author": "Atlas3650",
+          "text": "@Split82 This is really fun!",
+          "likes": 1,
+          "url": "https://x.com/Atlas3650/status/2134400536791457928",
+          "created_at": "Sat Dec 19 21:28:37 +0000 2026"
+        },
+        {
+          "author": "RECEPTORR",
+          "text": "@Split82 Any chance we can experience this in vr?",
+          "likes": 0,
+          "url": "https://x.com/RECEPTORR/status/2134350329890365494",
+          "created_at": "Sat Dec 19 18:09:07 +0000 2026"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-23",
+      "browser_playable": true,
+      "iframe": false,
+      "made_with": "astra",
+      "made_with_source": "https://x.com/Split82/status/2133258388536701074",
+      "tags": [
+        "sports",
+        "racing",
+        "itchio"
+      ],
+      "video_path": "videos/no-flat-ground.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/Split82/status/2133258388536701074",
+      "video_poster": "videos/no-flat-ground.jpg",
+      "videos": [
+        {
+          "path": "videos/no-flat-ground.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/no-flat-ground.jpg",
+      "screenshot_score": 8.5,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Narrow turns, cheering spectators, jumps and a detailed handlebar view convey speed and scale across the course.",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "iframe_block_reason": "Creator page restricts embedding to itch.io",
+      "embed_url": "https://html-classic.itch.zone/html/21585251/index.html?v=1797610669",
+      "platforms": [
+        "desktop"
+      ],
+      "added_at": "2026-12-22T00:50:09.071549Z",
+      "published_at": "2026-12-16T17:50:08.508Z"
     }
   ],
   "totals": {
-    "count": 872,
+    "count": 873,
     "made_with": {
       "unknown": 420,
       "opus-5.5": 345,
-      "astra": 79,
+      "astra": 80,
       "sonnet-5.5": 12,
       "uncertain": 7,
       "gemini-4-argon": 7,
