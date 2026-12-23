@@ -70052,14 +70052,1639 @@
       ],
       "added_at": "2026-12-22T00:50:09.071549Z",
       "published_at": "2026-12-16T17:50:08.508Z"
+    },
+    {
+      "id": "ridgebreak",
+      "title": "Ridgebreak",
+      "description": "Lean into the slopes and meter the throttle to clear jumps on a dirt bike across 24 trials courses.",
+      "play_url": "https://j20.nz/ridgebreak",
+      "source_url": "https://x.com/8017/status/2134177049581617653",
+      "likes_source_url": "https://x.com/8017/status/2134177049581617653",
+      "author": "8017",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "racing",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/ridgebreak-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/ridgebreak-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/ridgebreak-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/ridgebreak-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/ridgebreak-1.jpg",
+      "screenshot_score": 8.5,
+      "screenshot_score_notes": "Multiple frames reviewed. Layered mountain scenery and crisp track signs.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "8017",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-19T06:40:34.369Z"
+    },
+    {
+      "id": "crossfall",
+      "title": "Crossfall",
+      "description": "Fight a timed arena match against bots, aiming across floating platforms and watching your ammunition.",
+      "play_url": "https://jinkgames.com/crossfall/",
+      "source_url": "https://www.reddit.com/r/vibecoding/comments/1ymki39/",
+      "likes_source_url": "https://www.reddit.com/r/vibecoding/comments/1ymki39/",
+      "author": "ParsaKhaz",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "reddit",
+      "likes_source": "reddit",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "shooter",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/crossfall-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/crossfall-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/crossfall-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/crossfall-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/crossfall-1.jpg",
+      "screenshot_score": 7.8,
+      "screenshot_score_notes": "Multiple frames reviewed. High-contrast arenas and prominent ammo counters.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 310,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T01:15:57.376656Z",
+      "published_at": "2026-12-16T21:00:24.000Z"
+    },
+    {
+      "id": "super-shot",
+      "title": "Super Shot",
+      "description": "Move through a stylized first-person shooting tutorial and line up each shot as the scene unfolds.",
+      "play_url": "https://cktang88.github.io/super-shot/",
+      "source_url": "https://github.com/cktang88/super-shot",
+      "likes_source_url": "https://github.com/cktang88/super-shot",
+      "author": "cktang88",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "github",
+      "likes_source": "github",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "shooter"
+      ],
+      "screenshots": [
+        {
+          "path": "videos/super-shot.jpg",
+          "source": "github"
+        }
+      ],
+      "screenshot_path": "videos/super-shot.jpg",
+      "screenshot_score": 8.1,
+      "screenshot_score_notes": "Multiple creator frames and poster reviewed. Stark rooftop geometry and distinct red opponents.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "video_path": "videos/super-shot.mp4",
+      "video_poster": "videos/super-shot.jpg",
+      "video_source": "github",
+      "video_source_url": "https://github.com/cktang88/super-shot/tree/main/docs",
+      "videos": [
+        {
+          "path": "videos/super-shot.mp4",
+          "source": "github"
+        }
+      ],
+      "video_note": "Creator gameplay from rooftop, recovery and stagger clips at original speed.",
+      "remote_likes": 0,
+      "likes_checked": "2026-12-23",
+      "added_at": "2026-12-22T00:50:18.173959Z"
+    },
+    {
+      "id": "rts-online",
+      "title": "RTS Online",
+      "description": "Gather resources, build a base and direct units in a real-time skirmish or take on other players online.",
+      "play_url": "https://www.rtsonline.io/",
+      "source_url": "https://news.ycombinator.com/item?id=50890645",
+      "likes_source_url": "https://news.ycombinator.com/item?id=50890645",
+      "author": "nickandbro",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "hn",
+      "likes_source": "hn",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": false,
+      "tags": [
+        "strategy",
+        "multiplayer",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/rts-online-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/rts-online-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/rts-online-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/rts-online-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/rts-online-1.jpg",
+      "screenshot_score": 7.4,
+      "screenshot_score_notes": "Multiple frames reviewed. Readable map and compact command panel.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 8,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T01:05:33.488949Z",
+      "published_at": "2026-12-14T14:43:02.000Z"
+    },
+    {
+      "id": "monsoon-2099-chow-kit",
+      "title": "Monsoon 2099 — Chow Kit",
+      "description": "Fight through waves of zombies in a rain-soaked Kuala Lumpur street market.",
+      "play_url": "https://monsoon-2099-chowkit.vercel.app/",
+      "source_url": "https://github.com/dylanler/monsoon-2099-chowkit",
+      "likes_source_url": "https://github.com/dylanler/monsoon-2099-chowkit",
+      "author": "dylanler",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "github",
+      "likes_source": "github",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "shooter",
+        "survival",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/monsoon-2099-chow-kit-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/monsoon-2099-chow-kit-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/monsoon-2099-chow-kit-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/monsoon-2099-chow-kit-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/monsoon-2099-chow-kit-1.jpg",
+      "screenshot_score": 8.6,
+      "screenshot_score_notes": "Multiple frames reviewed. Atmospheric street lighting.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "engine": "Three.js",
+      "remote_likes": 0,
+      "likes_checked": "2026-12-23",
+      "added_at": "2026-12-22T00:50:23.989684Z"
+    },
+    {
+      "id": "neon-ouroboros",
+      "title": "Neon Ouroboros",
+      "description": "Steer a luminous serpent through waves of enemies and chain hits to build a score.",
+      "play_url": "https://benavt.github.io/neon-ouroboros/",
+      "source_url": "https://github.com/benavt/neon-ouroboros",
+      "likes_source_url": "https://github.com/benavt/neon-ouroboros",
+      "author": "benavt",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "github",
+      "likes_source": "github",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "arcade",
+        "highscore",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/neon-ouroboros-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/neon-ouroboros-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/neon-ouroboros-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/neon-ouroboros-4.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/neon-ouroboros-5.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/neon-ouroboros-1.jpg",
+      "screenshot_score": 8.3,
+      "screenshot_score_notes": "Multiple frames reviewed. Bright trails stand out against the grid.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 0,
+      "likes_checked": "2026-12-23",
+      "added_at": "2026-12-22T00:50:28.141037Z"
+    },
+    {
+      "id": "cubop",
+      "title": "CUBOP",
+      "description": "Rotate a translucent cube to plan a path through a three-dimensional grid in solo mode.",
+      "play_url": "https://cubop.ing/",
+      "source_url": "https://x.com/seanmccrdy/status/2132888661658423757",
+      "likes_source_url": "https://x.com/seanmccrdy/status/2132888661658423757",
+      "author": "seanmccrdy",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": false,
+      "tags": [
+        "puzzle",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/cubop-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/cubop-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/cubop-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/cubop-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/cubop-1.jpg",
+      "screenshot_score": 7.7,
+      "screenshot_score_notes": "Multiple frames reviewed. Clean wireframe grid and subtle highlights.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "seanmccrdy",
+      "page_url": "https://cubop.netlify.app/",
+      "remote_likes": 1,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T01:06:26.468221Z",
+      "published_at": "2026-12-15T17:20:58.751Z"
+    },
+    {
+      "id": "burst-out-prototype",
+      "title": "Burst Out prototype",
+      "description": "Launch a bouncing creature and time ejections to keep a chain going across the desert.",
+      "play_url": "https://burst-out-prototype.vercel.app/",
+      "source_url": "https://github.com/Ultred/burst-out-prototype",
+      "likes_source_url": "https://github.com/Ultred/burst-out-prototype",
+      "author": "Ultred",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "github",
+      "likes_source": "github",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "arcade",
+        "demo",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/burst-out-prototype-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/burst-out-prototype-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/burst-out-prototype-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/burst-out-prototype-4.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/burst-out-prototype-5.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/burst-out-prototype-1.jpg",
+      "screenshot_score": 7.7,
+      "screenshot_score_notes": "Multiple frames reviewed. Colorful comic art and clear distance markers.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 0,
+      "likes_checked": "2026-12-23",
+      "added_at": "2026-12-22T00:50:18.173959Z"
+    },
+    {
+      "id": "apogee",
+      "title": "Apogee",
+      "description": "Practice space combat against bots, managing speed and lining up targets before the round expires.",
+      "play_url": "https://apogee-sim.vercel.app/",
+      "source_url": "https://news.ycombinator.com/item?id=50887427",
+      "likes_source_url": "https://news.ycombinator.com/item?id=50887427",
+      "author": "nick__",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "hn",
+      "likes_source": "hn",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "simulation",
+        "shooter",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/apogee-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/apogee-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/apogee-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/apogee-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/apogee-1.jpg",
+      "screenshot_score": 7.7,
+      "screenshot_score_notes": "Multiple frames reviewed. Detailed flight instruments.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 3,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T01:05:33.488949Z",
+      "published_at": "2026-12-14T09:09:09.000Z"
+    },
+    {
+      "id": "suntrail-dash",
+      "title": "Suntrail Dash",
+      "description": "Dodge hazards and pick up coins on an endless run built around the creator’s profile picture.",
+      "play_url": "https://suntrail-dash.glacialfrost64.chatgpt.site/",
+      "source_url": "https://x.com/Lipun0021/status/2134146824403607859",
+      "likes_source_url": "https://x.com/Lipun0021/status/2134146824403607859",
+      "author": "Lipun0021",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "runner",
+        "highscore",
+        "chatgpt-site",
+        "vibegamedev",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/suntrail-dash-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/suntrail-dash-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/suntrail-dash-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/suntrail-dash-4.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/suntrail-dash-5.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/suntrail-dash-1.jpg",
+      "screenshot_score": 8.2,
+      "screenshot_score_notes": "Multiple frames reviewed. Colorful track and distinct obstacles.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "Lipun0021",
+      "remote_likes": 26,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-19T04:53:34.097957Z",
+      "published_at": "2026-12-19T04:40:28.125Z"
+    },
+    {
+      "id": "pretend-youre-working",
+      "title": "Pretend You're Working",
+      "description": "Switch back to work before the boss spots what you have open on the office computer.",
+      "play_url": "https://games.sindakhenine.com/office",
+      "source_url": "https://x.com/SindaKhenine/status/2134734414605156761",
+      "likes_source_url": "https://x.com/SindaKhenine/status/2134734414605156761",
+      "author": "SindaKhenine",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "stealth",
+        "simulation",
+        "vibegamedev",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/pretend-youre-working-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/pretend-youre-working-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/pretend-youre-working-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/pretend-youre-working-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/pretend-youre-working-1.jpg",
+      "screenshot_score": 8.3,
+      "screenshot_score_notes": "Multiple frames reviewed. Expressive office props and readable windows.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "SindaKhenine",
+      "remote_likes": 9,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-20T19:35:20.546Z"
+    },
+    {
+      "id": "ki-rush-battle-for-namek",
+      "title": "Ki Rush: Battle for Namek",
+      "description": "Fight through a side-scrolling invasion on Namek using melee attacks and energy blasts.",
+      "play_url": "https://kirush.netlify.app/",
+      "source_url": "https://x.com/Mysterymoses/status/2131607225030541595",
+      "likes_source_url": "https://x.com/Mysterymoses/status/2131607225030541595",
+      "author": "Mysterymoses",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "fighting",
+        "arcade",
+        "vibegamedev",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/ki-rush-battle-for-namek-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/ki-rush-battle-for-namek-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/ki-rush-battle-for-namek-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/ki-rush-battle-for-namek-4.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/ki-rush-battle-for-namek-5.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/ki-rush-battle-for-namek-1.jpg",
+      "screenshot_score": 8.1,
+      "screenshot_score_notes": "Multiple frames reviewed. Detailed character sprites and combat effects.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "Mysterymoses",
+      "remote_likes": 2,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T04:29:00.451Z"
+    },
+    {
+      "id": "sunskip",
+      "title": "Sunskip",
+      "description": "Guide koi across the water, build up points and break seals in a woodblock-print landscape.",
+      "play_url": "https://sunskip.vercel.app/",
+      "source_url": "https://x.com/anmol_bajpai24/status/2132571910731112866",
+      "likes_source_url": "https://x.com/anmol_bajpai24/status/2132571910731112866",
+      "author": "anmol_bajpai24",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "arcade",
+        "cozy",
+        "vibegamedev",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/sunskip-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/sunskip-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/sunskip-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/sunskip-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/sunskip-1.jpg",
+      "screenshot_score": 9.0,
+      "screenshot_score_notes": "Multiple frames reviewed. Distinctive ink textures and flowing fish.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "anmol_bajpai24",
+      "remote_likes": 2,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-14T20:22:19.445Z"
+    },
+    {
+      "id": "linha-de-mare",
+      "title": "Linha de Maré",
+      "description": "Choose a car and race through the Ferry Terminal course in a coastal arcade racer.",
+      "play_url": "https://linha-de-mare-arcade.hycept.chatgpt.site",
+      "source_url": "https://x.com/HyCe/status/2132043067167322511",
+      "likes_source_url": "https://x.com/HyCe/status/2132043067167322511",
+      "author": "HyCe",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "racing",
+        "chatgpt-site",
+        "vibegamedev",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/linha-de-mare-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/linha-de-mare-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/linha-de-mare-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/linha-de-mare-4.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/linha-de-mare-5.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/linha-de-mare-1.jpg",
+      "screenshot_score": 8.8,
+      "screenshot_score_notes": "Multiple frames reviewed. Strong road perspective and prominent gauges.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "HyCe",
+      "remote_likes": 1,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-13T09:20:53.314Z"
+    },
+    {
+      "id": "parallel-park-public-shame",
+      "title": "Parallel Park: Public Shame",
+      "description": "Ease a car into a tight street parking space while bystanders comment on every mistake.",
+      "play_url": "https://games.sindakhenine.com/parking",
+      "source_url": "https://x.com/SindaKhenine/status/2134429632875147641",
+      "likes_source_url": "https://x.com/SindaKhenine/status/2134429632875147641",
+      "author": "SindaKhenine",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "simulation",
+        "driving",
+        "vibegamedev",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/parallel-park-public-shame-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/parallel-park-public-shame-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/parallel-park-public-shame-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/parallel-park-public-shame-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/parallel-park-public-shame-1.jpg",
+      "screenshot_score": 8.6,
+      "screenshot_score_notes": "Multiple frames reviewed. Clear parking lines and comic callouts.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "SindaKhenine",
+      "remote_likes": 159,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-19T23:24:14.919Z"
+    },
+    {
+      "id": "selene-lunar-approach",
+      "title": "Selene – Lunar Approach",
+      "description": "Control a lunar lander’s thrust and descent rate to touch down on the marked landing zone.",
+      "play_url": "https://games.melihkarakelle.com/selene/",
+      "source_url": "https://x.com/MelihKarakelle/status/2132017797848809979",
+      "likes_source_url": "https://x.com/MelihKarakelle/status/2132017797848809979",
+      "author": "MelihKarakelle",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "simulation",
+        "vibegamedev",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/selene-lunar-approach-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/selene-lunar-approach-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/selene-lunar-approach-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/selene-lunar-approach-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/selene-lunar-approach-1.jpg",
+      "screenshot_score": 8.2,
+      "screenshot_score_notes": "Multiple frames reviewed. Detailed lunar terrain and flight readouts.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "MelihKarakelle",
+      "remote_likes": 73,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-13T07:40:28.639Z"
+    },
+    {
+      "id": "frostline",
+      "title": "Frostline",
+      "description": "Ski downhill, dodge obstacles and land tricks for points in a 3D ski run.",
+      "play_url": "https://frostline-ski.vercel.app/",
+      "source_url": "https://x.com/jay_wooow/status/2133003724390044132",
+      "likes_source_url": "https://x.com/jay_wooow/status/2133003724390044132",
+      "author": "jay_wooow",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "sports",
+        "skiing",
+        "vibegamedev",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/frostline-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/frostline-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/frostline-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/frostline-4.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/frostline-5.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/frostline-1.jpg",
+      "screenshot_score": 8.4,
+      "screenshot_score_notes": "Multiple frames reviewed. Clear slope and colorful winter scenery.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "jay_wooow",
+      "remote_likes": 9,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-19T04:51:03.231813Z",
+      "published_at": "2026-12-16T00:58:11.844Z"
+    },
+    {
+      "id": "aether-vivus",
+      "title": "Aether Vivus",
+      "description": "Swap adjacent pieces to clear amber boxes before running out of moves.",
+      "play_url": "https://aether-vivus.white-alder-8468.chatgpt.site/",
+      "source_url": "https://x.com/0xAell/status/2134048589294772586",
+      "likes_source_url": "https://x.com/0xAell/status/2134048589294772586",
+      "author": "0xAell",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "puzzle",
+        "chatgpt-site",
+        "vibegamedev",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/aether-vivus-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/aether-vivus-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/aether-vivus-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/aether-vivus-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/aether-vivus-1.jpg",
+      "screenshot_score": 8.0,
+      "screenshot_score_notes": "Multiple frames reviewed. Color-coded tiles and polished board layout.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "0xAell",
+      "remote_likes": 1,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-18T22:10:07.050Z"
+    },
+    {
+      "id": "silverilla-reloaded",
+      "title": "Silverilla Reloaded",
+      "description": "Survive an island encounter with a silverback gorilla, gathering resources and exploring the shipwreck.",
+      "play_url": "https://kuber.studio/silverilla-reloaded",
+      "source_url": "https://x.com/kuberwastaken/status/2134154205535649919",
+      "likes_source_url": "https://x.com/kuberwastaken/status/2134154205535649919",
+      "author": "kuberwastaken",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "survival",
+        "adventure",
+        "vibegamedev",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/silverilla-reloaded-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/silverilla-reloaded-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/silverilla-reloaded-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/silverilla-reloaded-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/silverilla-reloaded-1.jpg",
+      "screenshot_score": 7.6,
+      "screenshot_score_notes": "Multiple frames reviewed. Dense island scenery and resource indicators.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "kuberwastaken",
+      "remote_likes": 19,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-19",
+      "published_at": "2026-12-19T05:09:47.924Z"
+    },
+    {
+      "id": "gu-unchained",
+      "title": "GU Unchained",
+      "description": "Move through the Old Quarter, fire at enemies and rack up points.",
+      "play_url": "https://gu-unchained.vercel.app",
+      "source_url": "https://x.com/tMAIS0N/status/2131760428476928465",
+      "likes_source_url": "https://x.com/tMAIS0N/status/2131760428476928465",
+      "author": "tMAIS0N",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "shooter",
+        "vibegamedev",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/gu-unchained-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/gu-unchained-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/gu-unchained-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/gu-unchained-4.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/gu-unchained-5.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/gu-unchained-1.jpg",
+      "screenshot_score": 8.4,
+      "screenshot_score_notes": "Multiple frames reviewed. Strong action silhouettes.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "tMAIS0N",
+      "remote_likes": 107,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T14:37:46.999Z"
+    },
+    {
+      "id": "slap-janken",
+      "title": "Slap Janken",
+      "description": "Play rock-paper-scissors duels and time your slaps on the way to the final boss.",
+      "play_url": "https://slap-janken.tomiokaeru.chatgpt.site/",
+      "source_url": "https://x.com/mamefusenstudio/status/2134617879245210028",
+      "likes_source_url": "https://x.com/mamefusenstudio/status/2134617879245210028",
+      "author": "mamefusenstudio",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "arcade",
+        "chatgpt-site",
+        "vibegamedev",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/slap-janken-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/slap-janken-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/slap-janken-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/slap-janken-4.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/slap-janken-5.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/slap-janken-1.jpg",
+      "screenshot_score": 7.8,
+      "screenshot_score_notes": "Multiple frames reviewed. Expressive duel animation.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "mamefusenstudio",
+      "remote_likes": 0,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-20T11:52:16.351Z"
+    },
+    {
+      "id": "the-bad-art-restorer-3d",
+      "title": "The Bad Art Restorer 3D",
+      "description": "Repair damaged paintings before auction, drawing over missing areas to improve the match.",
+      "play_url": "https://games.sindakhenine.com/restorer",
+      "source_url": "https://x.com/SindaKhenine/status/2134727957985833326",
+      "likes_source_url": "https://x.com/SindaKhenine/status/2134727957985833326",
+      "author": "SindaKhenine",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "simulation",
+        "puzzle",
+        "vibegamedev",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/the-bad-art-restorer-3d-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/the-bad-art-restorer-3d-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/the-bad-art-restorer-3d-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/the-bad-art-restorer-3d-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/the-bad-art-restorer-3d-1.jpg",
+      "screenshot_score": 8.0,
+      "screenshot_score_notes": "Multiple frames reviewed. Distinct canvas and drawing tools.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "SindaKhenine",
+      "remote_likes": 11,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-20T19:09:41.168Z"
+    },
+    {
+      "id": "notice-me-lab-sensei",
+      "title": "Notice me Lab Sensei",
+      "description": "Choose a co-streamer, answer live prompts and run polls to collect tokens from five AI labs before the stream overheats.",
+      "play_url": "https://play.devinarcade.com/js77bmnygvqh0q5mtegzd4hnax8kz5nh/k57dteg4wr69h51hvf686985xn8ky8mr/index.html",
+      "source_url": "https://x.com/xujennyc/status/2131822739174629418",
+      "likes_source_url": "https://x.com/xujennyc/status/2131822739174629418",
+      "author": "xujennyc",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": false,
+      "tags": [
+        "simulation",
+        "comedy",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/notice-me-lab-sensei-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/notice-me-lab-sensei-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/notice-me-lab-sensei-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/notice-me-lab-sensei-4.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/notice-me-lab-sensei-5.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/notice-me-lab-sensei-1.jpg",
+      "screenshot_score": 8.2,
+      "screenshot_score_notes": "Multiple frames reviewed. Busy livestream layout with illustrated characters.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "xujennyc",
+      "page_url": "https://devinarcade.com/g/notice-me-lab-senpai-late-night-co-stream",
+      "remote_likes": 28,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T02:11:41.677152Z",
+      "published_at": "2026-12-12T18:45:23.027Z"
+    },
+    {
+      "id": "vector-riot",
+      "title": "Vector Riot",
+      "description": "Pilot a ship through waves of enemies, dodging incoming fire and shooting back.",
+      "play_url": "https://vector-riot-neo.reezyresells.chatgpt.site/",
+      "source_url": "https://x.com/ReezyResells/status/2132540002915713136",
+      "likes_source_url": "https://x.com/ReezyResells/status/2132540002915713136",
+      "author": "ReezyResells",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "shooter",
+        "arcade",
+        "chatgpt-site",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/vector-riot-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/vector-riot-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/vector-riot-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/vector-riot-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/vector-riot-1.jpg",
+      "screenshot_score": 7.3,
+      "screenshot_score_notes": "Multiple frames reviewed. Bright vector effects.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "ReezyResells",
+      "remote_likes": 8,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T02:12:31.148240Z",
+      "published_at": "2026-12-14T18:15:32.029Z"
+    },
+    {
+      "id": "darios-horse",
+      "title": "Dario’s Horse",
+      "description": "Care for a virtual horse by feeding, petting and playing with it.",
+      "play_url": "https://darios-horse.vercel.app/",
+      "source_url": "https://x.com/tyler_read_ai/status/2131511288928874746",
+      "likes_source_url": "https://x.com/tyler_read_ai/status/2131511288928874746",
+      "author": "tyler_read_ai",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "cozy",
+        "simulation",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/darios-horse-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/darios-horse-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/darios-horse-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/darios-horse-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/darios-horse-1.jpg",
+      "screenshot_score": 7.5,
+      "screenshot_score_notes": "Multiple frames reviewed. Clear pet animations and care controls.",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "tyler_read_ai",
+      "remote_likes": 67,
+      "likes_checked": "2026-12-22",
+      "added_at": "2026-12-22T02:28:03.586922Z",
+      "published_at": "2026-12-11T22:07:47.502Z"
+    },
+    {
+      "id": "night-dash",
+      "title": "Night Dash",
+      "description": "Run through a nighttime obstacle course and try to finish the 400 metre sprint.",
+      "play_url": "https://akcodez.github.io/night-dash/",
+      "source_url": "https://github.com/AKCodez/night-dash",
+      "likes_source_url": "https://github.com/AKCodez/night-dash",
+      "author": "AKCodez",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "github",
+      "likes_source": "github",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "runner",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/night-dash-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/night-dash-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/night-dash-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/night-dash-4.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/night-dash-5.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/night-dash-1.jpg",
+      "screenshot_score": 8.1,
+      "screenshot_score_notes": "Multiple frames reviewed. Strong night-time contrast.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 1,
+      "likes_checked": "2026-12-23",
+      "added_at": "2026-12-19"
+    },
+    {
+      "id": "project-aspera",
+      "title": "Project Aspera",
+      "description": "Start an expedition into Glassroot Cavern and explore the Hollow Sea in this playtest.",
+      "play_url": "https://carsonjan.github.io/project-aspera-playtest/",
+      "source_url": "https://github.com/carsonjan/project-aspera-playtest",
+      "likes_source_url": "https://github.com/carsonjan/project-aspera-playtest",
+      "author": "carsonjan",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "github",
+      "likes_source": "github",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "adventure",
+        "demo",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/project-aspera-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/project-aspera-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/project-aspera-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/project-aspera-4.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/project-aspera-5.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/project-aspera-1.jpg",
+      "screenshot_score": 7.4,
+      "screenshot_score_notes": "Multiple frames reviewed. Distinctive cavern scenery.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 0,
+      "likes_checked": "2026-12-23",
+      "added_at": "2026-12-19"
+    },
+    {
+      "id": "polar-shift",
+      "title": "Polar Shift",
+      "description": "Fight alongside three mech teammates in a timed four-on-four battle at Frost Ridge.",
+      "play_url": "https://skynet2000.github.io/polar-shift/",
+      "source_url": "https://x.com/skynet_tiantian/status/2131739596614410344",
+      "likes_source_url": "https://x.com/skynet_tiantian/status/2131739596614410344",
+      "author": "skynet_tiantian",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "shooter",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/polar-shift-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/polar-shift-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/polar-shift-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/polar-shift-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/polar-shift-1.jpg",
+      "screenshot_score": 8.1,
+      "screenshot_score_notes": "Multiple frames reviewed. Icy battlefield and clear scoreboard.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "skynet_tiantian",
+      "remote_likes": 14,
+      "likes_checked": "2026-12-19",
+      "added_at": "2026-12-19T04:53:10.473895Z",
+      "published_at": "2026-12-12T13:15:00.296Z"
+    },
+    {
+      "id": "the-slope",
+      "title": "The Slope",
+      "description": "Steer a snow tube downhill past snowmen and race other riders to the finish.",
+      "play_url": "https://madebysourasith-sudo.github.io/the-slope-classic/",
+      "source_url": "https://x.com/titepommee/status/2131844452687675434",
+      "likes_source_url": "https://x.com/titepommee/status/2131844452687675434",
+      "author": "titepommee",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "racing",
+        "sports",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/the-slope-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/the-slope-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/the-slope-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/the-slope-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/the-slope-1.jpg",
+      "screenshot_score": 8.0,
+      "screenshot_score_notes": "Multiple frames reviewed. Bright snow and clear speed indicator.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "titepommee",
+      "engine": "Three.js",
+      "remote_likes": 23,
+      "likes_checked": "2026-12-19",
+      "added_at": "2026-12-19T04:51:03.231813Z"
+    },
+    {
+      "id": "afterglow-rush",
+      "title": "Afterglow Rush",
+      "description": "Steer through glowing gates, collect coins and line up shots on a neon course.",
+      "play_url": "https://afterglow.joshuapack.com/",
+      "source_url": "https://x.com/MrJoshuaPack/status/2134139007164674377",
+      "likes_source_url": "https://x.com/MrJoshuaPack/status/2134139007164674377",
+      "author": "MrJoshuaPack",
+      "made_with": "astra",
+      "found_via": "Astra 6.3 catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "racing",
+        "arcade",
+        "screenshots"
+      ],
+      "screenshots": [
+        {
+          "path": "screenshots/afterglow-rush-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/afterglow-rush-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/afterglow-rush-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/afterglow-rush-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_path": "screenshots/afterglow-rush-1.jpg",
+      "screenshot_score": 8.0,
+      "screenshot_score_notes": "Multiple frames reviewed. Vivid track lighting and gate markers.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "x_handle": "MrJoshuaPack",
+      "remote_likes": 1,
+      "likes_checked": "2026-12-19",
+      "added_at": "2026-12-19T04:53:34.097957Z",
+      "published_at": "2026-12-19T04:09:24.350Z"
     }
   ],
   "totals": {
-    "count": 873,
+    "count": 903,
     "made_with": {
       "unknown": 420,
       "opus-5.5": 345,
-      "astra": 80,
+      "astra": 110,
       "sonnet-5.5": 12,
       "uncertain": 7,
       "gemini-4-argon": 7,
