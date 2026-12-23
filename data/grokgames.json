@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "scoring_rubric": "screenshot_score 1-10: visual clarity, composition, how well the still shows the game, production polish. NOT gameplay quality.",
   "games": [
     {
@@ -1672,7 +1672,7 @@
       "page_url": "https://sangoku.tokyoaivisuals.club/",
       "iframe": true,
       "iframe_block_reason": null,
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-24",
       "check_result": "working",
       "tags": [
         "cards"
@@ -4937,7 +4937,7 @@
       "tags": [
         "soonlab"
       ],
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-24",
       "check_result": "wrapper_only",
       "play_url_note": "SoonLab wrapper page: banners, then Play Now starts the game",
       "check_note": "Igor marked broken; loads only inside soonlab page with promo popups"
@@ -7648,7 +7648,7 @@
           "created_at": "2026-10-01T03:03:31Z"
         }
       ],
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-24",
       "check_result": "broken",
       "tags": [
         "2-player"
@@ -10094,7 +10094,7 @@
       ],
       "screenshot_score": 4.0,
       "screenshot_score_notes": "Isometric snowy Devias scene with a winged hero, monsters and full hotbar is unmistakably MU Online, though textures are low-res and the HUD is cluttered. | report: Igor marked broken; page loads to LOG IN / PLAY NOW, account needed to play (2026-11-01)",
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-24",
       "check_result": "timeout",
       "requires_login": true,
       "tags": [
@@ -16462,7 +16462,7 @@
         }
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-24",
       "check_result": "timeout"
     },
     {
@@ -19639,7 +19639,11 @@
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-11",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "racing",
+        "multiplayer"
+      ]
     },
     {
       "id": "aimflare",
@@ -19825,7 +19829,10 @@
         }
       ],
       "checked_at": "2026-11-11",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "shooter"
+      ]
     },
     {
       "id": "midnight-apex",
@@ -19974,7 +19981,11 @@
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-11",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "fighting",
+        "arcade"
+      ]
     },
     {
       "id": "voxemon",
@@ -20041,7 +20052,11 @@
         }
       ],
       "checked_at": "2026-11-11",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "rpg",
+        "adventure"
+      ]
     },
     {
       "id": "sonic-cd-little-planet",
@@ -20730,7 +20745,11 @@
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-11",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "racing",
+        "multiplayer"
+      ]
     },
     {
       "id": "bagman",
@@ -20783,7 +20802,11 @@
         }
       ],
       "checked_at": "2026-11-11",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "arcade",
+        "retro"
+      ]
     },
     {
       "id": "junkyard-king-arena",
@@ -20895,7 +20918,11 @@
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-11",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "fighting",
+        "arcade"
+      ]
     },
     {
       "id": "brickbrag",
@@ -21013,7 +21040,11 @@
         }
       ],
       "checked_at": "2026-11-11",
-      "check_result": "wrapper_only"
+      "check_result": "wrapper_only",
+      "tags": [
+        "sandbox",
+        "multiplayer"
+      ]
     },
     {
       "id": "operation-elsewhere",
@@ -21256,7 +21287,11 @@
       "comments": [],
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-12",
-      "check_result": "wrapper_only"
+      "check_result": "wrapper_only",
+      "tags": [
+        "action",
+        "platformer"
+      ]
     },
     {
       "id": "god-of-war-3-pc",
@@ -22132,7 +22167,10 @@
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-11",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation"
+      ]
     },
     {
       "id": "wildhearth",
@@ -22437,7 +22475,12 @@
         }
       ],
       "checked_at": "2026-11-13",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "cozy",
+        "multiplayer",
+        "sports"
+      ]
     },
     {
       "id": "neon-kabuki",
@@ -22596,7 +22639,11 @@
       ],
       "engine_detail": "PixiJS",
       "checked_at": "2026-11-13",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "action",
+        "co-op"
+      ]
     },
     {
       "id": "claude-dreaming",
@@ -22728,7 +22775,11 @@
       "page_url": "https://tcpoole.com/graveyard/",
       "iframe_block_reason": null,
       "checked_at": "2026-11-13",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "sandbox",
+        "multiplayer"
+      ]
     },
     {
       "id": "rps-roguelite",
@@ -22834,7 +22885,11 @@
       "comments": [],
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-13",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "idle",
+        "simulation"
+      ]
     },
     {
       "id": "the-heist",
@@ -23377,7 +23432,10 @@
       "last_seen": "2026-10-14T01:30:00.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-13",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "adventure"
+      ]
     },
     {
       "id": "odyssey-voyage",
@@ -26620,7 +26678,7 @@
         "rec"
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-24",
       "check_result": "broken"
     },
     {
@@ -31645,7 +31703,7 @@
       "id": "mechanics-vs-customers",
       "title": "Mechanics Vs Customers",
       "description": "Auto-repair shop game: check in cars, assign techs to work orders and then defend the garage from angry customers in timed top-down waves. Made with Claude; free in the browser on itch.io.",
-      "play_url": "https://thenollie.itch.io/mechanics-vs-customers",
+      "play_url": "https://quicksavegames.itch.io/mechanics-vs-customers",
       "found_via": "r/ClaudeGameDev Mechanics vs Customers (u/Nollieee)",
       "made_with": "unknown",
       "iframe": true,
@@ -31705,7 +31763,9 @@
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
       "page_url": "https://thenollie.itch.io/mechanics-vs-customers",
-      "embed_url": "https://html-classic.itch.zone/html/19745984/index.html?v=1791925358"
+      "embed_url": "https://html-classic.itch.zone/html/19745984/index.html?v=1791925358",
+      "checked_at": "2026-12-24",
+      "check_result": "working"
     },
     {
       "id": "violent-checkers-nes",
@@ -31812,7 +31872,9 @@
         "2-player"
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "engine_detail": "NES"
+      "engine_detail": "NES",
+      "checked_at": "2026-12-24",
+      "check_result": "working"
     },
     {
       "id": "hoverslam",
@@ -31906,7 +31968,9 @@
       "first_seen": "2026-10-17T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-16T21:03:46.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-24",
+      "check_result": "working"
     },
     {
       "id": "roadster-city",
@@ -31950,7 +32014,9 @@
       "comments": [],
       "first_seen": "2026-10-17T01:30:00.000Z",
       "last_seen": "2026-10-17T01:30:00.000Z",
-      "published_at": "2026-10-16T15:13:21.000Z"
+      "published_at": "2026-10-16T15:13:21.000Z",
+      "checked_at": "2026-12-24",
+      "check_result": "working"
     },
     {
       "id": "sandbox-roadster-argon",
@@ -32062,7 +32128,9 @@
       "tags": [
         "sandbox"
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-24",
+      "check_result": "timeout"
     },
     {
       "id": "pendekar",
@@ -32071,7 +32139,7 @@
       "play_url": "https://pendekar.io/",
       "found_via": "X @masterofnone vibe-coded Terengganu MMORPG",
       "made_with": "unknown",
-      "iframe": true,
+      "iframe": false,
       "category": "mmorpg",
       "platforms": [
         "desktop"
@@ -32114,13 +32182,23 @@
       "first_seen": "2026-10-17T01:30:00.000Z",
       "last_seen": "2026-10-17T01:30:00.000Z",
       "published_at": "2026-10-16T15:22:00.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-24",
+      "check_result": "needs_login",
+      "tags": [
+        "mmo",
+        "rpg",
+        "requires_login"
+      ],
+      "requires_login": true,
+      "iframe_block_reason": "X-Frame-Options DENY",
+      "play_url_note": "Google sign-in required to enter."
     },
     {
       "id": "roadster-launch",
       "title": "Roadster Launch",
       "description": "One-day Opus 5.5 game: launch a roadster down a neon tunnel with boost smoke and land it for a score.",
-      "play_url": "https://nathan6609.github.io/roadster-launch/",
+      "play_url": "https://roadsterarena.dev/",
       "found_via": "X @nathangu76 Opus 5.5 one-day game",
       "made_with": "opus-5.5",
       "iframe": true,
@@ -32157,7 +32235,10 @@
       "comments": [],
       "first_seen": "2026-10-17T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
-      "published_at": "2026-10-16T22:02:52.000Z"
+      "published_at": "2026-10-16T22:02:52.000Z",
+      "checked_at": "2026-12-24",
+      "check_result": "working",
+      "page_url": "https://nathan6609.github.io/roadster-launch/"
     },
     {
       "id": "mecha-royale",
@@ -32343,13 +32424,15 @@
       "first_seen": "2026-10-18T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-17T09:32:05Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-24",
+      "check_result": "timeout"
     },
     {
       "id": "voltane",
       "title": "Voltane",
       "description": "RC car racer in the spirit of Re-Volt (a favourite of the creator): campaign, offline and online modes and local split screen, with small cars smashing through suburban streets. Built in under a month with Opus 5.5; the creator says Opus 5.5 also made a one-shot trailer of the campaign mode.",
-      "play_url": "https://playvoltane.com/",
+      "play_url": "https://playvoltane.com/play/",
       "found_via": "r/aigamedev Opus 5.5 RC car game (u/MacXou34)",
       "made_with": "opus-5.5",
       "iframe": false,
@@ -32531,7 +32614,10 @@
       "published_at": "2026-10-17T09:38:58Z",
       "tags": [
         "2-player"
-      ]
+      ],
+      "checked_at": "2026-12-24",
+      "check_result": "working",
+      "page_url": "https://playvoltane.com/"
     },
     {
       "id": "frontline-zero",
@@ -32690,7 +32776,9 @@
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-17T02:19:59Z",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "engine_detail": "webrts"
+      "engine_detail": "webrts",
+      "checked_at": "2026-12-24",
+      "check_result": "wrapper_only"
     },
     {
       "id": "simtower-browser-port",
@@ -32830,7 +32918,9 @@
       "first_seen": "2026-10-18T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-15T07:32:12Z",
-      "video_note": "fps fix 2026-10-21: headless recording measured ~10.0 unique fps during motion (mpdecimate on raw Playwright webm); re-encoded sped up 3x (target 30fps, capped at 4x) to 14.3s, no audio"
+      "video_note": "fps fix 2026-10-21: headless recording measured ~10.0 unique fps during motion (mpdecimate on raw Playwright webm); re-encoded sped up 3x (target 30fps, capped at 4x) to 14.3s, no audio",
+      "checked_at": "2026-12-24",
+      "check_result": "working"
     },
     {
       "id": "insert-soul",
@@ -32934,7 +33024,9 @@
       "tags": [
         "itchio"
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-24",
+      "check_result": "wrapper_only"
     },
     {
       "id": "way-of-the-river",
@@ -32983,7 +33075,9 @@
       "tags": [
         "rec"
       ],
-      "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 17.72 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 1.69x (was 1x), output 22.6 unique fps at 30 fps, 31.1 s, no audio. trimmed to 30s (2026-10-26)"
+      "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 17.72 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 1.69x (was 1x), output 22.6 unique fps at 30 fps, 31.1 s, no audio. trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-24",
+      "check_result": "working"
     },
     {
       "id": "grid-surf-io",
@@ -33028,7 +33122,9 @@
       "comments": [],
       "first_seen": "2026-10-18T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
-      "published_at": "2026-10-15T09:47:29Z"
+      "published_at": "2026-10-15T09:47:29Z",
+      "checked_at": "2026-12-24",
+      "check_result": "broken"
     },
     {
       "id": "easy-cargo",
@@ -33088,7 +33184,9 @@
       "first_seen": "2026-10-18T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-16T15:30:57Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-24",
+      "check_result": "working"
     },
     {
       "id": "apostle-holdout",
@@ -53461,7 +53559,7 @@
       "published_at": "2026-10-26T23:17:52.000Z",
       "author_note": "Poster @prodsystems_ shared it; the creator is described only as a solo developer in Korea.",
       "tags": [],
-      "checked_at": "2026-12-23",
+      "checked_at": "2026-12-24",
       "check_result": "working"
     },
     {
@@ -68923,8 +69021,8 @@
       ],
       "video_note": "Creator X clip starting at 1s, H.264 CRF 28, faststart",
       "screenshot_path": "videos/low-sun.jpg",
-      "screenshot_score": 8.3,
-      "screenshot_score_notes": "multi-frame: Five sampled frames show distinct day and neon streets, drifting and airborne crashes with strong car silhouettes.",
+      "screenshot_score": 9.5,
+      "screenshot_score_notes": "multi-frame: Five sampled frames show distinct day and neon streets, drifting and airborne crashes with strong car silhouettes. | admin: Igor set 9.5 on 2026-12-23 (bot score was 8.3)",
       "checked_at": "2026-12-19",
       "check_result": "working",
       "added_at": "2026-12-19",
@@ -73519,10 +73617,339 @@
       "engine": "Three.js",
       "first_seen": "2026-12-22",
       "added_at": "2026-12-22T00:50:21.243027Z"
+    },
+    {
+      "id": "wreckchair",
+      "title": "Wreckchair",
+      "description": "Ram rival wheelchairs from behind to launch their drivers. Dodge the walls as the arena closes in.",
+      "play_url": "https://wreckchair.vercel.app/",
+      "source_url": "https://x.com/RobinDenmark/status/2135387765554458899",
+      "likes_source_url": "https://x.com/RobinDenmark/status/2135387765554458899",
+      "found_via": "X @threejs",
+      "found_via_network": "x",
+      "author": "RobinDenmark",
+      "x_handle": "RobinDenmark",
+      "remote_likes": 225,
+      "comment_count": 28,
+      "comments": [
+        {
+          "author": "ItsMeTazzDev",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI a wheelchair demolition derby is not what i expected to see today",
+          "url": "https://x.com/ItsMeTazzDev/status/2135800603502891286"
+        },
+        {
+          "author": "RobinDenmark",
+          "text": "@ItsMeTazzDev @threejs @claudeai @ClaudeDevs @Blender @MeshyAI I'm not sure whether that's a good or a bad thing? 😅",
+          "url": "https://x.com/RobinDenmark/status/2135815166763905378"
+        },
+        {
+          "author": "ItsMeTazzDev",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI its definitely fun 😂",
+          "url": "https://x.com/ItsMeTazzDev/status/2135816328238039448"
+        },
+        {
+          "author": "SaveThePlatypi",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI Did is say how it made the models, or did it find a source for them?",
+          "url": "https://x.com/SaveThePlatypi/status/2135751403020955750"
+        },
+        {
+          "author": "RobinDenmark",
+          "text": "@SaveThePlatypi @threejs @claudeai @ClaudeDevs @Blender @MeshyAI It created them using Meshy. It had access to Blender, Meshy and Elevenlabs.",
+          "url": "https://x.com/RobinDenmark/status/2135759382592041448"
+        },
+        {
+          "author": "POSTER9001",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI You are very talented.",
+          "url": "https://x.com/POSTER9001/status/2135746384213233949"
+        },
+        {
+          "author": "Harraheed",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI This is mine, simple if you've got a few mins to kill.\nHold to control jump height, double jump, and unleash a 360° laser katana slash.\nWorks on mobile & desktop with a live 10 Closest Players leaderboard, Daily Seeded Dojo, and private Leagues: https://t.co/8SfYTH8iAa",
+          "url": "https://x.com/Harraheed/status/2135745580584325262"
+        },
+        {
+          "author": "RobinDenmark",
+          "text": "@Harraheed @threejs @claudeai @ClaudeDevs @Blender @MeshyAI That's literally so addictive! 😀",
+          "url": "https://x.com/RobinDenmark/status/2135759862734733699"
+        },
+        {
+          "author": "klemend",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI 9 hours later, another slop 😂",
+          "url": "https://x.com/klemend/status/2135744873206575562"
+        },
+        {
+          "author": "trashmangamer",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI This is that switch 2 wheelchair game without the basketball or whatever. \n\nCool. We need more \"disabled people destruction\" games",
+          "url": "https://x.com/trashmangamer/status/2135724403593740730"
+        },
+        {
+          "author": "polygrafix",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI That is just crazy, This is a one shot prompt? or you gave it direction?",
+          "url": "https://x.com/polygrafix/status/2135658770298748971"
+        },
+        {
+          "author": "RobinDenmark",
+          "text": "@polygrafix @threejs @claudeai @ClaudeDevs @Blender @MeshyAI Basically one shot. It already had Blender, Meshy and Elevenlabds access. Only did one polish run on the audience.",
+          "url": "https://x.com/RobinDenmark/status/2135760418681520330"
+        },
+        {
+          "author": "rngCalrissian",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI And how much did it cost",
+          "url": "https://x.com/rngCalrissian/status/2135652043947745371"
+        },
+        {
+          "author": "RobinDenmark",
+          "text": "@rngCalrissian @threejs @claudeai @ClaudeDevs @Blender @MeshyAI 24% weekly and around 900 Meshy credits. I didnt check Elevenlabs, but not much.",
+          "url": "https://x.com/RobinDenmark/status/2135760654271123926"
+        },
+        {
+          "author": "Randomphantom6",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI Ok gotta say this one looks not slop and almost like it could come from Nintendo.",
+          "url": "https://x.com/Randomphantom6/status/2135613492703219991"
+        },
+        {
+          "author": "DoubleDPads",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI How do you even get character models? Every AI I've used looks atrocious for basic characters.",
+          "url": "https://x.com/DoubleDPads/status/2135600682157707349"
+        },
+        {
+          "author": "DustinWintjdbc",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI link",
+          "url": "https://x.com/DustinWintjdbc/status/2135590541362639186"
+        },
+        {
+          "author": "FabGeorjon",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI Nice!! ! Did you use external libraries for sounds and 3d etc?",
+          "url": "https://x.com/FabGeorjon/status/2135584629868408967"
+        },
+        {
+          "author": "titobelgrave",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI Didn't know what to expect, but that was good fun, played to the end with a controller, and yes as most said it's unbalanced, but curious about it.",
+          "url": "https://x.com/titobelgrave/status/2135530291913539697"
+        },
+        {
+          "author": "zenith_apex__",
+          "text": "@RobinDenmark @threejs @claudeai @ClaudeDevs @Blender @MeshyAI was fun",
+          "url": "https://x.com/zenith_apex__/status/2135513250804445506"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-24",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/RobinDenmark/status/2135387765554458899",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/RobinDenmark/status/2135387765554458899",
+        "verified": true
+      },
+      "tags": [
+        "threejs",
+        "fighting",
+        "arcade"
+      ],
+      "video_path": "videos/wreckchair.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/RobinDenmark/status/2135387765554458899",
+      "video_poster": "videos/wreckchair.jpg",
+      "videos": [
+        {
+          "path": "videos/wreckchair.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/wreckchair.jpg",
+      "screenshot_score": 8.5,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Distinctive drivers and brightly marked arena edges stand out through the sparks and collisions.",
+      "checked_at": "2026-12-24",
+      "check_result": "working",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "added_at": "2026-12-23T01:37:45.140742Z",
+      "published_at": "2026-12-22T14:51:31.551Z"
+    },
+    {
+      "id": "sledrocket",
+      "title": "Sled Rocket",
+      "description": "Steer a rocket sled down snowy slopes, tuck for speed and save a two-second boost for the straights.",
+      "play_url": "https://steedstudio.com/play/sledrocket/",
+      "source_url": "https://x.com/HalitGumus/status/2134388717234086250",
+      "likes_source_url": "https://x.com/HalitGumus/status/2134388717234086250",
+      "found_via": "X keyword search",
+      "found_via_network": "x",
+      "author": "HalitGumus",
+      "x_handle": "HalitGumus",
+      "remote_likes": 13,
+      "comment_count": 2,
+      "comments": [
+        {
+          "author": "HalitGumus",
+          "url": "https://x.com/HalitGumus/status/2134622787582955756",
+          "text": "Fable 5.2 laid the foundation: the first map, terrain generation and the sled/rocket mechanics. Then Opus 5.5 took over for all the iteration: tweaks, fixes, UI and menus. Different strengths, great combo 🏔️🚀"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-24",
+      "browser_playable": true,
+      "iframe": false,
+      "made_with": "fable-5.2",
+      "made_with_source": "https://x.com/HalitGumus/status/2134388717234086250",
+      "model_attribution": {
+        "name": "Fable 5.2",
+        "url": "https://x.com/HalitGumus/status/2134388717234086250",
+        "verified": true
+      },
+      "tags": [
+        "racing",
+        "sports",
+        "mobile"
+      ],
+      "video_path": "videos/sledrocket.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/HalitGumus/status/2134388717234086250",
+      "video_poster": "videos/sledrocket.jpg",
+      "videos": [
+        {
+          "path": "videos/sledrocket.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/sledrocket.jpg",
+      "screenshot_score": 8.2,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Long alpine shadows and snow trails give the downhill runs depth. The sled is small against the slopes.",
+      "checked_at": "2026-12-24",
+      "check_result": "working",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "iframe_block_reason": "X-Frame-Options DENY and CSP frame-ancestors 'none'.",
+      "engine": "Three.js",
+      "added_at": "2026-12-22T01:05:07.855418Z"
+    },
+    {
+      "id": "robotennis-web",
+      "title": "Robo Tennis",
+      "description": "Time serves, returns and smashes against a robot opponent on the red court at the Robo Open.",
+      "play_url": "https://robotennis-web.vercel.app/",
+      "source_url": "https://x.com/chongdashu/status/2095474932356669677",
+      "likes_source_url": "https://x.com/chongdashu/status/2095474932356669677",
+      "found_via": "VibeGameDev showcase via X",
+      "found_via_network": "x",
+      "author": "chongdashu",
+      "x_handle": "chongdashu",
+      "remote_likes": 100,
+      "comment_count": 10,
+      "comments": [
+        {
+          "author": "_kidrah_24",
+          "text": "@chongdashu bro this is good",
+          "url": "https://x.com/_kidrah_24/status/2095748911344542088"
+        },
+        {
+          "author": "chongdashu",
+          "text": "@_kidrah_24 Cheers bro!",
+          "url": "https://x.com/chongdashu/status/2095751809428312562"
+        },
+        {
+          "author": "_kidrah_24",
+          "text": "@chongdashu Bro i made a game would you be up to try it ?",
+          "url": "https://x.com/_kidrah_24/status/2095756764226744459"
+        },
+        {
+          "author": "LowellHeddings",
+          "text": "@chongdashu this is impressive!",
+          "url": "https://x.com/LowellHeddings/status/2095707138446242041"
+        },
+        {
+          "author": "imad13415",
+          "text": "@chongdashu Hey! I'm a game developer , and I also build games using Claude Code and vibe coding. I have some projects in mind and would love for us to team up as partners in game development, create our own logo and work together on making games and tools to publish them. What do you think?",
+          "url": "https://x.com/imad13415/status/2095670187324235998"
+        },
+        {
+          "author": "SoloDevelling",
+          "text": "@chongdashu It's pretty fun actually!",
+          "url": "https://x.com/SoloDevelling/status/2095503125096624400"
+        },
+        {
+          "author": "chongdashu",
+          "text": "@SoloDevelling Glad you like it!",
+          "url": "https://x.com/chongdashu/status/2095520044130427091"
+        },
+        {
+          "author": "blackbox_lab",
+          "text": "@chongdashu seven tools and it actually runs in a browser, that is the impressive part. blender mcp doing the asset step means the boring cleanup pass is still yours, it just arrives sooner. the toolchain is longer than the game loop.",
+          "url": "https://x.com/blackbox_lab/status/2095497424101847160"
+        },
+        {
+          "author": "CryptoMegaSurge",
+          "text": "@chongdashu 💪💪💪 https://t.co/itTOhE2FUx",
+          "url": "https://x.com/CryptoMegaSurge/status/2095494887865242062"
+        },
+        {
+          "author": "chongdashu",
+          "text": "@CryptoMegaSurge Lol! It's a feature not a bug",
+          "url": "https://x.com/chongdashu/status/2095510392277750006"
+        },
+        {
+          "author": "dev_mep",
+          "text": "@chongdashu I would also recommend Gemini for background music.",
+          "url": "https://x.com/dev_mep/status/2095493210533486641"
+        },
+        {
+          "author": "lofihashbloom",
+          "text": "@chongdashu Fun! I think it could evolve into something more arcade like windjammer",
+          "url": "https://x.com/lofihashbloom/status/2095490968447275443"
+        },
+        {
+          "author": "chongdashu",
+          "text": "@lofihashbloom never heard of windjammer! will check it out!",
+          "url": "https://x.com/chongdashu/status/2095503049964040658"
+        },
+        {
+          "author": "ZayahNelson0",
+          "text": "@chongdashu day/night + reactive crowds off an iterate pass is wild. how many passes before the ball physics stopped being weird? going to try the link now",
+          "url": "https://x.com/ZayahNelson0/status/2095481868980257077"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-24",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "fable-5.1",
+      "made_with_source": "https://x.com/chongdashu/status/2095474932356669677",
+      "model_attribution": {
+        "name": "Fable 5.1",
+        "url": "https://x.com/chongdashu/status/2095474932356669677",
+        "verified": true
+      },
+      "tags": [
+        "sports",
+        "arcade"
+      ],
+      "video_path": "videos/robotennis-web.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/chongdashu/status/2095474932356669677",
+      "video_poster": "videos/robotennis-web.jpg",
+      "videos": [
+        {
+          "path": "videos/robotennis-web.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/robotennis-web.jpg",
+      "screenshot_score": 7.9,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Clear ball marker and long shadows on a warm red court, with a colorful robot crowd.",
+      "checked_at": "2026-12-24",
+      "check_result": "working",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "engine": "Unity",
+      "added_at": "2026-12-22T01:06:20.151756Z",
+      "published_at": "2026-09-03T11:32:10.572Z"
     }
   ],
   "totals": {
-    "count": 935,
+    "count": 938,
     "made_with": {
       "unknown": 420,
       "opus-5.5": 346,
@@ -73531,7 +73958,9 @@
       "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 2,
-      "opus-5.6": 4
+      "opus-5.6": 5,
+      "fable-5.2": 1,
+      "fable-5.1": 1
     }
   },
   "removed": [
