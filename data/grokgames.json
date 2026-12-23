@@ -72640,7 +72640,8 @@
       "iframe": true,
       "tags": [
         "simulation",
-        "cozy"
+        "cozy",
+        "chinese"
       ],
       "video_path": "videos/yuguang-islands.mp4",
       "video_poster": "videos/yuguang-islands.jpg",
@@ -72653,8 +72654,8 @@
         }
       ],
       "screenshot_path": "videos/yuguang-islands.jpg",
-      "screenshot_score": 8.3,
-      "screenshot_score_notes": "Rated across multiple gameplay frames. Bright harbor details and clear water bring the fishing village to life.",
+      "screenshot_score": 7.3,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Bright harbor details and clear water bring the fishing village to life. | Chinese-only essential controls or instructions (-1 point)",
       "last_seen": "2026-12-23",
       "checked_at": "2026-12-23",
       "check_result": "working",
