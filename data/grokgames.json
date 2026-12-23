@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-23",
   "scoring_rubric": "screenshot_score 1-10: visual clarity, composition, how well the still shows the game, production polish. NOT gameplay quality.",
   "games": [
     {
@@ -1672,7 +1672,7 @@
       "page_url": "https://sangoku.tokyoaivisuals.club/",
       "iframe": true,
       "iframe_block_reason": null,
-      "checked_at": "2026-12-18",
+      "checked_at": "2026-12-23",
       "check_result": "working",
       "tags": [
         "cards"
@@ -4937,7 +4937,7 @@
       "tags": [
         "soonlab"
       ],
-      "checked_at": "2026-12-18",
+      "checked_at": "2026-12-23",
       "check_result": "wrapper_only",
       "play_url_note": "SoonLab wrapper page: banners, then Play Now starts the game",
       "check_note": "Igor marked broken; loads only inside soonlab page with promo popups"
@@ -7648,7 +7648,7 @@
           "created_at": "2026-10-01T03:03:31Z"
         }
       ],
-      "checked_at": "2026-12-18",
+      "checked_at": "2026-12-23",
       "check_result": "broken",
       "tags": [
         "2-player"
@@ -10094,8 +10094,8 @@
       ],
       "screenshot_score": 4.0,
       "screenshot_score_notes": "Isometric snowy Devias scene with a winged hero, monsters and full hotbar is unmistakably MU Online, though textures are low-res and the HUD is cluttered. | report: Igor marked broken; page loads to LOG IN / PLAY NOW, account needed to play (2026-11-01)",
-      "checked_at": "2026-12-18",
-      "check_result": "needs_login",
+      "checked_at": "2026-12-23",
+      "check_result": "timeout",
       "requires_login": true,
       "tags": [
         "mmo",
@@ -13081,7 +13081,11 @@
       "screenshot_score": 5,
       "screenshot_score_notes": "Vertical neon synthwave screen with a pink pig on a pogo spring and a TAP TO POGO prompt; cute and clear but narrow.",
       "checked_at": "2026-11-05",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "platformer",
+        "claude-artifact"
+      ]
     },
     {
       "id": "sky-reach",
@@ -13409,7 +13413,11 @@
       "screenshot_score_notes": "Black-and-white view through a car windshield into falling snow and pines with a dreamcatcher hanging; atmospheric but grainy.",
       "comment_count": 5,
       "checked_at": "2026-11-06",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation",
+        "threejs"
+      ]
     },
     {
       "id": "flap-nyc",
@@ -13470,7 +13478,10 @@
         }
       ],
       "checked_at": "2026-11-06",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "arcade"
+      ]
     },
     {
       "id": "clawd-rpg",
@@ -13741,7 +13752,11 @@
       "screenshot_score": 5,
       "screenshot_score_notes": "Town-builder trailer frame; clear but not flashy.",
       "checked_at": "2026-11-06",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation",
+        "strategy"
+      ]
     },
     {
       "id": "lanterns-of-aldermere",
@@ -13927,7 +13942,11 @@
       "screenshot_score_notes": "Bright low-poly Palm Bay beach city with palm boardwalk and toy cars; clear open-world showcase.",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-06",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "sandbox",
+        "action"
+      ]
     },
     {
       "id": "kingbots",
@@ -14364,7 +14383,11 @@
         }
       ],
       "checked_at": "2026-11-07",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "adventure",
+        "racing"
+      ]
     },
     {
       "id": "unburied",
@@ -14573,7 +14596,10 @@
         }
       ],
       "checked_at": "2026-11-07",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation"
+      ]
     },
     {
       "id": "rally-road-rash",
@@ -14856,7 +14882,12 @@
       "screenshot_score_notes": "admin: Igor set 8.9 on 2026-11-01. Blocky first-person rifle view over a voxel fortress with team HUD, minimap and hotbar; busy but clearly a voxel shooter. (admin: Igor set 8.9 on 2026-11-01; bot score was 7)",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-08",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "multiplayer",
+        "sandbox",
+        "shooter"
+      ]
     },
     {
       "id": "quake-iii-arena",
@@ -16431,8 +16462,8 @@
         }
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-11-09",
-      "check_result": "broken"
+      "checked_at": "2026-12-23",
+      "check_result": "timeout"
     },
     {
       "id": "the-simpsons-hit-run",
@@ -16620,7 +16651,12 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "engine_detail": "React",
       "checked_at": "2026-11-08",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "mmo",
+        "rpg",
+        "retro"
+      ]
     },
     {
       "id": "kosighost",
@@ -16758,7 +16794,11 @@
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-08",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "racing",
+        "multiplayer"
+      ]
     },
     {
       "id": "drawdown",
@@ -17029,7 +17069,10 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "engine_detail": "Rive",
       "checked_at": "2026-11-08",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "minigames"
+      ]
     },
     {
       "id": "vibesail",
@@ -17214,7 +17257,11 @@
         }
       ],
       "checked_at": "2026-11-08",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation",
+        "racing"
+      ]
     },
     {
       "id": "vector-anti-gravity-racing",
@@ -18272,7 +18319,11 @@
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-08",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "sandbox",
+        "adventure"
+      ]
     },
     {
       "id": "gameer-museum-heist",
@@ -18822,7 +18873,11 @@
       ],
       "engine_detail": "Bevy",
       "checked_at": "2026-11-08",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "fighting",
+        "retro"
+      ]
     },
     {
       "id": "grayfall",
@@ -19393,7 +19448,11 @@
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-08",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation",
+        "adventure"
+      ]
     },
     {
       "id": "san-theft-auto",
@@ -26561,7 +26620,7 @@
         "rec"
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-11-16",
+      "checked_at": "2026-12-23",
       "check_result": "broken"
     },
     {
@@ -27584,7 +27643,9 @@
       ],
       "first_seen": "2026-10-16T01:30:00.000Z",
       "last_seen": "2026-10-16T01:30:00.000Z",
-      "published_at": "2026-10-13T21:20:44Z"
+      "published_at": "2026-10-13T21:20:44Z",
+      "checked_at": "2026-12-23",
+      "check_result": "wrapper_only"
     },
     {
       "id": "imjin-war",
@@ -28309,7 +28370,9 @@
       "last_seen": "2026-10-16T01:30:00.000Z",
       "published_at": "2026-10-15T07:30:50Z",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "engine_detail": "OpenGL"
+      "engine_detail": "OpenGL",
+      "checked_at": "2026-12-23",
+      "check_result": "wrapper_only"
     },
     {
       "id": "neta-s",
@@ -28561,7 +28624,9 @@
       "first_seen": "2026-10-16T01:30:00.000Z",
       "last_seen": "2026-10-17T01:30:00.000Z",
       "published_at": "2026-10-16T05:54:46Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-23",
+      "check_result": "wrapper_only"
     },
     {
       "id": "wta-lou15",
@@ -29345,7 +29410,9 @@
       ],
       "first_seen": "2026-10-16T01:30:00.000Z",
       "last_seen": "2026-10-16T01:30:00.000Z",
-      "published_at": "2026-10-15T14:55:52Z"
+      "published_at": "2026-10-15T14:55:52Z",
+      "checked_at": "2026-12-23",
+      "check_result": "wrapper_only"
     },
     {
       "id": "age-of-wars-3d",
@@ -30538,7 +30605,9 @@
       ],
       "video_note": "fps fix 2026-10-21: headless recording measured ~7.3 unique fps during motion (mpdecimate on raw Playwright webm); re-encoded sped up 4x (target 30fps, capped at 4x) to 17.7s, no audio",
       "page_url": "https://befuddlebug.itch.io/impossible-journey-machine",
-      "embed_url": "https://html-classic.itch.zone/html/20244396/index.html?v=1793665915"
+      "embed_url": "https://html-classic.itch.zone/html/20244396/index.html?v=1793665915",
+      "checked_at": "2026-12-23",
+      "check_result": "timeout"
     },
     {
       "id": "blood-and-sand",
@@ -30599,7 +30668,9 @@
       "first_seen": "2026-10-17T01:30:00.000Z",
       "last_seen": "2026-10-17T01:30:00.000Z",
       "published_at": "2026-10-13T18:32:24Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-23",
+      "check_result": "working"
     },
     {
       "id": "wordio",
@@ -30668,7 +30739,9 @@
       "published_at": "2026-10-16T19:30:48Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "page_url": "https://wordiogame.com/",
-      "iframe_block_reason": null
+      "iframe_block_reason": null,
+      "checked_at": "2026-12-23",
+      "check_result": "blank"
     },
     {
       "id": "clawd-gaiden",
@@ -30730,7 +30803,9 @@
       "tags": [
         "rec"
       ],
-      "video_note": "fps fix 2026-10-21: headless recording measured ~8.2 unique fps during motion (mpdecimate on raw Playwright webm); re-encoded sped up 3.66x (target 30fps, capped at 4x) to 12.5s, no audio"
+      "video_note": "fps fix 2026-10-21: headless recording measured ~8.2 unique fps during motion (mpdecimate on raw Playwright webm); re-encoded sped up 3.66x (target 30fps, capped at 4x) to 12.5s, no audio",
+      "checked_at": "2026-12-23",
+      "check_result": "timeout"
     },
     {
       "id": "relay-gate",
@@ -30775,7 +30850,9 @@
       "first_seen": "2026-10-17T01:30:00.000Z",
       "last_seen": "2026-10-17T01:30:00.000Z",
       "published_at": "2026-10-13T21:23:15Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-23",
+      "check_result": "working"
     },
     {
       "id": "arrowshift",
@@ -30926,7 +31003,9 @@
       "tags": [
         "rec"
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-23",
+      "check_result": "wrapper_only"
     },
     {
       "id": "dead-hertz",
@@ -31216,7 +31295,9 @@
         "itchio"
       ],
       "page_url": "https://capitanuncino.itch.io/handvoll",
-      "embed_url": "https://html-classic.itch.zone/html/20414000/index.html?v=1794306536"
+      "embed_url": "https://html-classic.itch.zone/html/20414000/index.html?v=1794306536",
+      "checked_at": "2026-12-23",
+      "check_result": "timeout"
     },
     {
       "id": "hexshroom",
@@ -31282,7 +31363,9 @@
       ],
       "first_seen": "2026-10-17T01:30:00.000Z",
       "last_seen": "2026-10-17T01:30:00.000Z",
-      "published_at": "2026-10-16T20:54:54Z"
+      "published_at": "2026-10-16T20:54:54Z",
+      "checked_at": "2026-12-23",
+      "check_result": "working"
     },
     {
       "id": "robot-shooter-kodblue",
@@ -31343,7 +31426,9 @@
       "published_at": "2026-10-16T16:15:51Z",
       "tags": [
         "itchio"
-      ]
+      ],
+      "checked_at": "2026-12-23",
+      "check_result": "wrapper_only"
     },
     {
       "id": "out-of-pixkrieg",
@@ -31482,7 +31567,9 @@
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-16T15:38:02Z",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "engine_detail": "wgpu"
+      "engine_detail": "wgpu",
+      "checked_at": "2026-12-23",
+      "check_result": "wrapper_only"
     },
     {
       "id": "speedorama",
@@ -31550,7 +31637,9 @@
       "first_seen": "2026-10-17T01:30:00.000Z",
       "last_seen": "2026-10-17T01:30:00.000Z",
       "published_at": "2026-10-16T05:01:46Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-23",
+      "check_result": "working"
     },
     {
       "id": "mechanics-vs-customers",
@@ -32877,8 +32966,8 @@
           "notes": "Painted moonlit shrine courtyard with cherry blossoms and lanterns, two samurai trading strikes under health bars and touch buttons; atmospheric. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating)."
         }
       ],
-      "screenshot_score": 6,
-      "screenshot_score_notes": "Painted moonlit shrine courtyard with cherry blossoms and lanterns, two samurai trading strikes under health bars and touch buttons; atmospheric. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
+      "screenshot_score": 4.1,
+      "screenshot_score_notes": "Painted moonlit shrine courtyard with cherry blossoms and lanterns, two samurai trading strikes under health bars and touch buttons; atmospheric. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating). | admin: Igor set 4.1 on 2026-12-18 (bot score was 6)",
       "found_via_network": "reddit",
       "author": "Dapper-Ad5298",
       "author_source": "https://www.reddit.com/user/Dapper-Ad5298/",
@@ -53372,7 +53461,7 @@
       "published_at": "2026-10-26T23:17:52.000Z",
       "author_note": "Poster @prodsystems_ shared it; the creator is described only as a solo developer in Korea.",
       "tags": [],
-      "checked_at": "2026-12-18",
+      "checked_at": "2026-12-23",
       "check_result": "working"
     },
     {
@@ -67735,11 +67824,12 @@
       "video_note": "found X clip trimmed 41s->30s H.264 720p CRF28 +faststart; poster at t=8s",
       "screenshot_score": 7.4,
       "screenshot_score_notes": "multi-frame: third-person kite flight over Dawn Reef at golden hour, singing free trapped mantas, ocean islands and soft cel-shaded sky; readable loop, Crayon polish without deep combat. Rated from creator clip frames.",
-      "checked_at": "2026-11-04",
-      "check_result": "working",
+      "checked_at": "2026-12-23",
+      "check_result": "wrapper_only",
       "added_at": "2026-11-04",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-04",
+      "screenshot_path": "videos/skywake.jpg"
     },
     {
       "id": "glass-break",
@@ -67786,11 +67876,12 @@
       "video_note": "found X clip 27s H.264 720p CRF28 +faststart; poster at t=5s",
       "screenshot_score": 7.2,
       "screenshot_score_notes": "multi-frame: first-person golden-hour bottle range, slow-mo shatter and muzzle flash, procedural audio callout; simple loop but satisfying break feel. Rated from creator clip frames.",
-      "checked_at": "2026-11-04",
+      "checked_at": "2026-12-23",
       "check_result": "working",
       "added_at": "2026-11-04",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-04",
+      "screenshot_path": "videos/glass-break.jpg"
     },
     {
       "id": "airsup-fulfilment-center",
@@ -69246,18 +69337,542 @@
       "added_at": "2026-12-19",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19"
+    },
+    {
+      "id": "alien-breach",
+      "title": "Alien Breach",
+      "description": "Fight through quarantined corridors aboard Pelagos 07. Muzzle flashes and the glow of approaching creatures light your way.",
+      "play_url": "https://alien-breach.vercel.app/",
+      "source_url": "https://x.com/marco_fugaro/status/2135375232512770551",
+      "likes_source_url": "https://x.com/marco_fugaro/status/2135375232512770551",
+      "found_via": "X @threejs",
+      "found_via_network": "x",
+      "author": "marco_fugaro",
+      "x_handle": "marco_fugaro",
+      "remote_likes": 32,
+      "comment_count": 6,
+      "comments": [
+        {
+          "author": "marco_fugaro",
+          "text": "Alien Breach",
+          "url": "https://x.com/marco_fugaro/status/2135375379380519213"
+        },
+        {
+          "author": "Nick_Dauphin",
+          "text": "Did you solve it or did your slop generator tell you know it solved it?",
+          "url": "https://x.com/Nick_Dauphin/status/2135488086867894633"
+        },
+        {
+          "author": "RonesRexouium",
+          "text": "> AI\n\n> \"non-slop\"",
+          "url": "https://x.com/RonesRexouium/status/2135503270475178316"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-23",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "astra",
+      "made_with_source": "https://x.com/marco_fugaro/status/2135375232512770551",
+      "tags": [
+        "threejs",
+        "shooter",
+        "horror"
+      ],
+      "video_path": "videos/alien-breach.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/marco_fugaro/status/2135375232512770551",
+      "video_poster": "videos/alien-breach.jpg",
+      "videos": [
+        {
+          "path": "videos/alien-breach.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/alien-breach.jpg",
+      "screenshot_score": 8.3,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Distinctive orbital opening, detailed greenhouse and corridors, readable first-person weapon and lighting.",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "engine": "Three.js",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "added_at": "2026-12-23T01:37:45.140742Z",
+      "published_at": "2026-12-22T14:01:43.441Z"
+    },
+    {
+      "id": "feeling-free",
+      "title": "Citadel Breeze",
+      "description": "Cycle across bright alpine meadows beside the towers and ramparts of a white citadel.",
+      "play_url": "https://feeling-free.wasmer.app/",
+      "source_url": "https://x.com/thebuggeddev/status/2126560362988527728",
+      "likes_source_url": "https://x.com/thebuggeddev/status/2126560362988527728",
+      "found_via": "X keyword search",
+      "found_via_network": "x",
+      "author": "thebuggeddev",
+      "x_handle": "thebuggeddev",
+      "remote_likes": 467,
+      "comment_count": 29,
+      "comments": [
+        {
+          "author": "Glimsnatch",
+          "text": "@thebuggeddev https://t.co/4v8xUzcg2W",
+          "likes": 0,
+          "url": "https://x.com/Glimsnatch/status/2127096772510273673",
+          "created_at": "Sun Nov 29 17:46:04 +0000 2026"
+        },
+        {
+          "author": "HeyNemoAI",
+          "text": "@thebuggeddev Gemini is really the most talked about this week",
+          "likes": 0,
+          "url": "https://x.com/HeyNemoAI/status/2126870143443804421",
+          "created_at": "Sun Nov 29 02:45:32 +0000 2026"
+        },
+        {
+          "author": "benteisheuer",
+          "text": "@thebuggeddev Not trying to be that guy but this still doesn’t look remotely as good. The difference between something looking great at the very first glance and it being good enough for people to actually want to use it is bigger than it seems",
+          "likes": 0,
+          "url": "https://x.com/benteisheuer/status/2126829221230330282",
+          "created_at": "Sun Nov 29 00:02:55 +0000 2026"
+        },
+        {
+          "author": "kenarnotlari",
+          "text": "@thebuggeddev I made a cute game using Gemini 4 Neon, I'd like to hear your thoughts.\nhttps://t.co/rGP87SXmWT",
+          "likes": 0,
+          "url": "https://x.com/kenarnotlari/status/2126781215625957843",
+          "created_at": "Sat Nov 28 20:52:10 +0000 2026"
+        },
+        {
+          "author": "NafisRayan123",
+          "text": "@thebuggeddev can we enhance or make the props quality better like in the video?",
+          "likes": 1,
+          "url": "https://x.com/NafisRayan123/status/2126741608263795087",
+          "created_at": "Sat Nov 28 18:14:47 +0000 2026"
+        },
+        {
+          "author": "thebuggeddev",
+          "text": "@NafisRayan123 We can certainly do that, but I've run out of credits, so I couldn't try it further :D",
+          "likes": 1,
+          "url": "https://x.com/thebuggeddev/status/2126743584380739959",
+          "created_at": "Sat Nov 28 18:22:38 +0000 2026"
+        },
+        {
+          "author": "solarfren69420",
+          "text": "@thebuggeddev whoa the scale is almost there...pretty close now",
+          "likes": 0,
+          "url": "https://x.com/solarfren69420/status/2126737856433734118",
+          "created_at": "Sat Nov 28 17:59:52 +0000 2026"
+        },
+        {
+          "author": "GMIDave",
+          "text": "@thebuggeddev this is absolutely mindblowing\n\nwow! 😳 https://t.co/KhEYyGTrSR",
+          "likes": 3,
+          "url": "https://x.com/GMIDave/status/2126623436382322791",
+          "created_at": "Sat Nov 28 10:25:12 +0000 2026"
+        },
+        {
+          "author": "thebuggeddev",
+          "text": "@GMIDave Thank you so much :D https://t.co/yG7OMcgOf6",
+          "likes": 1,
+          "url": "https://x.com/thebuggeddev/status/2126665981296800104",
+          "created_at": "Sat Nov 28 13:14:16 +0000 2026"
+        },
+        {
+          "author": "devloperhs",
+          "text": "@thebuggeddev Didnt you gave it instructions on how to build ?",
+          "likes": 1,
+          "url": "https://x.com/devloperhs/status/2126622012210807228",
+          "created_at": "Sat Nov 28 10:19:33 +0000 2026"
+        },
+        {
+          "author": "thebuggeddev",
+          "text": "@devloperhs Yes but short details. I told it to study whole video frame by frame and develop it accordingly using threejs webgpu and bpy",
+          "likes": 0,
+          "url": "https://x.com/thebuggeddev/status/2126666223752728903",
+          "created_at": "Sat Nov 28 13:15:13 +0000 2026"
+        },
+        {
+          "author": "desa_th",
+          "text": "@thebuggeddev Lol all fake there's no way neon can do even 30% of it with just pure code.",
+          "likes": 0,
+          "url": "https://x.com/desa_th/status/2126616643589562840",
+          "created_at": "Sat Nov 28 09:58:13 +0000 2026"
+        },
+        {
+          "author": "thebuggeddev",
+          "text": "@desa_th It's not fake, it's real coded 😑",
+          "likes": 0,
+          "url": "https://x.com/thebuggeddev/status/2126667414213730657",
+          "created_at": "Sat Nov 28 13:19:57 +0000 2026"
+        },
+        {
+          "author": "desa_th",
+          "text": "@thebuggeddev It's all fake you'll are lying I have tried 100s times in neon with my Pro subscription in antigravity the model is such as retard there is no way it can even create anatomy of human beings correctly, I asked even after many iteration it looks nonsense low poly toy plastic.",
+          "likes": 0,
+          "url": "https://x.com/desa_th/status/2126671606839939401",
+          "created_at": "Sat Nov 28 13:36:37 +0000 2026"
+        },
+        {
+          "author": "reneedusigns",
+          "text": "@thebuggeddev breathtaking",
+          "likes": 1,
+          "url": "https://x.com/reneedusigns/status/2126613099134550354",
+          "created_at": "Sat Nov 28 09:44:08 +0000 2026"
+        },
+        {
+          "author": "thebuggeddev",
+          "text": "@reneedusigns Thank you so much :)",
+          "likes": 0,
+          "url": "https://x.com/thebuggeddev/status/2126667309196738824",
+          "created_at": "Sat Nov 28 13:19:32 +0000 2026"
+        },
+        {
+          "author": "the_elastic_man",
+          "text": "@thebuggeddev https://t.co/7riVJ5wsA4",
+          "likes": 0,
+          "url": "https://x.com/the_elastic_man/status/2126595648984141935",
+          "created_at": "Sat Nov 28 08:34:47 +0000 2026"
+        },
+        {
+          "author": "Shubham07004",
+          "text": "@thebuggeddev High or medium which?",
+          "likes": 1,
+          "url": "https://x.com/Shubham07004/status/2126590911983554570",
+          "created_at": "Sat Nov 28 08:15:58 +0000 2026"
+        },
+        {
+          "author": "thebuggeddev",
+          "text": "@Shubham07004 Neither, it was xhigh 😅",
+          "likes": 1,
+          "url": "https://x.com/thebuggeddev/status/2126667668925325394",
+          "created_at": "Sat Nov 28 13:20:58 +0000 2026"
+        },
+        {
+          "author": "Shubham07004",
+          "text": "@thebuggeddev xhigh goes crazy Brother 🤯👏",
+          "likes": 1,
+          "url": "https://x.com/Shubham07004/status/2126690169931874552",
+          "created_at": "Sat Nov 28 14:50:23 +0000 2026"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-23",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "gemini-neon",
+      "made_with_source": "https://x.com/thebuggeddev/status/2126560362988527728",
+      "tags": [
+        "sports",
+        "simulation"
+      ],
+      "video_path": "videos/feeling-free.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/thebuggeddev/status/2126560362988527728",
+      "video_poster": "videos/feeling-free.jpg",
+      "videos": [
+        {
+          "path": "videos/feeling-free.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/feeling-free.jpg",
+      "screenshot_score": 7.1,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. The blue shadows, sunlit castle and green hillside frame the small cyclist clearly. The route looks similar throughout the clip.",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "engine": "Three.js",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "added_at": "2026-12-23T01:31:42.862485Z",
+      "published_at": "2026-11-28T06:14:34.774Z"
+    },
+    {
+      "id": "new-york-world",
+      "title": "New York — A City That Never Ends",
+      "description": "Explore a multiplayer New York on foot or in traffic. An email address is required to enter and save your score.",
+      "play_url": "https://world.somethingbig.ai/world/",
+      "source_url": "https://x.com/mattshumer_/status/2102874271316078841",
+      "likes_source_url": "https://x.com/mattshumer_/status/2102874271316078841",
+      "found_via": "X keyword search",
+      "found_via_network": "x",
+      "author": "mattshumer_",
+      "x_handle": "mattshumer_",
+      "remote_likes": 1589,
+      "comment_count": 145,
+      "comments": [
+        {
+          "author": "bricemaloney",
+          "text": "@mattshumer_ I love your content Matt, check out this classic arcade game I made after veing inspired by you!  https://t.co/DZ8vCUaoDE",
+          "likes": 0,
+          "url": "https://x.com/bricemaloney/status/2118253572001538482",
+          "created_at": "Thu Nov 05 08:06:21 +0000 2026"
+        },
+        {
+          "author": "trusktr",
+          "text": "@mattshumer_ The sounds are crap, but wonderful at the same time. It's purely generated from scratch!! So cool!!! It'll get better over time too.",
+          "likes": 0,
+          "url": "https://x.com/trusktr/status/2106246775422194014",
+          "created_at": "Sat Oct 03 04:55:38 +0000 2026"
+        },
+        {
+          "author": "alaa_sabateen",
+          "text": "@mattshumer_ This looks good!",
+          "likes": 0,
+          "url": "https://x.com/alaa_sabateen/status/2104000675801891189",
+          "created_at": "Sun Sep 27 00:10:26 +0000 2026"
+        },
+        {
+          "author": "PlaygamaCom",
+          "text": "@mattshumer_ damn, such bad timing 😭 our latest challenge literally just ended and your game would’ve fit the theme perfectly! but you should still publish it in the Playgama Sandbox and get some real players on it. maybe join the next challenge too 👀 \ninfo: https://t.co/hPAOBfznuV",
+          "likes": 0,
+          "url": "https://x.com/PlaygamaCom/status/2103810712048939246",
+          "created_at": "Sat Sep 26 11:35:35 +0000 2026"
+        },
+        {
+          "author": "bestinworldlol",
+          "text": "@mattshumer_ https://t.co/tUKsgnz8XK…\n\nClaim your crown!\n\n#opus\n#claude\n#opus5",
+          "likes": 0,
+          "url": "https://x.com/bestinworldlol/status/2103517589741957616",
+          "created_at": "Fri Sep 25 16:10:49 +0000 2026"
+        },
+        {
+          "author": "QuantizedDen",
+          "text": "@mattshumer_ it's inane how far each new model release leaps in 3D capabilities\n\njust remade the whole 880 level PVZ 2 game with it \n\nhttps://t.co/PiPotJIVFP",
+          "likes": 0,
+          "url": "https://x.com/QuantizedDen/status/2103503432003043777",
+          "created_at": "Fri Sep 25 15:14:34 +0000 2026"
+        },
+        {
+          "author": "FreakOblique",
+          "text": "@mattshumer_ genuinely curious how it's not drifting after a full day. what's keeping it honest, tests? screenshots? or vibes and a very patient credit card",
+          "likes": 0,
+          "url": "https://x.com/FreakOblique/status/2103414564905947263",
+          "created_at": "Fri Sep 25 09:21:26 +0000 2026"
+        },
+        {
+          "author": "ClipCenter101",
+          "text": "@mattshumer_ The looping approach is the real unlock. I ran a similar loop with a harsh AI critic scoring every area until it hit 8/10, on a Godot human evolution game https://t.co/oFVm2tzaCn",
+          "likes": 0,
+          "url": "https://x.com/ClipCenter101/status/2103278451004453059",
+          "created_at": "Fri Sep 25 00:20:34 +0000 2026"
+        },
+        {
+          "author": "Fliphash_zip",
+          "text": "@mattshumer_ something is wrong @mattshumer_ https://t.co/nlnEsArsxS",
+          "likes": 1,
+          "url": "https://x.com/Fliphash_zip/status/2103274005398745591",
+          "created_at": "Fri Sep 25 00:02:54 +0000 2026"
+        },
+        {
+          "author": "mattshumer_",
+          "text": "@Fliphash_zip Let it load for a sec",
+          "likes": 0,
+          "url": "https://x.com/mattshumer_/status/2103287680372998469",
+          "created_at": "Fri Sep 25 00:57:14 +0000 2026"
+        },
+        {
+          "author": "vegardwikeby",
+          "text": "@mattshumer_ this is wild...",
+          "likes": 0,
+          "url": "https://x.com/vegardwikeby/status/2103232889269932325",
+          "created_at": "Thu Sep 24 21:19:31 +0000 2026"
+        },
+        {
+          "author": "niall_obrien",
+          "text": "@mattshumer_ Is it using Blender for the models?",
+          "likes": 0,
+          "url": "https://x.com/niall_obrien/status/2103224476120879110",
+          "created_at": "Thu Sep 24 20:46:05 +0000 2026"
+        },
+        {
+          "author": "deweytn",
+          "text": "@mattshumer_ This looks pretty cool",
+          "likes": 0,
+          "url": "https://x.com/deweytn/status/2103222964330406149",
+          "created_at": "Thu Sep 24 20:40:05 +0000 2026"
+        },
+        {
+          "author": "leftmeonbread",
+          "text": "@mattshumer_ Disgusting shill subhuman. This is beyond ass. And in a hundred, a thousand iterations will still be trash. And I say this as an absolute avid AI user. I'm ashamed to breathe the same air as you",
+          "likes": 1,
+          "url": "https://x.com/leftmeonbread/status/2103221691799548101",
+          "created_at": "Thu Sep 24 20:35:01 +0000 2026"
+        },
+        {
+          "author": "BrandonJourney2",
+          "text": "@mattshumer_ Audio be like: https://t.co/fvhCBTio9K",
+          "likes": 0,
+          "url": "https://x.com/BrandonJourney2/status/2103216566007472568",
+          "created_at": "Thu Sep 24 20:14:39 +0000 2026"
+        },
+        {
+          "author": "FrijolitoOro",
+          "text": "@mattshumer_ let it use assets like 3d models and sound assets etc",
+          "likes": 0,
+          "url": "https://x.com/FrijolitoOro/status/2103200747743777256",
+          "created_at": "Thu Sep 24 19:11:48 +0000 2026"
+        },
+        {
+          "author": "laoda2000",
+          "text": "@mattshumer_ Made by opus 5.5",
+          "likes": 0,
+          "url": "https://x.com/laoda2000/status/2103198195350384651",
+          "created_at": "Thu Sep 24 19:01:39 +0000 2026"
+        },
+        {
+          "author": "para_troop",
+          "text": "@mattshumer_ So GTA VI before GTA VI?",
+          "likes": 1,
+          "url": "https://x.com/para_troop/status/2103196095266337067",
+          "created_at": "Thu Sep 24 18:53:19 +0000 2026"
+        },
+        {
+          "author": "woofadu",
+          "text": "@mattshumer_ why did is look nothing like yours when you load in",
+          "likes": 0,
+          "url": "https://x.com/woofadu/status/2103194824400941111",
+          "created_at": "Thu Sep 24 18:48:16 +0000 2026"
+        },
+        {
+          "author": "rohanbhanot",
+          "text": "@mattshumer_ a day-long loop that keeps shipping is the dream. unbounded loops without a cost ceiling are how the bill eats the product.",
+          "likes": 0,
+          "url": "https://x.com/rohanbhanot/status/2103172673098613183",
+          "created_at": "Thu Sep 24 17:20:14 +0000 2026"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-23",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.5",
+      "made_with_source": "https://x.com/mattshumer_/status/2102874271316078841",
+      "tags": [
+        "multiplayer",
+        "sandbox",
+        "requires_login"
+      ],
+      "video_path": "videos/new-york-world.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/mattshumer_/status/2102874271316078841",
+      "video_poster": "videos/new-york-world.jpg",
+      "videos": [
+        {
+          "path": "videos/new-york-world.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/new-york-world.jpg",
+      "screenshot_score": 7.6,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Dense streets, vehicle changes and a police chase give the city character. Some distant objects lose detail.",
+      "checked_at": "2026-12-23",
+      "check_result": "needs_login",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "page_url": "https://somethingbig.ai/world/",
+      "requires_login": true,
+      "platforms": [
+        "desktop"
+      ],
+      "added_at": "2026-12-23T01:32:06.737488Z"
+    },
+    {
+      "id": "sayan-pass",
+      "title": "Sayan Pass — Fossil Fuel",
+      "description": "Chase a fast lap through mountain bends on the Fossil Fuel circuit. The creator recommends desktop.",
+      "play_url": "https://sayan-pass.beadedounce7.chatgpt.site/astra/",
+      "source_url": "https://x.com/EgorBo/status/2134995686857023664",
+      "likes_source_url": "https://x.com/EgorBo/status/2134995686857023664",
+      "found_via": "X keyword search",
+      "found_via_network": "x",
+      "author": "EgorBo",
+      "x_handle": "EgorBo",
+      "remote_likes": 48,
+      "comment_count": 6,
+      "comments": [
+        {
+          "author": "meta7gear",
+          "text": "@EgorBo @threejs Both play poorly",
+          "likes": 0,
+          "url": "https://x.com/meta7gear/status/2135240612656128363",
+          "created_at": "Tue Dec 22 05:06:47 +0000 2026"
+        },
+        {
+          "author": "EgorBo",
+          "text": "@threejs Asked opus 5.6 to add a new map https://t.co/G6EVlc4olU",
+          "likes": 0,
+          "url": "https://x.com/EgorBo/status/2135169515960914205",
+          "created_at": "Tue Dec 22 00:24:16 +0000 2026"
+        },
+        {
+          "author": "JourneymanMW",
+          "text": "@EgorBo @threejs swarm it hard!",
+          "likes": 1,
+          "url": "https://x.com/JourneymanMW/status/2135001755150864891",
+          "created_at": "Mon Dec 21 13:17:39 +0000 2026"
+        },
+        {
+          "author": "EgorBo",
+          "text": "@JourneymanMW @threejs pretty much what I told it 🫡",
+          "likes": 1,
+          "url": "https://x.com/EgorBo/status/2135003391231164481",
+          "created_at": "Mon Dec 21 13:24:09 +0000 2026"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-23",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "astra",
+      "made_with_source": "https://x.com/EgorBo/status/2134995686857023664",
+      "tags": [
+        "racing",
+        "chatgpt-site"
+      ],
+      "video_path": "videos/sayan-pass.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/EgorBo/status/2134995686857023664",
+      "video_poster": "videos/sayan-pass.jpg",
+      "videos": [
+        {
+          "path": "videos/sayan-pass.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/sayan-pass.jpg",
+      "screenshot_score": 8.1,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Dusk lighting, reflections and clear chevron markers make corners easy to read at speed.",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "page_url": "https://sayan-pass.beadedounce7.chatgpt.site/",
+      "engine": "Three.js",
+      "platforms": [
+        "desktop"
+      ],
+      "added_at": "2026-12-22T00:55:15.709519Z",
+      "published_at": "2026-12-21T12:53:32.705Z"
     }
   ],
   "totals": {
-    "count": 868,
+    "count": 872,
     "made_with": {
       "unknown": 420,
-      "opus-5.5": 344,
-      "astra": 77,
+      "opus-5.5": 345,
+      "astra": 79,
       "sonnet-5.5": 12,
       "uncertain": 7,
       "gemini-4-argon": 7,
-      "gemini-neon": 1
+      "gemini-neon": 2
     }
   },
   "removed": [
