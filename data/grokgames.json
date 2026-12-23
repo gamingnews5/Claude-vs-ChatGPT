@@ -71677,18 +71677,617 @@
       "likes_checked": "2026-12-19",
       "added_at": "2026-12-19T04:53:34.097957Z",
       "published_at": "2026-12-19T04:09:24.350Z"
+    },
+    {
+      "id": "amekiri",
+      "title": "Amekiri",
+      "description": "Dodge a giant octopus and fight back across neon rooftops in the rain.",
+      "play_url": "https://genkifine.com/play/amekiri/",
+      "source_url": "https://x.com/genkifine_hero/status/2126499640648568961",
+      "likes_source_url": "https://x.com/genkifine_hero/status/2126499640648568961",
+      "author": "genkifine_hero",
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/genkifine_hero/status/2126499640648568961",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/genkifine_hero/status/2126499640648568961",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "fighting",
+        "arcade",
+        "retro"
+      ],
+      "video_path": "videos/amekiri.mp4",
+      "video_poster": "videos/amekiri.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/genkifine_hero/status/2126499640648568961",
+      "videos": [
+        {
+          "path": "videos/amekiri.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/amekiri.jpg",
+      "screenshot_score": 8.1,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Bright attacks and rain stand out against the pixel skyline.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 85,
+      "likes_checked": "2026-12-14",
+      "x_handle": "genkifine_hero",
+      "first_seen": "2026-12-23",
+      "added_at": "2026-12-23T03:27:12.797115Z",
+      "published_at": "2026-11-28T02:13:17.440Z"
+    },
+    {
+      "id": "ride-or-die",
+      "title": "Ride or Die: Race the Apocalypse",
+      "description": "Race armed cars through desert canyons and icy roads, then upgrade your weapons with scrap.",
+      "play_url": "https://play.tesana.ai/game-20261217-1645730e/713d787aa506/index.html",
+      "source_url": "https://www.reddit.com/r/ClaudeCode/comments/1yonr6i/i_built_an_arcade_racer_using_opus_55_tesana_and/",
+      "likes_source_url": "https://www.reddit.com/r/ClaudeCode/comments/1yonr6i/i_built_an_arcade_racer_using_opus_55_tesana_and/",
+      "author": "sharkymcstevenson2",
+      "made_with": "opus-5.5",
+      "made_with_source": "https://www.reddit.com/r/ClaudeCode/comments/1yonr6i/i_built_an_arcade_racer_using_opus_55_tesana_and/",
+      "model_attribution": {
+        "name": "Opus 5.5",
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1yonr6i/i_built_an_arcade_racer_using_opus_55_tesana_and/",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "reddit",
+      "likes_source": "reddit",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "racing",
+        "shooter",
+        "tesana",
+        "multiplayer"
+      ],
+      "video_path": "videos/ride-or-die.mp4",
+      "video_poster": "videos/ride-or-die.jpg",
+      "video_source": "reddit",
+      "video_source_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yont09/my_arcade_racing_game_using_opus_55_tesana_and/",
+      "videos": [
+        {
+          "path": "videos/ride-or-die.mp4",
+          "source": "reddit"
+        }
+      ],
+      "screenshot_path": "videos/ride-or-die.jpg",
+      "screenshot_score": 8.3,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Distinct cars, explosive impacts and readable course markers on contrasting terrain.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 136,
+      "likes_checked": "2026-12-23",
+      "comments": [
+        {
+          "author": "Makestroz",
+          "text": "Ngl that's actually pretty fun"
+        },
+        {
+          "author": "sharkymcstevenson2",
+          "text": "Thanks! Yeah same, but i wanted to make something a bit more polished and finished"
+        },
+        {
+          "author": "KDLSlyver",
+          "text": "bumping into anything ruins the fun a lot and feels wonky. other than that, gj"
+        },
+        {
+          "author": "sharkymcstevenson2",
+          "text": "yeah I need to balance the bumping better - you mean the walls or just in general? like it's too disruptive when you keep crashing?"
+        },
+        {
+          "author": "Dismal_Aioli_2805",
+          "text": "its just not smooth when it comes to various mechanics like ramps, collision, actually collecting items when you run into a ? box, etc. that said this is probably still the best vibe coded game ive seen so far. inspiring."
+        },
+        {
+          "author": "sharkymcstevenson2",
+          "text": "thank you! im gonna tune it more over the coming days"
+        },
+        {
+          "author": "RelevantIAm",
+          "text": "Not bad, why can you use special abilities that look completely broken at the start of the match though?"
+        },
+        {
+          "author": "sharkymcstevenson2",
+          "text": "Shouldn’t be like that! What ability was it so I can fix? The specials should charge up during the race"
+        },
+        {
+          "author": "RelevantIAm",
+          "text": "I haven't played it. I just mean looking at the video"
+        },
+        {
+          "author": "Syffe-69",
+          "text": "Very very nice"
+        },
+        {
+          "author": "sharkymcstevenson2",
+          "text": "Thank you friend!"
+        },
+        {
+          "author": "owen800q",
+          "text": "How do you design the assets? Like car?"
+        },
+        {
+          "author": "Lightningstormz",
+          "text": "Can you explain the Tesana route a bit, this new monetization angle, how does it work? X players = revenue?"
+        },
+        {
+          "author": "sharkymcstevenson2",
+          "text": "the whole payment stack and in-game transactions are handled by them, as well as distribution on the platform which has hundreds of thousands of players every month"
+        },
+        {
+          "author": "likeassassin_",
+          "text": "Impressionante"
+        },
+        {
+          "author": "sharkymcstevenson2",
+          "text": "thanks!"
+        },
+        {
+          "author": "Technical-Manager921",
+          "text": "AI slop the video game"
+        },
+        {
+          "author": "sharkymcstevenson2",
+          "text": "did you try it? :)"
+        },
+        {
+          "author": "Technical-Manager921",
+          "text": "Okay it’s pretty good"
+        },
+        {
+          "author": "sharkymcstevenson2",
+          "text": "thanks :)"
+        }
+      ],
+      "page_url": "https://tesana.com/game/ride-or-die",
+      "first_seen": "2026-12-23",
+      "added_at": "2026-12-23T01:32:21.323567Z",
+      "published_at": "2026-12-19T13:29:51Z"
+    },
+    {
+      "id": "retro-war",
+      "title": "Retro War",
+      "description": "Dodge the undead and fire through waves of enemies to keep your squad alive.",
+      "play_url": "https://arcade.ronkiehn.dev/retro-war",
+      "source_url": "https://x.com/reallyrawn/status/2133385782601937381",
+      "likes_source_url": "https://x.com/reallyrawn/status/2133385782601937381",
+      "author": "reallyrawn",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/reallyrawn/status/2133385782601937381",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/reallyrawn/status/2133385782601937381",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "shooter",
+        "retro",
+        "arcade"
+      ],
+      "video_path": "videos/retro-war.mp4",
+      "video_poster": "videos/retro-war.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/reallyrawn/status/2133385782601937381",
+      "videos": [
+        {
+          "path": "videos/retro-war.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/retro-war.jpg",
+      "screenshot_score": 6.5,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Small sprites and spare arenas with readable enemy markers.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 6,
+      "likes_checked": "2026-12-22",
+      "x_handle": "reallyrawn",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-17T02:16:21.620Z"
+    },
+    {
+      "id": "astra-boy-sky-circuit",
+      "title": "Astra Boy: Sky Circuit",
+      "description": "Launch from a clifftop and fly through eight glowing rings above floating islands.",
+      "play_url": "https://astraboy-sky-circuit.vercel.app/",
+      "source_url": "https://x.com/fal/status/2131547952401309803",
+      "likes_source_url": "https://x.com/fal/status/2131547952401309803",
+      "author": "fal",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/fal/status/2131547952401309803",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/fal/status/2131547952401309803",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "platformer",
+        "racing"
+      ],
+      "video_path": "videos/astra-boy-sky-circuit.mp4",
+      "video_poster": "videos/astra-boy-sky-circuit.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/fal/status/2131547952401309803",
+      "videos": [
+        {
+          "path": "videos/astra-boy-sky-circuit.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/astra-boy-sky-circuit.jpg",
+      "screenshot_score": 7.9,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Gold hoops remain clear against sunlit islands and clouds.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 204,
+      "likes_checked": "2026-12-22",
+      "x_handle": "fal",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T00:33:28.755Z"
+    },
+    {
+      "id": "skybreak-arena",
+      "title": "Skybreak",
+      "description": "Choose a fighter and take the battle into the air with combos and beam clashes.",
+      "play_url": "https://millzach.github.io/skybreak/",
+      "source_url": "https://x.com/ZryMiller/status/2131918853018144772",
+      "likes_source_url": "https://x.com/ZryMiller/status/2131918853018144772",
+      "author": "ZryMiller",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/ZryMiller/status/2131918853018144772",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/ZryMiller/status/2131918853018144772",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "fighting",
+        "arcade"
+      ],
+      "video_path": "videos/skybreak-arena.mp4",
+      "video_poster": "videos/skybreak-arena.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/ZryMiller/status/2131918853018144772",
+      "videos": [
+        {
+          "path": "videos/skybreak-arena.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/skybreak-arena.jpg",
+      "screenshot_score": 8.2,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Expressive portraits, saturated effects and clear health bars.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 197,
+      "likes_checked": "2026-12-22",
+      "x_handle": "ZryMiller",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-13T01:07:18.353Z"
+    },
+    {
+      "id": "konbini-seaside",
+      "title": "Konbini",
+      "description": "Visit a seaside convenience store, pick drinks and snacks and meet Mochi at the register.",
+      "play_url": "https://www.bubbbly.com/games/konbini.html",
+      "source_url": "https://x.com/ann_nnng/status/2131697001763148184",
+      "likes_source_url": "https://x.com/ann_nnng/status/2131697001763148184",
+      "author": "ann_nnng",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/ann_nnng/status/2131697001763148184",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/ann_nnng/status/2131697001763148184",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "simulation",
+        "cozy"
+      ],
+      "video_path": "videos/konbini-seaside.mp4",
+      "video_poster": "videos/konbini-seaside.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/ann_nnng/status/2131697001763148184",
+      "videos": [
+        {
+          "path": "videos/konbini-seaside.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/konbini-seaside.jpg",
+      "screenshot_score": 7.9,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Readable aisle signs, soft lights and expressive character art.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 315,
+      "likes_checked": "2026-12-22",
+      "x_handle": "ann_nnng",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T10:25:44.892Z"
+    },
+    {
+      "id": "startup-kid",
+      "title": "Startup Kid",
+      "description": "Gather lemons, set a price and grow a neighborhood business on Maple Lane.",
+      "play_url": "https://startupkid.space.fast/",
+      "source_url": "https://x.com/itsdavemartin/status/2131731302869336080",
+      "likes_source_url": "https://x.com/itsdavemartin/status/2131731302869336080",
+      "author": "itsdavemartin",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/itsdavemartin/status/2131731302869336080",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/itsdavemartin/status/2131731302869336080",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "simulation",
+        "strategy",
+        "cozy"
+      ],
+      "video_path": "videos/startup-kid.mp4",
+      "video_poster": "videos/startup-kid.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/itsdavemartin/status/2131731302869336080",
+      "videos": [
+        {
+          "path": "videos/startup-kid.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/startup-kid.jpg",
+      "screenshot_score": 7.8,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Distinct pixel storefronts and an easy-to-read interaction bar.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 209,
+      "likes_checked": "2026-12-22",
+      "x_handle": "itsdavemartin",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T12:42:02.913Z"
+    },
+    {
+      "id": "lux-in-tenebris",
+      "title": "Lux in Tenebris",
+      "description": "Explore a cloister and fight to bring the light back to a darkened world.",
+      "play_url": "https://scholar.refugia.download/play",
+      "source_url": "https://x.com/SipsWithSerra/status/2133038078810054844",
+      "likes_source_url": "https://x.com/SipsWithSerra/status/2133038078810054844",
+      "author": "SipsWithSerra",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/SipsWithSerra/status/2133038078810054844",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/SipsWithSerra/status/2133038078810054844",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": false,
+      "tags": [
+        "adventure",
+        "rpg"
+      ],
+      "video_path": "videos/lux-in-tenebris.mp4",
+      "video_poster": "videos/lux-in-tenebris.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/SipsWithSerra/status/2133038078810054844",
+      "videos": [
+        {
+          "path": "videos/lux-in-tenebris.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/lux-in-tenebris.jpg",
+      "screenshot_score": 7.5,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Readable low-poly town and chapel interiors with strong lighting changes.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 37,
+      "likes_checked": "2026-12-22",
+      "iframe_block_reason": "CSP frame-ancestors 'none'",
+      "page_url": "https://lux.refugia.download",
+      "x_handle": "SipsWithSerra",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-16T03:14:42.576Z"
+    },
+    {
+      "id": "rewind-helio-port",
+      "title": "Rewind",
+      "description": "Face a bot or challenge a rival in short tactical duels at Helio Port.",
+      "play_url": "https://playrewind.pages.dev/",
+      "source_url": "https://x.com/wtfdivyanshh/status/2132733203756830975",
+      "likes_source_url": "https://x.com/wtfdivyanshh/status/2132733203756830975",
+      "author": "wtfdivyanshh",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/wtfdivyanshh/status/2132733203756830975",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/wtfdivyanshh/status/2132733203756830975",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "shooter",
+        "multiplayer",
+        "screenshots"
+      ],
+      "screenshot_path": "screenshots/rewind-helio-port-1.jpg",
+      "screenshots": [
+        {
+          "path": "screenshots/rewind-helio-port-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/rewind-helio-port-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/rewind-helio-port-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/rewind-helio-port-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_score": 8,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Distinct shipping lanes, clear health and ability readouts and bright weapon effects.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 6,
+      "likes_checked": "2026-12-22",
+      "x_handle": "wtfdivyanshh",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T02:49:59.159669Z",
+      "published_at": "2026-12-15T07:03:14.699Z"
+    },
+    {
+      "id": "mia-and-pip",
+      "title": "Mia & Pip: Party Cleanup",
+      "description": "Help a corgi tidy the living room after a party.",
+      "play_url": "https://bespoke-hamster-ce0e77.netlify.app/",
+      "source_url": "https://x.com/_muskan_verse/status/2131677914819334306",
+      "likes_source_url": "https://x.com/_muskan_verse/status/2131677914819334306",
+      "author": "_muskan_verse",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/_muskan_verse/status/2131677914819334306",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/_muskan_verse/status/2131677914819334306",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "cozy",
+        "casual"
+      ],
+      "video_path": "videos/mia-and-pip.mp4",
+      "video_poster": "videos/mia-and-pip.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/_muskan_verse/status/2131677914819334306",
+      "videos": [
+        {
+          "path": "videos/mia-and-pip.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/mia-and-pip.jpg",
+      "screenshot_score": 7.3,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Warm interior lighting and legible room details.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 8,
+      "likes_checked": "2026-12-22",
+      "x_handle": "_muskan_verse",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T09:09:54.210Z"
     }
   ],
   "totals": {
-    "count": 903,
+    "count": 913,
     "made_with": {
       "unknown": 420,
-      "opus-5.5": 345,
-      "astra": 110,
+      "opus-5.5": 346,
+      "astra": 118,
       "sonnet-5.5": 12,
       "uncertain": 7,
       "gemini-4-argon": 7,
-      "gemini-neon": 2
+      "gemini-neon": 2,
+      "opus-5.6": 1
     }
   },
   "removed": [
