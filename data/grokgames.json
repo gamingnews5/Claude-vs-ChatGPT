@@ -72275,19 +72275,1262 @@
       "first_seen": "2026-12-22",
       "added_at": "2026-12-22T00:51:34.782459Z",
       "published_at": "2026-12-12T09:09:54.210Z"
+    },
+    {
+      "id": "tree-toppers",
+      "title": "Tree Toppers",
+      "description": "Jump between ornaments and climb a decorated Christmas tree to reach the star.",
+      "play_url": "https://tree-toppers.vercel.app/",
+      "source_url": "https://x.com/JoshDaws/status/2131888120065069135",
+      "likes_source_url": "https://x.com/JoshDaws/status/2131888120065069135",
+      "author": "JoshDaws",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/JoshDaws/status/2131888120065069135",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/JoshDaws/status/2131888120065069135",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "platformer",
+        "arcade"
+      ],
+      "video_path": "videos/tree-toppers.mp4",
+      "video_poster": "videos/tree-toppers.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/JoshDaws/status/2131888120065069135",
+      "videos": [
+        {
+          "path": "videos/tree-toppers.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/tree-toppers.jpg",
+      "screenshot_score": 7.7,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Warm toy-shop lights and a clear ornament route.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 1833,
+      "likes_checked": "2026-12-22",
+      "x_handle": "JoshDaws",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T23:05:11.046Z"
+    },
+    {
+      "id": "minus-34",
+      "title": "Minus 34",
+      "description": "Drive through a snowstorm at night in a first-person rally car. Choose guest mode for a local run.",
+      "play_url": "https://imperatoranton.itch.io/minus-34",
+      "source_url": "https://www.reddit.com/r/TopologyAI/comments/1yq7agi/i_built_this_game_solo_in_a_day_using_astra_63/",
+      "likes_source_url": "https://www.reddit.com/r/TopologyAI/comments/1yq7agi/i_built_this_game_solo_in_a_day_using_astra_63/",
+      "author": "mamon_xx",
+      "made_with": "astra",
+      "made_with_source": "https://www.reddit.com/r/TopologyAI/comments/1yq7agi/i_built_this_game_solo_in_a_day_using_astra_63/",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://www.reddit.com/r/TopologyAI/comments/1yq7agi/i_built_this_game_solo_in_a_day_using_astra_63/",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "reddit",
+      "likes_source": "reddit",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": false,
+      "tags": [
+        "racing",
+        "simulation",
+        "itchio"
+      ],
+      "video_path": "videos/minus-34.mp4",
+      "video_poster": "videos/minus-34.jpg",
+      "video_source": "reddit",
+      "video_source_url": "https://www.reddit.com/r/TopologyAI/comments/1yq7agi/i_built_this_game_solo_in_a_day_using_astra_63/",
+      "videos": [
+        {
+          "path": "videos/minus-34.mp4",
+          "source": "reddit"
+        }
+      ],
+      "screenshot_path": "videos/minus-34.jpg",
+      "screenshot_score": 7.5,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Dashboard glow and headlight glare create a convincing winter night. Visibility is limited by the snow.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 1094,
+      "likes_checked": "2026-12-23",
+      "embed_url": "https://html-classic.itch.zone/html/21695551/index.html",
+      "iframe_block_reason": "Creator page restricts embedding to itch.io",
+      "engine": "Three.js",
+      "comments": [
+        {
+          "author": "No-Draw6073",
+          "text": "amazing game. played for 30s and I will never come back"
+        },
+        {
+          "author": "Dont_Use_Ducks",
+          "text": "That is going to be the future with AI games. There will be so many and most of them make you play it for 30 seconds and then the wow factor is over."
+        },
+        {
+          "author": "jt663",
+          "text": "That’s the same as games on steam already. How many people have thousands of games they’ve never or barely touched?"
+        },
+        {
+          "author": "Ok-Expression-7340",
+          "text": "Lol. Same, I mean it's nice and all that they can make this with Astra 6.3, but in the end it's still boring after half a minute."
+        },
+        {
+          "author": "Etroarl55",
+          "text": "You just deadnamed the Roblox ai phenomenon."
+        },
+        {
+          "author": "pxp121kr",
+          "text": "but that's not the point of this demo though."
+        },
+        {
+          "author": "Public_Cockroach_140",
+          "text": "Same i burned all my tokkens and it refuses to be any where close to those videos. But let me quess you have the 20 euro plan like me?"
+        },
+        {
+          "author": "304bl",
+          "text": "No, they just learned to use AI with skills rules and created dedicated pipelines for each specific task and all this iterating until the result match the requirements. It just required some initial knowledge."
+        },
+        {
+          "author": "satireplusplus",
+          "text": "you have to put it into a self-improving loop, it will start with something silly and then iterate, iterate, iterate. The $20 plan isnt ideal for this, you really want fable 5.2 and codex 6.3 persistent with a $100 plan."
+        },
+        {
+          "author": "Public_Cockroach_140",
+          "text": "Honestly, even with better workflows I doubt it'll look great—generating organic 3D models via Python/Blender MCP just isn't it. It feels like the good results online are all coming from Tripo or Meshy anyway. Happy to be proven wrong if there's another method worth trying."
+        },
+        {
+          "author": "PythonNovice123",
+          "text": "\"this is the first game i’ve ever let other people play.\" maybe, but theres no way of knowing how much OP did."
+        },
+        {
+          "author": "BioRex437",
+          "text": "If we stop the assumption that we can just prompt and walk away and it'll build whatever you're asking, you'll get further. I personally use an entire pipeline that requires my presence, pushback at specified checkpoints, validation and review flags to correct unwanted behavior and testing by me at every checkpoint. It's not as glamorous as saying \"hey build me this\", but it isn't impossible to so what was done here, even with the $20."
+        },
+        {
+          "author": "RevolutionaryGold325",
+          "text": "You need to send it 500 photos as a reference and then just ask to make the game look like the reference photos."
+        },
+        {
+          "author": "xxhamzxx",
+          "text": "You're asking for 1 single model in a prompt? Lol"
+        },
+        {
+          "author": "athoughtfornoone",
+          "text": "Rookie mistake, astra doesn't take reference, you need to use xqc style coding techniques to get these types of results"
+        },
+        {
+          "author": "SnoySnapperz",
+          "text": "Most likely because OPs prompt has better data in its dataset. Welcome to the world of AI."
+        },
+        {
+          "author": "ArialBear",
+          "text": "You should look up some guides on how to use astra"
+        },
+        {
+          "author": "SpeedoCheeto",
+          "text": "did you try to be more accurate and prompt stuff like \"steal this reference exactly\""
+        },
+        {
+          "author": "SeasonedAdManager",
+          "text": "When I try to tell it to make a gt3 car, I literally get the car from The Simpsons that Homer designed that killed his brother's car company."
+        },
+        {
+          "author": "DikkeNeus_",
+          "text": "I'm pretty suspicious of all therse nice results. like I'm pretty convinced it's all done on multiple ultramax business accounts or something. look at the XQC streams where he has basically unlimited usage, and blasts €30.000 for a half ass game. these people are hiding something."
+        }
+      ],
+      "first_seen": "2026-12-23",
+      "added_at": "2026-12-23T03:33:25.945428Z",
+      "published_at": "2026-12-21T13:49:14Z"
+    },
+    {
+      "id": "brrrrt-dogfight",
+      "title": "Brrrrt: Dogfight",
+      "description": "Take the controls of an A-10 and track rival aircraft over the hills.",
+      "play_url": "https://forkedpush.itch.io/brrrrt-dogfight",
+      "source_url": "https://x.com/ForkedPush/status/2135180160970145794",
+      "likes_source_url": "https://x.com/ForkedPush/status/2135180160970145794",
+      "author": "ForkedPush",
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/ForkedPush/status/2135180160970145794",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/ForkedPush/status/2135180160970145794",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": false,
+      "tags": [
+        "shooter",
+        "simulation",
+        "itchio"
+      ],
+      "video_path": "videos/brrrrt-dogfight.mp4",
+      "video_poster": "videos/brrrrt-dogfight.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/ForkedPush/status/2135180160970145794",
+      "videos": [
+        {
+          "path": "videos/brrrrt-dogfight.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/brrrrt-dogfight.jpg",
+      "screenshot_score": 7.6,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Clear silhouettes and readable flight markers against detailed terrain.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 48,
+      "likes_checked": "2026-12-23",
+      "iframe_block_reason": "Creator page restricts embedding to itch.io",
+      "embed_url": "https://html-classic.itch.zone/html/21745244/index.html",
+      "engine": "Godot",
+      "x_handle": "ForkedPush",
+      "first_seen": "2026-12-23",
+      "added_at": "2026-12-23T04:12:06.449278Z",
+      "published_at": "2026-12-22T01:06:34.761Z"
+    },
+    {
+      "id": "torchlight-depths",
+      "title": "Torchlight Depths",
+      "description": "Explore a torchlit dungeon room by room and fight your way deeper into the dark.",
+      "play_url": "https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/",
+      "source_url": "https://x.com/loktar00/status/2135188099550601454",
+      "likes_source_url": "https://x.com/loktar00/status/2135188099550601454",
+      "author": "loktar00",
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/loktar00/status/2135188099550601454",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/loktar00/status/2135188099550601454",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "adventure",
+        "rpg"
+      ],
+      "video_path": "videos/torchlight-depths.mp4",
+      "video_poster": "videos/torchlight-depths.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/loktar00/status/2135188099550601454",
+      "videos": [
+        {
+          "path": "videos/torchlight-depths.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/torchlight-depths.jpg",
+      "screenshot_score": 8.1,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Warm pools of torchlight reveal detailed stone floors and enemies.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 539,
+      "likes_checked": "2026-12-23",
+      "x_handle": "loktar00",
+      "first_seen": "2026-12-23",
+      "added_at": "2026-12-23T04:12:06.449278Z",
+      "published_at": "2026-12-22T01:38:07.466Z"
+    },
+    {
+      "id": "whiteout-snowmobile",
+      "title": "Whiteout",
+      "description": "Steer a snowmobile through gates and around trees on a mountain course.",
+      "play_url": "https://whiteout.sholzie.chatgpt.site/",
+      "source_url": "https://x.com/Solaawodiya/status/2133593005718401345",
+      "likes_source_url": "https://x.com/Solaawodiya/status/2133593005718401345",
+      "author": "Solaawodiya",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/Solaawodiya/status/2133593005718401345",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/Solaawodiya/status/2133593005718401345",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "racing",
+        "arcade"
+      ],
+      "video_path": "videos/whiteout-snowmobile.mp4",
+      "video_poster": "videos/whiteout-snowmobile.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/Solaawodiya/status/2133593005718401345",
+      "videos": [
+        {
+          "path": "videos/whiteout-snowmobile.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/whiteout-snowmobile.jpg",
+      "screenshot_score": 7.9,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Red gate posts stand out clearly through drifting snow.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 5,
+      "likes_checked": "2026-12-22",
+      "x_handle": "Solaawodiya",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-17T15:59:47.461Z"
+    },
+    {
+      "id": "yuguang-islands",
+      "title": "Yuguang Islands",
+      "description": "Pilot a little fishing boat between islands, cast a line and collect your catch.",
+      "play_url": "https://yuguang-islands.pages.dev",
+      "source_url": "https://x.com/Jason23818126/status/2131924566218006818",
+      "likes_source_url": "https://x.com/Jason23818126/status/2131924566218006818",
+      "author": "Jason23818126",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/Jason23818126/status/2131924566218006818",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/Jason23818126/status/2131924566218006818",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "simulation",
+        "cozy"
+      ],
+      "video_path": "videos/yuguang-islands.mp4",
+      "video_poster": "videos/yuguang-islands.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/Jason23818126/status/2131924566218006818",
+      "videos": [
+        {
+          "path": "videos/yuguang-islands.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/yuguang-islands.jpg",
+      "screenshot_score": 8.3,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Bright harbor details and clear water bring the fishing village to life.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 33,
+      "likes_checked": "2026-12-22",
+      "x_handle": "Jason23818126",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-13T01:30:00.486Z"
+    },
+    {
+      "id": "spider-verse-beat-brawl",
+      "title": "Spider-Verse Beat Brawl",
+      "description": "Time punches, kicks and dodges to the music on a neon rooftop.",
+      "play_url": "https://game.holymolly.ai/artifact/r/run_DkTLnOue3QWG/index.html?lang=en",
+      "source_url": "https://x.com/HolyMolly_AI/status/2131813199985192998",
+      "likes_source_url": "https://x.com/HolyMolly_AI/status/2131813199985192998",
+      "author": "HolyMolly_AI",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/HolyMolly_AI/status/2131813199985192998",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/HolyMolly_AI/status/2131813199985192998",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": false,
+      "tags": [
+        "fighting",
+        "arcade",
+        "screenshots"
+      ],
+      "screenshot_path": "screenshots/spider-verse-beat-brawl-1.jpg",
+      "screenshots": [
+        {
+          "path": "screenshots/spider-verse-beat-brawl-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/spider-verse-beat-brawl-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/spider-verse-beat-brawl-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/spider-verse-beat-brawl-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_score": 7.8,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Distinct attack arcs and timing markers, with some overlap in the busy arena.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 28,
+      "likes_checked": "2026-12-22",
+      "iframe_block_reason": "Creator frame-ancestors allowlist excludes feed",
+      "engine": "Three.js",
+      "x_handle": "HolyMolly_AI",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T02:39:42.171184Z",
+      "published_at": "2026-12-12T18:07:28.707Z"
+    },
+    {
+      "id": "skybound",
+      "title": "Skybound",
+      "description": "Pilot a red plane between floating islands, collect 24 rings and roll through the clouds.",
+      "play_url": "https://skybound.apps.grok.bot/",
+      "source_url": "https://x.com/aGim_asf/status/2131704449731018900",
+      "likes_source_url": "https://x.com/aGim_asf/status/2131704449731018900",
+      "author": "aGim_asf",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/aGim_asf/status/2131704449731018900",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/aGim_asf/status/2131704449731018900",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": false,
+      "tags": [
+        "arcade",
+        "simulation",
+        "screenshots"
+      ],
+      "screenshot_path": "screenshots/skybound-1.jpg",
+      "screenshots": [
+        {
+          "path": "screenshots/skybound-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/skybound-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/skybound-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/skybound-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_score": 8.0,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Bright red wings stay readable over the miniature islands and blue sky.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 16,
+      "likes_checked": "2026-12-23",
+      "iframe_block_reason": "X-Frame-Options SAMEORIGIN",
+      "x_handle": "aGim_asf",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T10:55:20.626Z"
+    },
+    {
+      "id": "tire-money",
+      "title": "Tire Money",
+      "description": "Burn through tires drifting around the roundabout and use your earnings to keep the car sliding.",
+      "play_url": "https://tire-money.vercel.app/",
+      "source_url": "https://x.com/MaybeFlorent/status/2135116987042824579",
+      "likes_source_url": "https://x.com/MaybeFlorent/status/2135116987042824579",
+      "author": "MaybeFlorent",
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/MaybeFlorent/status/2135116987042824579",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/MaybeFlorent/status/2135116987042824579",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "racing",
+        "arcade"
+      ],
+      "video_path": "videos/tire-money.mp4",
+      "video_poster": "videos/tire-money.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/MaybeFlorent/status/2135116987042824579",
+      "videos": [
+        {
+          "path": "videos/tire-money.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/tire-money.jpg",
+      "screenshot_score": 7.9,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Bright tire smoke and a clean overhead road make the drifts readable.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 15,
+      "likes_checked": "2026-12-23",
+      "engine": "Three.js",
+      "x_handle": "MaybeFlorent",
+      "first_seen": "2026-12-23",
+      "added_at": "2026-12-23T03:12:56.955929Z",
+      "published_at": "2026-12-21T20:55:32.923Z"
+    },
+    {
+      "id": "whisker-bay",
+      "title": "Whisker Bay",
+      "description": "Explore a seaside village as Miso the cat and search the harbor for collectibles.",
+      "play_url": "https://play.blcnyy.dev/whisker-bay",
+      "source_url": "https://x.com/BLCNYY/status/2131511491702518091",
+      "likes_source_url": "https://x.com/BLCNYY/status/2131511491702518091",
+      "author": "BLCNYY",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/BLCNYY/status/2131511491702518091",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/BLCNYY/status/2131511491702518091",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": false,
+      "tags": [
+        "simulation",
+        "cozy",
+        "adventure"
+      ],
+      "video_path": "videos/whisker-bay.mp4",
+      "video_poster": "videos/whisker-bay.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/BLCNYY/status/2131511491702518091",
+      "videos": [
+        {
+          "path": "videos/whisker-bay.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/whisker-bay.jpg",
+      "screenshot_score": 8.1,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Orange fur stands out against the sunny paving and harbor blues.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 219,
+      "likes_checked": "2026-12-22",
+      "iframe_block_reason": "X-Frame-Options SAMEORIGIN",
+      "x_handle": "BLCNYY",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-11T22:08:35.847Z"
+    },
+    {
+      "id": "pocket-atlas",
+      "title": "Pocket Atlas",
+      "description": "Line up pool shots on tables shaped like countries and clear the colored balls.",
+      "play_url": "https://pocketatlas.vercel.app/play",
+      "source_url": "https://x.com/yorkeccak/status/2131731409853370508",
+      "likes_source_url": "https://x.com/yorkeccak/status/2131731409853370508",
+      "author": "yorkeccak",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/yorkeccak/status/2131731409853370508",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/yorkeccak/status/2131731409853370508",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": false,
+      "tags": [
+        "puzzle",
+        "sports"
+      ],
+      "video_path": "videos/pocket-atlas.mp4",
+      "video_poster": "videos/pocket-atlas.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/yorkeccak/status/2131731409853370508",
+      "videos": [
+        {
+          "path": "videos/pocket-atlas.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/pocket-atlas.jpg",
+      "screenshot_score": 7.2,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Clean country outlines and aiming lines make unusual banks easy to read.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 265,
+      "likes_checked": "2026-12-22",
+      "iframe_block_reason": "X-Frame-Options DENY",
+      "x_handle": "yorkeccak",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T12:42:28.420Z"
+    },
+    {
+      "id": "bonjour-high",
+      "title": "Bonjour High",
+      "description": "Snowboard down the streets of Montreal and beat the clock to Dorchester Square.",
+      "play_url": "https://bonjour-high.vercel.app",
+      "source_url": "https://x.com/KrisLachance/status/2131879754135408709",
+      "likes_source_url": "https://x.com/KrisLachance/status/2131879754135408709",
+      "author": "KrisLachance",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/KrisLachance/status/2131879754135408709",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/KrisLachance/status/2131879754135408709",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "racing",
+        "sports"
+      ],
+      "video_path": "videos/bonjour-high.mp4",
+      "video_poster": "videos/bonjour-high.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/KrisLachance/status/2131879754135408709",
+      "videos": [
+        {
+          "path": "videos/bonjour-high.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/bonjour-high.jpg",
+      "screenshot_score": 8.2,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Street lights and long shadows make each stretch of the snowy course distinctive.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 878,
+      "likes_checked": "2026-12-22",
+      "x_handle": "KrisLachance",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T22:31:56.453Z"
+    },
+    {
+      "id": "orbit-bmx",
+      "title": "Orbit BMX",
+      "description": "Ride around a tiny planet, launch off ramps and land tricks before time runs out.",
+      "play_url": "https://orbit-bmx-ride.holasoygus.chatgpt.site/",
+      "source_url": "https://x.com/gus_aragon/status/2131877225200849022",
+      "likes_source_url": "https://x.com/gus_aragon/status/2131877225200849022",
+      "author": "gus_aragon",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/gus_aragon/status/2131877225200849022",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/gus_aragon/status/2131877225200849022",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "sports"
+      ],
+      "video_path": "videos/orbit-bmx.mp4",
+      "video_poster": "videos/orbit-bmx.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/gus_aragon/status/2131877225200849022",
+      "videos": [
+        {
+          "path": "videos/orbit-bmx.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/orbit-bmx.jpg",
+      "screenshot_score": 8.0,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Colorful silhouettes follow the curve of the track and flips are easy to see.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 3,
+      "likes_checked": "2026-12-22",
+      "engine": "Three.js",
+      "x_handle": "gus_aragon",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T22:21:53.508Z"
+    },
+    {
+      "id": "smoove-hollow",
+      "title": "Smoove Hollow",
+      "description": "Settle into a small mining town, explore its streets and head underground for ore.",
+      "play_url": "https://slop.cc/smoov",
+      "source_url": "https://x.com/boneGPT/status/2132173400059564392",
+      "likes_source_url": "https://x.com/boneGPT/status/2132173400059564392",
+      "author": "boneGPT",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/boneGPT/status/2132173400059564392",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/boneGPT/status/2132173400059564392",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": false,
+      "tags": [
+        "simulation",
+        "adventure",
+        "cozy"
+      ],
+      "video_path": "videos/smoove-hollow.mp4",
+      "video_poster": "videos/smoove-hollow.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/boneGPT/status/2132173400059564392",
+      "videos": [
+        {
+          "path": "videos/smoove-hollow.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/smoove-hollow.jpg",
+      "screenshot_score": 7.7,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Warm town colors and contrasting cave lights frame the small characters.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 460,
+      "likes_checked": "2026-12-22",
+      "iframe_block_reason": "X-Frame-Options SAMEORIGIN",
+      "x_handle": "boneGPT",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-13T17:58:47.097Z"
+    },
+    {
+      "id": "shotmaker",
+      "title": "Shotmaker",
+      "description": "Take on a rooftop opponent in one-on-one basketball. Fake, protect the ball and beat the shot clock.",
+      "play_url": "https://three-point-club-shotmaker.vercel.app/",
+      "source_url": "https://x.com/DeryaTR_/status/2132218410947756193",
+      "likes_source_url": "https://x.com/DeryaTR_/status/2132218410947756193",
+      "author": "DeryaTR_",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/DeryaTR_/status/2132218410947756193",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/DeryaTR_/status/2132218410947756193",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "sports"
+      ],
+      "video_path": "videos/shotmaker.mp4",
+      "video_poster": "videos/shotmaker.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/DeryaTR_/status/2132218410947756193",
+      "videos": [
+        {
+          "path": "videos/shotmaker.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/shotmaker.jpg",
+      "screenshot_score": 8.0,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Warm courts, legible player markers and distinct shot animations.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 87,
+      "likes_checked": "2026-12-22",
+      "x_handle": "DeryaTR_",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-13T20:57:38.529Z"
+    },
+    {
+      "id": "summit-valley",
+      "title": "Summit Valley",
+      "description": "Build a ski resort, place lifts, manage finances and ski the mountain you designed.",
+      "play_url": "https://www.playsummitvalley.com/play",
+      "source_url": "https://x.com/nateliason/status/2131740942574973122",
+      "likes_source_url": "https://x.com/nateliason/status/2131740942574973122",
+      "author": "nateliason",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/nateliason/status/2131740942574973122",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/nateliason/status/2131740942574973122",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "strategy",
+        "simulation",
+        "sports"
+      ],
+      "video_path": "videos/summit-valley.mp4",
+      "video_poster": "videos/summit-valley.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/nateliason/status/2131740942574973122",
+      "videos": [
+        {
+          "path": "videos/summit-valley.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/summit-valley.jpg",
+      "screenshot_score": 8.3,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Snowy terrain and detailed village buildings stay readable at multiple zoom levels.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 210,
+      "likes_checked": "2026-12-22",
+      "page_url": "https://summit-valley.vercel.app/",
+      "x_handle": "nateliason",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T13:20:21.198Z"
+    },
+    {
+      "id": "purrsuit",
+      "title": "Purrsuit",
+      "description": "Dash around the neighborhood and pet as many cats as you can in two minutes.",
+      "play_url": "https://purrsuit.danieldafoe.com/",
+      "source_url": "https://x.com/danieldafoe/status/2133366305134940610",
+      "likes_source_url": "https://x.com/danieldafoe/status/2133366305134940610",
+      "author": "danieldafoe",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/danieldafoe/status/2133366305134940610",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/danieldafoe/status/2133366305134940610",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "cozy",
+        "adventure",
+        "multiplayer",
+        "screenshots"
+      ],
+      "screenshot_path": "screenshots/purrsuit-1.jpg",
+      "screenshots": [
+        {
+          "path": "screenshots/purrsuit-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/purrsuit-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/purrsuit-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/purrsuit-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_score": 7.9,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Colorful streets and expressive cat animations make each interaction easy to spot.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 25,
+      "likes_checked": "2026-12-22",
+      "x_handle": "danieldafoe",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T01:35:04.273356Z",
+      "published_at": "2026-12-17T00:58:57.830Z"
+    },
+    {
+      "id": "zikel-practice",
+      "title": "Zikel Practice",
+      "description": "Practice a timed arena dodge. Step into the safe lane after the strike and check how far you missed.",
+      "play_url": "https://zikel-practice.saketya.chatgpt.site/",
+      "source_url": "https://x.com/sakepon_diary/status/2132269736365064683",
+      "likes_source_url": "https://x.com/sakepon_diary/status/2132269736365064683",
+      "author": "sakepon_diary",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/sakepon_diary/status/2132269736365064683",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/sakepon_diary/status/2132269736365064683",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "simulation",
+        "screenshots"
+      ],
+      "screenshot_path": "screenshots/zikel-practice-1.jpg",
+      "screenshots": [
+        {
+          "path": "screenshots/zikel-practice-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/zikel-practice-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/zikel-practice-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/zikel-practice-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_score": 5.4,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Purple lane markers contrast with a dark floor. The small player is hard to follow.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 157,
+      "likes_checked": "2026-12-22",
+      "x_handle": "sakepon_diary",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T01:55:02.134678Z",
+      "published_at": "2026-12-14T00:21:35.462Z"
+    },
+    {
+      "id": "storm-run",
+      "title": "Storm Run",
+      "description": "Keep a fishing boat upright through a violent night storm and steer for the lighthouse.",
+      "play_url": "https://starknightt.github.io/storm-run",
+      "source_url": "https://x.com/prasenx/status/2131815679796052441",
+      "likes_source_url": "https://x.com/prasenx/status/2131815679796052441",
+      "author": "prasenx",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/prasenx/status/2131815679796052441",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/prasenx/status/2131815679796052441",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "simulation",
+        "adventure"
+      ],
+      "video_path": "videos/storm-run.mp4",
+      "video_poster": "videos/storm-run.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/prasenx/status/2131815679796052441",
+      "videos": [
+        {
+          "path": "videos/storm-run.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/storm-run.jpg",
+      "screenshot_score": 8.2,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Lightning reveals the boat and rolling waves in a dark, atmospheric scene.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 1817,
+      "likes_checked": "2026-12-22",
+      "engine": "Three.js",
+      "x_handle": "prasenx",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T18:17:19.940Z"
+    },
+    {
+      "id": "blacktide",
+      "title": "Blacktide",
+      "description": "Sail into range, line up a broadside and fire your cannons at the rival pirate ship.",
+      "play_url": "https://blacktide.ododo1981.chatgpt.site",
+      "source_url": "https://x.com/akakuma0219/status/2131561938668945746",
+      "likes_source_url": "https://x.com/akakuma0219/status/2131561938668945746",
+      "author": "akakuma0219",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/akakuma0219/status/2131561938668945746",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/akakuma0219/status/2131561938668945746",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "shooter",
+        "simulation"
+      ],
+      "video_path": "videos/blacktide.mp4",
+      "video_poster": "videos/blacktide.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/akakuma0219/status/2131561938668945746",
+      "videos": [
+        {
+          "path": "videos/blacktide.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/blacktide.jpg",
+      "screenshot_score": 7.8,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Distinct sail colors, moving waves and visible cannon impacts make duels readable.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 3096,
+      "likes_checked": "2026-12-22",
+      "x_handle": "akakuma0219",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T01:29:03.341Z"
+    },
+    {
+      "id": "volt-rush-pulse",
+      "title": "Volt Rush: Pulse",
+      "description": "Race electric cars along the Durban beachfront, steer through traffic and hit the boost.",
+      "play_url": "https://volt-rush-9xc.pages.dev",
+      "source_url": "https://x.com/DistinctLee/status/2131724303699730654",
+      "likes_source_url": "https://x.com/DistinctLee/status/2131724303699730654",
+      "author": "DistinctLee",
+      "made_with": "astra",
+      "made_with_source": "https://x.com/DistinctLee/status/2131724303699730654",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/DistinctLee/status/2131724303699730654",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "x",
+      "likes_source": "x",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "racing"
+      ],
+      "video_path": "videos/volt-rush-pulse.mp4",
+      "video_poster": "videos/volt-rush-pulse.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/DistinctLee/status/2131724303699730654",
+      "videos": [
+        {
+          "path": "videos/volt-rush-pulse.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/volt-rush-pulse.jpg",
+      "screenshot_score": 8.2,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Warm skies and readable racing lines frame fast overtakes.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 226,
+      "likes_checked": "2026-12-22",
+      "x_handle": "DistinctLee",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T12:14:14.181Z"
+    },
+    {
+      "id": "aurelia-isle-of-light",
+      "title": "Aurelia: Isle of Light",
+      "description": "Run along a sunlit coast and gather the shards needed to light the island beacon.",
+      "play_url": "https://ammosu.github.io/aurelia-isle-of-light/",
+      "source_url": "https://github.com/ammosu/aurelia-isle-of-light",
+      "likes_source_url": "https://github.com/ammosu/aurelia-isle-of-light",
+      "author": "ammosu",
+      "made_with": "astra",
+      "made_with_source": "https://github.com/ammosu/aurelia-isle-of-light",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://github.com/ammosu/aurelia-isle-of-light",
+        "verified": true
+      },
+      "found_via": "November–December catch-up",
+      "found_via_network": "github",
+      "likes_source": "github",
+      "browser_playable": true,
+      "platforms": [
+        "desktop"
+      ],
+      "iframe": true,
+      "tags": [
+        "adventure",
+        "cozy",
+        "screenshots"
+      ],
+      "screenshot_path": "screenshots/aurelia-isle-of-light-1.jpg",
+      "screenshots": [
+        {
+          "path": "screenshots/aurelia-isle-of-light-1.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/aurelia-isle-of-light-2.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/aurelia-isle-of-light-3.jpg",
+          "source": "headless-browser"
+        },
+        {
+          "path": "screenshots/aurelia-isle-of-light-4.jpg",
+          "source": "headless-browser"
+        }
+      ],
+      "screenshot_score": 8.4,
+      "screenshot_score_notes": "Rated across multiple gameplay frames. Golden shards and swaying flowers stand out against a clear coastal skyline.",
+      "last_seen": "2026-12-23",
+      "checked_at": "2026-12-23",
+      "check_result": "working",
+      "remote_likes": 5,
+      "likes_checked": "2026-12-23",
+      "engine": "Three.js",
+      "first_seen": "2026-12-22",
+      "added_at": "2026-12-22T00:50:21.243027Z"
     }
   ],
   "totals": {
-    "count": 913,
+    "count": 935,
     "made_with": {
       "unknown": 420,
       "opus-5.5": 346,
-      "astra": 118,
+      "astra": 137,
       "sonnet-5.5": 12,
       "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 2,
-      "opus-5.6": 1
+      "opus-5.6": 4
     }
   },
   "removed": [
