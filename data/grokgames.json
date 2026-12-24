@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "scoring_rubric": "screenshot_score 1-10: visual clarity, composition, how well the still shows the game, production polish. NOT gameplay quality.",
   "games": [
     {
@@ -1672,7 +1672,7 @@
       "page_url": "https://sangoku.tokyoaivisuals.club/",
       "iframe": true,
       "iframe_block_reason": null,
-      "checked_at": "2026-12-24",
+      "checked_at": "2026-12-25",
       "check_result": "working",
       "tags": [
         "cards"
@@ -4937,7 +4937,7 @@
       "tags": [
         "soonlab"
       ],
-      "checked_at": "2026-12-24",
+      "checked_at": "2026-12-25",
       "check_result": "wrapper_only",
       "play_url_note": "SoonLab wrapper page: banners, then Play Now starts the game",
       "check_note": "Igor marked broken; loads only inside soonlab page with promo popups"
@@ -7648,7 +7648,7 @@
           "created_at": "2026-10-01T03:03:31Z"
         }
       ],
-      "checked_at": "2026-12-24",
+      "checked_at": "2026-12-25",
       "check_result": "broken",
       "tags": [
         "2-player"
@@ -10094,7 +10094,7 @@
       ],
       "screenshot_score": 4.0,
       "screenshot_score_notes": "Isometric snowy Devias scene with a winged hero, monsters and full hotbar is unmistakably MU Online, though textures are low-res and the HUD is cluttered. | report: Igor marked broken; page loads to LOG IN / PLAY NOW, account needed to play (2026-11-01)",
-      "checked_at": "2026-12-24",
+      "checked_at": "2026-12-25",
       "check_result": "timeout",
       "requires_login": true,
       "tags": [
@@ -16462,7 +16462,7 @@
         }
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-24",
+      "checked_at": "2026-12-25",
       "check_result": "timeout"
     },
     {
@@ -23509,7 +23509,10 @@
       "last_seen": "2026-10-14T01:30:00.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-13",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "adventure"
+      ]
     },
     {
       "id": "slimeworks",
@@ -23685,7 +23688,10 @@
       "last_seen": "2026-10-14T01:30:00.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-14",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "strategy"
+      ]
     },
     {
       "id": "need4space",
@@ -25118,7 +25124,12 @@
       "page_url": "https://teleoperator.mindblown.ai/",
       "engine_detail": "mindblown.ai",
       "checked_at": "2026-11-14",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation",
+        "racing",
+        "multiplayer"
+      ]
     },
     {
       "id": "call-of-roque",
@@ -26171,7 +26182,9 @@
       "screenshot_score_notes": "multi-frame: polished 3D mahjong table with sculpted tiles on red and green felt, tile-shuffle physics; clean, consistent, single scene.",
       "x_handle": "soumyadesign",
       "author_source": "https://x.com/soumyadesign/status/2110051892252545523",
-      "tags": [],
+      "tags": [
+        "puzzle"
+      ],
       "comments": [
         {
           "author": "sushrutabasak",
@@ -26255,7 +26268,11 @@
       "last_seen": "2026-10-15T01:30:00.000Z",
       "published_at": "2026-10-14T19:03:46.000Z",
       "checked_at": "2026-11-14",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "adventure",
+        "cozy"
+      ]
     },
     {
       "id": "uppercut-jim",
@@ -26549,7 +26566,11 @@
       "published_at": "2026-10-14T06:23:47.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-16",
-      "check_result": "wrapper_only"
+      "check_result": "wrapper_only",
+      "tags": [
+        "sandbox",
+        "adventure"
+      ]
     },
     {
       "id": "garage-to-grid",
@@ -26678,7 +26699,7 @@
         "rec"
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-24",
+      "checked_at": "2026-12-25",
       "check_result": "broken"
     },
     {
@@ -26789,7 +26810,10 @@
       "last_seen": "2026-10-15T01:30:00.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-08",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "racing"
+      ]
     },
     {
       "id": "velscour",
@@ -27703,7 +27727,11 @@
       "last_seen": "2026-10-16T01:30:00.000Z",
       "published_at": "2026-10-13T21:20:44Z",
       "checked_at": "2026-12-23",
-      "check_result": "wrapper_only"
+      "check_result": "wrapper_only",
+      "tags": [
+        "sandbox",
+        "adventure"
+      ]
     },
     {
       "id": "imjin-war",
@@ -27892,7 +27920,10 @@
       "published_at": "2026-10-13T14:01:11Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-16",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "strategy"
+      ]
     },
     {
       "id": "slopocalypse",
@@ -28081,7 +28112,11 @@
       "made_with_source": "https://www.reddit.com/r/TopologyAI/comments/1xbtgsy/",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-16",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "action",
+        "roguelite"
+      ]
     },
     {
       "id": "wake-word",
@@ -28430,7 +28465,10 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "engine_detail": "OpenGL",
       "checked_at": "2026-12-23",
-      "check_result": "wrapper_only"
+      "check_result": "wrapper_only",
+      "tags": [
+        "strategy"
+      ]
     },
     {
       "id": "neta-s",
@@ -28684,7 +28722,10 @@
       "published_at": "2026-10-16T05:54:46Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-23",
-      "check_result": "wrapper_only"
+      "check_result": "wrapper_only",
+      "tags": [
+        "shooter"
+      ]
     },
     {
       "id": "wta-lou15",
@@ -28759,7 +28800,11 @@
       "published_at": "2026-10-15T23:23:52Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-16",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "sandbox",
+        "action"
+      ]
     },
     {
       "id": "wheelie-houseli",
@@ -28820,7 +28865,11 @@
       "last_seen": "2026-10-16T01:30:00.000Z",
       "published_at": "2026-10-14T17:32:36Z",
       "checked_at": "2026-11-16",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "racing",
+        "arcade"
+      ]
     },
     {
       "id": "frogpop",
@@ -28948,7 +28997,11 @@
       "last_seen": "2026-10-16T01:30:00.000Z",
       "published_at": "2026-10-14T02:04:37Z",
       "checked_at": "2026-11-17",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "horror",
+        "adventure"
+      ]
     },
     {
       "id": "al-hara-tiles",
@@ -33362,7 +33415,9 @@
       "first_seen": "2026-10-18T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-17T09:46:59Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-25",
+      "check_result": "working"
     },
     {
       "id": "three-stars-autobattle",
@@ -33472,7 +33527,9 @@
       "first_seen": "2026-10-18T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-17T12:07:04Z",
-      "engine_detail": "Bevy"
+      "engine_detail": "Bevy",
+      "checked_at": "2026-12-25",
+      "check_result": "timeout"
     },
     {
       "id": "crimson-steel",
@@ -33536,7 +33593,9 @@
       "tags": [
         "astrocade"
       ],
-      "engine_detail": "Astrocade"
+      "engine_detail": "Astrocade",
+      "checked_at": "2026-12-25",
+      "check_result": "working"
     },
     {
       "id": "blueprint-job",
@@ -33589,7 +33648,9 @@
       ],
       "first_seen": "2026-10-18T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
-      "published_at": "2026-10-17T14:31:27Z"
+      "published_at": "2026-10-17T14:31:27Z",
+      "checked_at": "2026-12-25",
+      "check_result": "working"
     },
     {
       "id": "birds-with-guns",
@@ -33698,7 +33759,9 @@
       "first_seen": "2026-10-18T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-17T14:32:01Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-25",
+      "check_result": "working"
     },
     {
       "id": "hard-counter-stickman",
@@ -33812,7 +33875,9 @@
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
       "page_url": "https://inveighgames.itch.io/hard-counter",
-      "embed_url": "https://html-classic.itch.zone/html/19772554/index.html?v=1792036438"
+      "embed_url": "https://html-classic.itch.zone/html/19772554/index.html?v=1792036438",
+      "checked_at": "2026-12-25",
+      "check_result": "broken"
     },
     {
       "id": "pigeon-pals",
@@ -33857,17 +33922,19 @@
       "comments": [],
       "first_seen": "2026-10-18T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
-      "published_at": "2026-10-17T19:32:16Z"
+      "published_at": "2026-10-17T19:32:16Z",
+      "checked_at": "2026-12-25",
+      "check_result": "working"
     },
     {
       "id": "moonfall",
       "title": "Moonfall",
       "description": "Browser card game where every card pair is a secret recipe: fuse two cards and the game invents a new one on the spot, which you can price and sell to other players. Matches play like a tabletop RPG: you choose what a card does, an LLM game master rules on it and draws the match as manga.",
-      "play_url": "https://moonfall.io/",
+      "play_url": "https://moonfall.io/play",
       "found_via": "r/aigamedev AI card-fusion game (u/thundergenie)",
       "made_with": "unknown",
       "iframe": false,
-      "iframe_block_reason": "csp-frame-ancestors-self",
+      "iframe_block_reason": "CSP frame-ancestors 'self'",
       "category": "card",
       "platforms": [
         "desktop"
@@ -33938,7 +34005,10 @@
       "first_seen": "2026-10-18T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-17T19:42:51Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-25",
+      "check_result": "working",
+      "page_url": "https://moonfall.io/"
     },
     {
       "id": "mx-club",
@@ -33999,7 +34069,9 @@
       "first_seen": "2026-10-18T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-17T22:05:31Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-25",
+      "check_result": "working"
     },
     {
       "id": "magic-gambit-eugor",
@@ -34058,7 +34130,9 @@
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
       "page_url": "https://khozmos.itch.io/magic-gambit-eugor",
-      "embed_url": "https://html-classic.itch.zone/html/20008484/index.html?v=1792880987"
+      "embed_url": "https://html-classic.itch.zone/html/20008484/index.html?v=1792880987",
+      "checked_at": "2026-12-25",
+      "check_result": "working"
     },
     {
       "id": "hog-noon",
@@ -34153,7 +34227,9 @@
       "first_seen": "2026-10-18T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-17T06:04:04Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-25",
+      "check_result": "working"
     },
     {
       "id": "unit-112",
@@ -34205,7 +34281,9 @@
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
       "page_url": "https://mdawg74.itch.io/unit-112",
-      "embed_url": "https://html-classic.itch.zone/html/20167029-2294412/index.html?v=1793768523"
+      "embed_url": "https://html-classic.itch.zone/html/20167029-2850113/index.html?v=1798078976",
+      "checked_at": "2026-12-25",
+      "check_result": "working"
     },
     {
       "id": "roadster-c-ramp",
@@ -34273,7 +34351,9 @@
       "first_seen": "2026-10-18T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-17T08:23:02.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-25",
+      "check_result": "working"
     },
     {
       "id": "wind-path",
@@ -34340,7 +34420,9 @@
       "first_seen": "2026-10-18T01:30:00.000Z",
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-17T09:45:05.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-25",
+      "check_result": "working"
     },
     {
       "id": "the-last-run-remix",
@@ -34509,7 +34591,9 @@
       "tags": [
         "remix"
       ],
-      "engine_detail": "Remix"
+      "engine_detail": "Remix",
+      "checked_at": "2026-12-25",
+      "check_result": "broken"
     },
     {
       "id": "exit-interview",
@@ -53559,7 +53643,7 @@
       "published_at": "2026-10-26T23:17:52.000Z",
       "author_note": "Poster @prodsystems_ shared it; the creator is described only as a solo developer in Korea.",
       "tags": [],
-      "checked_at": "2026-12-24",
+      "checked_at": "2026-12-25",
       "check_result": "working"
     },
     {
@@ -73946,21 +74030,545 @@
       "engine": "Unity",
       "added_at": "2026-12-22T01:06:20.151756Z",
       "published_at": "2026-09-03T11:32:10.572Z"
+    },
+    {
+      "id": "cats-vs-dogs",
+      "title": "Cats vs. Dogs",
+      "description": "Pick a cat or dog, gear up and compete in ranked first-person battles for up to 32 players across four maps.",
+      "play_url": "https://opengame.io/@bloo/cats-vs-dogs",
+      "source_url": "https://x.com/0xRishi/status/2135500270519869901",
+      "likes_source_url": "https://x.com/0xRishi/status/2135500270519869901",
+      "found_via": "X keyword search",
+      "found_via_network": "x",
+      "author": "0xRishi",
+      "x_handle": "0xRishi",
+      "remote_likes": 611,
+      "comment_count": 46,
+      "comments": [
+        {
+          "author": "DrDangerousAI",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio Here comes the “ai has no soul” “ai cant create something new” people",
+          "url": "https://x.com/DrDangerousAI/status/2135800617507692982"
+        },
+        {
+          "author": "mykola910420",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio omfg browser game which takes down my potato laptop graphic card in no time\nlearn to some vibeoptimization idk",
+          "url": "https://x.com/mykola910420/status/2135799341793137106"
+        },
+        {
+          "author": "brandonjaxn",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio Looks like you guys got a lot of “inspiration” from SuperTrip Land by @SuperTrip64 & @0xGuavaGuy",
+          "url": "https://x.com/brandonjaxn/status/2135773484269920611"
+        },
+        {
+          "author": "StubeStrong",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio looks like fortnite but plays like quake",
+          "url": "https://x.com/StubeStrong/status/2135772272413532215"
+        },
+        {
+          "author": "Carelele_",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio @pxxnai",
+          "url": "https://x.com/Carelele_/status/2135769707617673428"
+        },
+        {
+          "author": "heydevin",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio Reminds me a lot of the Borderlands aesthetic. Even the guns are exactly like a weapons you'd see in Borderlands. Very well done.",
+          "url": "https://x.com/heydevin/status/2135759169374621771"
+        },
+        {
+          "author": "rariartifical",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio finally some playable AI slop",
+          "url": "https://x.com/rariartifical/status/2135744763588673760"
+        },
+        {
+          "author": "blockshooterfps",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio please stop doing this",
+          "url": "https://x.com/blockshooterfps/status/2135732657011216817"
+        },
+        {
+          "author": "Kaivaneth",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio The next openjam will be even more exciting 😭",
+          "url": "https://x.com/Kaivaneth/status/2135726095895007584"
+        },
+        {
+          "author": "mralicicek",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio Looks very good. It’s insanely cracked. Made this game you can play with controller",
+          "url": "https://x.com/mralicicek/status/2135723788104827043"
+        },
+        {
+          "author": "PotatoForever_5",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio Played this today insane game three things I want is \n- Make cm/360 Slider in mouse sensitivity so we can translate better the sensitivity \n- Let us have more settings about graphics etc and an fps counter pls \n- Make Animations More Fluid",
+          "url": "https://x.com/PotatoForever_5/status/2135719457964077510"
+        },
+        {
+          "author": "Teufeuk30",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio Vous pouvez faire une apk ??",
+          "url": "https://x.com/Teufeuk30/status/2135712840333795507"
+        },
+        {
+          "author": "theo777s",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio This runs in a browser! Tell me again why Call of Duty needs to be 300gb, restart to update, crazy lag spikes and fps drops, shader compiling, ebmm, etc etc?",
+          "url": "https://x.com/theo777s/status/2135710136907727185"
+        },
+        {
+          "author": "Raffertyy_",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio Unreal game🫡",
+          "url": "https://x.com/Raffertyy_/status/2135698409734410396"
+        },
+        {
+          "author": "Eternal1912",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio Can you share more around the technical part of building it so we can learn 👀",
+          "url": "https://x.com/Eternal1912/status/2135696456204083545"
+        },
+        {
+          "author": "_kidrah_24",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio next build cat vs mouse",
+          "url": "https://x.com/_kidrah_24/status/2135682486009311248"
+        },
+        {
+          "author": "SAIDX150",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio its so good!",
+          "url": "https://x.com/SAIDX150/status/2135674337973965116"
+        },
+        {
+          "author": "rehanxahmed",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio very titanfall coded movement, Love it!",
+          "url": "https://x.com/rehanxahmed/status/2135661764637569520"
+        },
+        {
+          "author": "itsbroku",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio This looks fun to play",
+          "url": "https://x.com/itsbroku/status/2135655902820847750"
+        },
+        {
+          "author": "Hadometa",
+          "text": "@0xRishi @threejs @fal @FaZeBloo @opengameio This is real players?! I clapped em @sealonxrp https://t.co/u8smWnbdqJ",
+          "url": "https://x.com/Hadometa/status/2135655692430369150"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-25",
+      "browser_playable": true,
+      "iframe": false,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/0xRishi/status/2135500270519869901",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/0xRishi/status/2135500270519869901",
+        "verified": true
+      },
+      "tags": [
+        "shooter",
+        "multiplayer",
+        "mobile"
+      ],
+      "video_path": "videos/cats-vs-dogs.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/0xRishi/status/2135500270519869901",
+      "video_poster": "videos/cats-vs-dogs.jpg",
+      "videos": [
+        {
+          "path": "videos/cats-vs-dogs.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/cats-vs-dogs.jpg",
+      "screenshot_score": 8.3,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. The bright team colors, expressive animal faces and varied arenas are easy to distinguish in motion.",
+      "checked_at": "2026-12-25",
+      "check_result": "working",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "engine": "Three.js",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "page_url": "https://catsvsdogs.fun/",
+      "play_url_note": "Play on OpenGame. The standalone game returns HTTP 403 outside its host.",
+      "iframe_block_reason": "X-Frame-Options DENY",
+      "added_at": "2026-12-23T03:12:17.841868Z",
+      "published_at": "2026-12-22T22:18:34.825Z"
+    },
+    {
+      "id": "santa-vs-everybody",
+      "title": "Santa vs Everybody",
+      "description": "Box your way through three Christmas bouts. Dodge, block and time your punches against elves, reindeer and a pair of kids.",
+      "play_url": "https://santa-vs-everybody.vercel.app/",
+      "source_url": "https://x.com/NathanQueme/status/2135932147714470106",
+      "likes_source_url": "https://x.com/NathanQueme/status/2135932147714470106",
+      "found_via": "Hacker News and creator on X",
+      "found_via_network": "hn",
+      "author": "NathanQueme",
+      "x_handle": "NathanQueme",
+      "remote_likes": 5,
+      "comment_count": 1,
+      "comments": [
+        {
+          "author": "NathanQueme",
+          "text": "Code: https://t.co/LyaLAF2Abh\n\nPlay it free: https://t.co/DEZOWSSsqx",
+          "url": "https://x.com/NathanQueme/status/2135932200105197735"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-25",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://news.ycombinator.com/item?id=51041941",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://news.ycombinator.com/item?id=51041941",
+        "verified": true
+      },
+      "tags": [
+        "fighting",
+        "arcade"
+      ],
+      "video_path": "videos/santa-vs-everybody.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/NathanQueme/status/2135932147714470106",
+      "video_poster": "videos/santa-vs-everybody.jpg",
+      "videos": [
+        {
+          "path": "videos/santa-vs-everybody.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/santa-vs-everybody.jpg",
+      "screenshot_score": 7.5,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Candy-striped ropes and a snowy ring frame the bright fighters. The distant scenery is sparse.",
+      "checked_at": "2026-12-25",
+      "check_result": "working",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "added_at": "2026-12-24T21:02:14.529035Z",
+      "published_at": "2026-12-24T02:54:42.372Z"
+    },
+    {
+      "id": "redline-rider",
+      "title": "Redline Rider",
+      "description": "Keep a mountain bike on the trail as the sun sets. Weave through trees and launch off ramps to build a streak.",
+      "play_url": "https://downhill-rush-steel.vercel.app/play.html",
+      "source_url": "https://x.com/mendouksaiiii_/status/2072980461538717725",
+      "likes_source_url": "https://x.com/mendouksaiiii_/status/2072980461538717725",
+      "found_via": "X keyword search",
+      "found_via_network": "x",
+      "author": "mendouksaiiii_",
+      "x_handle": "mendouksaiiii_",
+      "remote_likes": 93,
+      "comment_count": 48,
+      "comments": [
+        {
+          "author": "bluebloodhakani",
+          "text": "@mendouksaiiii_ This is cool bro",
+          "url": "https://x.com/bluebloodhakani/status/2080009230388449334"
+        },
+        {
+          "author": "0xNikide",
+          "text": "@mendouksaiiii_ man! amazing! i'll try it as soon as possible!!!",
+          "url": "https://x.com/0xNikide/status/2077728458583548158"
+        },
+        {
+          "author": "mendouksaiiii_",
+          "text": "@0xNikide Looking forward to your review bro",
+          "url": "https://x.com/mendouksaiiii_/status/2077735198133792795"
+        },
+        {
+          "author": "theKingPilot",
+          "text": "@mendouksaiiii_ Have you seen this one @tsubasaP2E?",
+          "url": "https://x.com/theKingPilot/status/2076983099091456363"
+        },
+        {
+          "author": "mendouksaiiii_",
+          "text": "@theKingPilot @tsubasaP2E Thanks brother❤️",
+          "url": "https://x.com/mendouksaiiii_/status/2076985339709735197"
+        },
+        {
+          "author": "doncurrent",
+          "text": "@mendouksaiiii_ That’s super cool",
+          "url": "https://x.com/doncurrent/status/2073936632080666800"
+        },
+        {
+          "author": "david_choya",
+          "text": "@mendouksaiiii_ Mad G",
+          "url": "https://x.com/david_choya/status/2073927786579079639"
+        },
+        {
+          "author": "mendouksaiiii_",
+          "text": "@david_choya Thank you brother",
+          "url": "https://x.com/mendouksaiiii_/status/2073927922495148142"
+        },
+        {
+          "author": "a1ivebatman",
+          "text": "@mendouksaiiii_ fable 5 cooking with downhill rush bro",
+          "url": "https://x.com/a1ivebatman/status/2073791804206624877"
+        },
+        {
+          "author": "mendouksaiiii_",
+          "text": "@a1ivebatman Real!",
+          "url": "https://x.com/mendouksaiiii_/status/2073791951678103598"
+        },
+        {
+          "author": "Aathena_eth",
+          "text": "@mendouksaiiii_ The game graphics look dope",
+          "url": "https://x.com/Aathena_eth/status/2073574171418976718"
+        },
+        {
+          "author": "mendouksaiiii_",
+          "text": "@Aathena_eth Thank you Athena!  Wen play reviews 🙃",
+          "url": "https://x.com/mendouksaiiii_/status/2073672699608502643"
+        },
+        {
+          "author": "Aathena_eth",
+          "text": "@mendouksaiiii_ consider it done soon",
+          "url": "https://x.com/Aathena_eth/status/2073747634515275979"
+        },
+        {
+          "author": "mendouksaiiii_",
+          "text": "@Aathena_eth Can’t wait",
+          "url": "https://x.com/mendouksaiiii_/status/2073747744481493292"
+        },
+        {
+          "author": "BVyrnt",
+          "text": "@mendouksaiiii_ bro cooked hard with downhill rush",
+          "url": "https://x.com/BVyrnt/status/2073465359441727564"
+        },
+        {
+          "author": "ThannosSnaps",
+          "text": "@mendouksaiiii_ Bookmarked..... I'll try it out tonight, just seeing this on my timeline.",
+          "url": "https://x.com/ThannosSnaps/status/2073458278864998523"
+        },
+        {
+          "author": "mendouksaiiii_",
+          "text": "@ThannosSnaps Would love your feedback gee",
+          "url": "https://x.com/mendouksaiiii_/status/2073459556491915361"
+        },
+        {
+          "author": "ThannosSnaps",
+          "text": "@mendouksaiiii_ Defs man.. I will drop a feedback",
+          "url": "https://x.com/ThannosSnaps/status/2073474160995487867"
+        },
+        {
+          "author": "vorldtv",
+          "text": "@mendouksaiiii_ Looks Interesting.",
+          "url": "https://x.com/vorldtv/status/2073329630308876756"
+        },
+        {
+          "author": "notsobadguyX",
+          "text": "@mendouksaiiii_ Actually looks pretty cool",
+          "url": "https://x.com/notsobadguyX/status/2073316007054123365"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-25",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "fable",
+      "made_with_source": "https://x.com/mendouksaiiii_/status/2072980461538717725",
+      "model_attribution": {
+        "name": "Fable",
+        "url": "https://x.com/mendouksaiiii_/status/2072980461538717725",
+        "verified": true
+      },
+      "tags": [
+        "racing",
+        "sports",
+        "arcade"
+      ],
+      "video_path": "videos/redline-rider.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/mendouksaiiii_/status/2072980461538717725",
+      "video_poster": "videos/redline-rider.jpg",
+      "videos": [
+        {
+          "path": "videos/redline-rider.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/redline-rider.jpg",
+      "screenshot_score": 7.8,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Angular pines and a bright horizon define the slope. The rider can blend into the dark foreground.",
+      "checked_at": "2026-12-25",
+      "check_result": "working",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "page_url": "https://downhill-rush-steel.vercel.app/",
+      "video_note": "Creator credits Claude Fable 5. Footage from the original Downhill Rush release, before the Redline Rider rename.",
+      "added_at": "2026-12-23T21:04:34.449628Z",
+      "published_at": "2026-07-03T09:47:10.802Z"
+    },
+    {
+      "id": "agi-racer",
+      "title": "AGI Racer",
+      "description": "Drive a rally car along a wet forest road with WASD or the arrow keys. Press Enter to watch the automatic driver.",
+      "play_url": "https://ainthropos.itch.io/agi-racer",
+      "source_url": "https://x.com/Ainthropos/status/2135139375780430038",
+      "likes_source_url": "https://x.com/Ainthropos/status/2135139375780430038",
+      "found_via": "X literal Astra 6.3",
+      "found_via_network": "x",
+      "author": "Ainthropos",
+      "x_handle": "Ainthropos",
+      "remote_likes": 504,
+      "comment_count": 34,
+      "comments": [
+        {
+          "author": "Gerry",
+          "text": "@Ainthropos Weirdly addictive :D",
+          "url": "https://x.com/Gerry/status/2135507494239900094"
+        },
+        {
+          "author": "MrCollison",
+          "text": "@Ainthropos Damn, nice! Bear in mind, the original was a blender render\n\nThis perhaps shows the gap to Ada isn't intelligence, rather ambition. I did think that looking at some of the demos (especially with the intentional lack of face geometry)",
+          "url": "https://x.com/MrCollison/status/2135362807541776477"
+        },
+        {
+          "author": "kinjalkishor",
+          "text": "@Ainthropos Great work.",
+          "url": "https://x.com/kinjalkishor/status/2135322246302539976"
+        },
+        {
+          "author": "jakedowns",
+          "text": "@Ainthropos willld",
+          "url": "https://x.com/jakedowns/status/2135313110315491676"
+        },
+        {
+          "author": "atwoodoldboy",
+          "text": "@Ainthropos 还真做的挺好的！",
+          "url": "https://x.com/atwoodoldboy/status/2135274726809596273"
+        },
+        {
+          "author": "gusmartian",
+          "text": "@Ainthropos add FPV",
+          "url": "https://x.com/gusmartian/status/2135266459689586785"
+        },
+        {
+          "author": "Ainthropos",
+          "text": "I didn't spend time to turn it into a realistic racing game. So yes, it drives pretty badly.\nMy aim was just to see how quickly I'm able to recreate a scene with GPT 6.3 Astra... So apparently 3 hours gets you pretty far.",
+          "url": "https://x.com/Ainthropos/status/2135255152516882844"
+        },
+        {
+          "author": "imdreedx",
+          "text": "@Ainthropos Yo! This was just showcased today. Give the rest of us humans some time to catch up! 😂",
+          "url": "https://x.com/imdreedx/status/2135229809840242785"
+        },
+        {
+          "author": "letazancode",
+          "text": "@Ainthropos This one was more impressive, than others I saw",
+          "url": "https://x.com/letazancode/status/2135226346943225987"
+        },
+        {
+          "author": "Dlaney__",
+          "text": "@Ainthropos pretty cool!  (but steering geometry seems to be off, too difficult to steer)\n\n/ @RalphAnesorj @Gamerproharsh",
+          "url": "https://x.com/Dlaney__/status/2135223902146339217"
+        },
+        {
+          "author": "Ainthropos",
+          "text": "@Dlaney__ @RalphAnesorj @Gamerproharsh yeah I didn't spend too much time on the car handling. Just wanted to see how far I can get it in 2 or 3 hour :)",
+          "url": "https://x.com/Ainthropos/status/2135256303123550402"
+        },
+        {
+          "author": "Dlaney__",
+          "text": "@Ainthropos @RalphAnesorj @Gamerproharsh Visuals are really good!",
+          "url": "https://x.com/Dlaney__/status/2135259786216341776"
+        },
+        {
+          "author": "bndrw88",
+          "text": "@Ainthropos Wat was the prompt",
+          "url": "https://x.com/bndrw88/status/2135211932970000503"
+        },
+        {
+          "author": "kangaro0_",
+          "text": "@Ainthropos Really well done mate!",
+          "url": "https://x.com/kangaro0_/status/2135202142646579602"
+        },
+        {
+          "author": "GamerLXXXVI",
+          "text": "@Ainthropos HTML 5 game\n😂 \n\nPass https://t.co/9LSw9J9dHU",
+          "url": "https://x.com/GamerLXXXVI/status/2135199334396559668"
+        },
+        {
+          "author": "HendreyW",
+          "text": "@Ainthropos Have you ever seen a car interior?",
+          "url": "https://x.com/HendreyW/status/2135191169751494995"
+        },
+        {
+          "author": "streamingdeluxe",
+          "text": "@Ainthropos wasted 3 hours, really trash, sorry to say",
+          "url": "https://x.com/streamingdeluxe/status/2135184649814933887"
+        },
+        {
+          "author": "minddeprived",
+          "text": "@Ainthropos can we get any if the .blend files of these demos ever?\neven if it's shit it would be more valuable than these videos",
+          "url": "https://x.com/minddeprived/status/2135181207767748734"
+        },
+        {
+          "author": "Aiconceptapp",
+          "text": "@Ainthropos btw people thinking its a game , its not. And it's not good and if u are not blind , u see it's bad and not realistic",
+          "url": "https://x.com/Aiconceptapp/status/2135178311454122328"
+        },
+        {
+          "author": "SaberNaeemi",
+          "text": "@Ainthropos Wow man 😂 i wanted to do a U turn, but it is not possible! Can you also unlock the jungle part?",
+          "url": "https://x.com/SaberNaeemi/status/2135172336286658677"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-25",
+      "browser_playable": true,
+      "iframe": false,
+      "made_with": "astra",
+      "made_with_source": "https://x.com/Ainthropos/status/2135139375780430038",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/Ainthropos/status/2135139375780430038",
+        "verified": true
+      },
+      "tags": [
+        "itchio",
+        "racing",
+        "simulation"
+      ],
+      "video_path": "videos/agi-racer.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/Ainthropos/status/2135139375780430038",
+      "video_poster": "videos/agi-racer.jpg",
+      "videos": [
+        {
+          "path": "videos/agi-racer.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/agi-racer.jpg",
+      "screenshot_score": 8.5,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Rain streaks, moving wipers and reflections in the road give the cockpit a convincing sense of speed.",
+      "checked_at": "2026-12-25",
+      "check_result": "working",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "embed_url": "https://html-classic.itch.zone/html/21728356/index.html?v=1797891325",
+      "platforms": [
+        "desktop"
+      ],
+      "iframe_block_reason": "Creator page limits framing to itch.io.",
+      "added_at": "2026-12-22T00:50:09.071549Z",
+      "published_at": "2026-12-21T22:24:30.814Z"
     }
   ],
   "totals": {
-    "count": 938,
+    "count": 942,
     "made_with": {
       "unknown": 420,
       "opus-5.5": 346,
-      "astra": 137,
+      "astra": 138,
       "sonnet-5.5": 12,
       "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 2,
-      "opus-5.6": 5,
+      "opus-5.6": 7,
       "fable-5.2": 1,
-      "fable-5.1": 1
+      "fable-5.1": 1,
+      "fable": 1
     }
   },
   "removed": [
