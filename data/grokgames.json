@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "scoring_rubric": "screenshot_score 1-10: visual clarity, composition, how well the still shows the game, production polish. NOT gameplay quality.",
   "games": [
     {
@@ -1672,7 +1672,7 @@
       "page_url": "https://sangoku.tokyoaivisuals.club/",
       "iframe": true,
       "iframe_block_reason": null,
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "check_result": "working",
       "tags": [
         "cards"
@@ -4937,7 +4937,7 @@
       "tags": [
         "soonlab"
       ],
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "check_result": "wrapper_only",
       "play_url_note": "SoonLab wrapper page: banners, then Play Now starts the game",
       "check_note": "Igor marked broken; loads only inside soonlab page with promo popups"
@@ -7648,7 +7648,7 @@
           "created_at": "2026-10-01T03:03:31Z"
         }
       ],
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "check_result": "broken",
       "tags": [
         "2-player"
@@ -10094,7 +10094,7 @@
       ],
       "screenshot_score": 4.0,
       "screenshot_score_notes": "Isometric snowy Devias scene with a winged hero, monsters and full hotbar is unmistakably MU Online, though textures are low-res and the HUD is cluttered. | report: Igor marked broken; page loads to LOG IN / PLAY NOW, account needed to play (2026-11-01)",
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "check_result": "timeout",
       "requires_login": true,
       "tags": [
@@ -16462,7 +16462,7 @@
         }
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "check_result": "timeout"
     },
     {
@@ -26699,7 +26699,7 @@
         "rec"
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "check_result": "broken"
     },
     {
@@ -29062,7 +29062,10 @@
       "published_at": "2026-10-15T04:40:21Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-12",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "puzzle"
+      ]
     },
     {
       "id": "down-under-again",
@@ -29117,7 +29120,10 @@
       "published_at": "2026-10-15T14:03:50Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-17",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation"
+      ]
     },
     {
       "id": "curblo",
@@ -29170,7 +29176,11 @@
       "last_seen": "2026-10-16T01:30:00.000Z",
       "published_at": "2026-10-15T19:35:44Z",
       "checked_at": "2026-11-17",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "sports",
+        "multiplayer"
+      ]
     },
     {
       "id": "edgy-fox",
@@ -29744,7 +29754,10 @@
       "last_seen": "2026-10-16T01:30:00.000Z",
       "published_at": "2026-10-15T14:45:06.000Z",
       "checked_at": "2026-11-17",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation"
+      ]
     },
     {
       "id": "updraft-pteranodon",
@@ -29790,7 +29803,11 @@
       "published_at": "2026-10-15T14:37:37.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-17",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation",
+        "adventure"
+      ]
     },
     {
       "id": "hand-cricket",
@@ -29845,7 +29862,10 @@
       "published_at": "2026-10-15T19:33:54.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-17",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "sports"
+      ]
     },
     {
       "id": "fleet-week-jets",
@@ -29942,7 +29962,10 @@
       "published_at": "2026-10-15T15:17:50.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-17",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "shooter"
+      ]
     },
     {
       "id": "zevio-rush",
@@ -30311,7 +30334,11 @@
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-17T15:45:41Z",
       "checked_at": "2026-11-17",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "shooter",
+        "multiplayer"
+      ]
     },
     {
       "id": "league-of-spawn",
@@ -30636,7 +30663,11 @@
       "engine": "Babylon.js",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-17",
-      "check_result": "wrapper_only"
+      "check_result": "wrapper_only",
+      "tags": [
+        "sports",
+        "racing"
+      ]
     },
     {
       "id": "impossible-journey-machine",
@@ -30781,7 +30812,11 @@
       "published_at": "2026-10-13T18:32:24Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-23",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation",
+        "strategy"
+      ]
     },
     {
       "id": "wordio",
@@ -30852,7 +30887,11 @@
       "page_url": "https://wordiogame.com/",
       "iframe_block_reason": null,
       "checked_at": "2026-12-23",
-      "check_result": "blank"
+      "check_result": "blank",
+      "tags": [
+        "puzzle",
+        "multiplayer"
+      ]
     },
     {
       "id": "clawd-gaiden",
@@ -30963,7 +31002,10 @@
       "published_at": "2026-10-13T21:23:15Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-23",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "adventure"
+      ]
     },
     {
       "id": "arrowshift",
@@ -31307,7 +31349,12 @@
       "notes": "admin: Igor set 8.3 on 2026-11-04",
       "checked_at": "2026-11-05",
       "check_result": "working",
-      "play_url_note": "Controls complaints reported; game loads in browser"
+      "play_url_note": "Controls complaints reported; game loads in browser",
+      "tags": [
+        "shooter",
+        "co-op",
+        "multiplayer"
+      ]
     },
     {
       "id": "handvoll",
@@ -31476,7 +31523,11 @@
       "last_seen": "2026-10-17T01:30:00.000Z",
       "published_at": "2026-10-16T20:54:54Z",
       "checked_at": "2026-12-23",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "rhythm",
+        "arcade"
+      ]
     },
     {
       "id": "robot-shooter-kodblue",
@@ -31680,7 +31731,11 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "engine_detail": "wgpu",
       "checked_at": "2026-12-23",
-      "check_result": "wrapper_only"
+      "check_result": "wrapper_only",
+      "tags": [
+        "strategy",
+        "multiplayer"
+      ]
     },
     {
       "id": "speedorama",
@@ -34646,13 +34701,15 @@
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-18T16:19:34Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-26",
+      "check_result": "working"
     },
     {
       "id": "civitas",
       "title": "Civitas",
       "description": "Multiplayer 3D city builder in the browser where every citizen is simulated individually with a home, a job, shifts and a household: buy land, lay roads, zone it and watch the city grow, with a free London demo to watch. Three.js and TypeScript with a Node server; the creator steered and Claude Code wrote the code, tests and tooling.",
-      "play_url": "https://civitas.reneo.app/",
+      "play_url": "https://civitas.reneo.app/?go",
       "found_via": "r/ClaudeAI browser city builder built with Claude Code (u/ragmondo)",
       "made_with": "unknown",
       "engine": "Three.js",
@@ -34831,13 +34888,16 @@
       ],
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
-      "published_at": "2026-10-18T20:10:35Z"
+      "published_at": "2026-10-18T20:10:35Z",
+      "checked_at": "2026-12-26",
+      "check_result": "working",
+      "page_url": "https://civitas.reneo.app/"
     },
     {
       "id": "coverband",
       "title": "CoverBand",
       "description": "Turn any mp3 into a Guitar Hero / Rock Band chart right in the browser: the song is split into stems locally, beat-analysed and auto-charted, vocals become karaoke tracks, and you can play on any guitar, drum or MIDI controller or use your phone as a remote over WebRTC. The creator says nearly everything, including the 3D assets, code and release video, was made with Opus 5.5 in 3 or 4 days.",
-      "play_url": "https://www.playcoverband.com/",
+      "play_url": "https://www.playcoverband.com/#/lobby",
       "found_via": "r/ClaudeAI any song as a Guitar Hero chart in the browser (u/Sonnyc56)",
       "made_with": "opus-5.5",
       "iframe": true,
@@ -34911,7 +34971,10 @@
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-18T23:00:33Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-26",
+      "check_result": "wrapper_only",
+      "page_url": "https://www.playcoverband.com/"
     },
     {
       "id": "agentic-wars-conquest",
@@ -35100,7 +35163,9 @@
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
       "page_url": "https://xiphasoftworks.itch.io/demo-disc-survivors",
-      "embed_url": "https://html-classic.itch.zone/html/20175672/index.html?v=1793447160"
+      "embed_url": "https://html-classic.itch.zone/html/20175672/index.html?v=1793447160",
+      "checked_at": "2026-12-26",
+      "check_result": "working"
     },
     {
       "id": "land-of-ascii",
@@ -35290,7 +35355,9 @@
         "itchio"
       ],
       "page_url": "https://oddslice.itch.io/land-of-ascii",
-      "embed_url": "https://html-classic.itch.zone/html/19819503/index.html?v=1792232342"
+      "embed_url": "https://html-classic.itch.zone/html/19819503/play.html?v=1792232342",
+      "checked_at": "2026-12-26",
+      "check_result": "working"
     },
     {
       "id": "press-start",
@@ -35357,7 +35424,9 @@
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-19T00:34:29Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-26",
+      "check_result": "working"
     },
     {
       "id": "tunnelbana",
@@ -35402,13 +35471,15 @@
       "comments": [],
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
-      "published_at": "2026-10-17T17:47:01Z"
+      "published_at": "2026-10-17T17:47:01Z",
+      "checked_at": "2026-12-26",
+      "check_result": "working"
     },
     {
       "id": "roadthruster",
       "title": "RoadThruster",
       "description": "Three.js web racing game inspired by the new Tesla Roadster and its thrusters; solo play now with multiplayer coming. The creator built the game and its promo video with Opus 5.5.",
-      "play_url": "https://roadthruster.versezero.com/",
+      "play_url": "https://versezero.com/games/road_thruster",
       "found_via": "r/aigamedev Opus 5.5 Tesla Roadster racer (u/yoonkhong)",
       "made_with": "opus-5.5",
       "engine": "Three.js",
@@ -35476,7 +35547,11 @@
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-18T07:31:57Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-26",
+      "check_result": "wrapper_only",
+      "page_url": "https://roadthruster.versezero.com/",
+      "play_url_note": "Use Play on VerseZero. The standalone game requires a VerseZero session grant."
     },
     {
       "id": "road-rash-2026",
@@ -35549,7 +35624,9 @@
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-18T21:16:33Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-26",
+      "check_result": "timeout"
     },
     {
       "id": "hellstrand",
@@ -35629,7 +35706,9 @@
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-17T15:22:07Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-26",
+      "check_result": "timeout"
     },
     {
       "id": "powerstate",
@@ -35815,7 +35894,9 @@
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-15T09:47:20Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-26",
+      "check_result": "working"
     },
     {
       "id": "retzar",
@@ -36005,7 +36086,9 @@
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-18T12:06:21Z",
-      "engine_detail": "Bevy"
+      "engine_detail": "Bevy",
+      "checked_at": "2026-12-26",
+      "check_result": "wrapper_only"
     },
     {
       "id": "windowsmash",
@@ -36193,7 +36276,9 @@
       ],
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
-      "published_at": "2026-10-18T01:45:40Z"
+      "published_at": "2026-10-18T01:45:40Z",
+      "checked_at": "2026-12-26",
+      "check_result": "wrapper_only"
     },
     {
       "id": "wiindowsplay",
@@ -36276,7 +36361,9 @@
       ],
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
-      "published_at": "2026-10-18T02:08:45Z"
+      "published_at": "2026-10-18T02:08:45Z",
+      "checked_at": "2026-12-26",
+      "check_result": "wrapper_only"
     },
     {
       "id": "robowar",
@@ -36326,7 +36413,9 @@
       ],
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
-      "published_at": "2026-10-18T09:15:48Z"
+      "published_at": "2026-10-18T09:15:48Z",
+      "checked_at": "2026-12-26",
+      "check_result": "wrapper_only"
     },
     {
       "id": "lost-marbles",
@@ -53643,7 +53732,7 @@
       "published_at": "2026-10-26T23:17:52.000Z",
       "author_note": "Poster @prodsystems_ shared it; the creator is described only as a solo developer in Korea.",
       "tags": [],
-      "checked_at": "2026-12-25",
+      "checked_at": "2026-12-26",
       "check_result": "working"
     },
     {
@@ -74553,19 +74642,548 @@
       "iframe_block_reason": "Creator page limits framing to itch.io.",
       "added_at": "2026-12-22T00:50:09.071549Z",
       "published_at": "2026-12-21T22:24:30.814Z"
+    },
+    {
+      "id": "ligne-morte",
+      "title": "Ligne Morte Arcade",
+      "description": "Fight waves of zombies in a Paris Métro station. Chain kills for a bonus and survive the Last Train every fifth wave.",
+      "play_url": "https://ligne-morte-arcade.openai.chatgpt.site/",
+      "source_url": "https://x.com/Dimillian/status/2136350266886619543",
+      "likes_source_url": "https://x.com/Dimillian/status/2136350266886619543",
+      "found_via": "X Astra variants and bookmarks",
+      "found_via_network": "x",
+      "author": "Dimillian",
+      "x_handle": "Dimillian",
+      "remote_likes": 749,
+      "comment_count": 49,
+      "comments": [
+        {
+          "author": "AFCSig0r",
+          "text": "@Dimillian Looks like a 2012 android game",
+          "url": "https://x.com/AFCSig0r/status/2136560441711075613"
+        },
+        {
+          "author": "DrwalSylwek",
+          "text": "@Dimillian easy https://t.co/LA2IDcsmpJ",
+          "url": "https://x.com/DrwalSylwek/status/2136557617623576671"
+        },
+        {
+          "author": "hhl_gaming",
+          "text": "@Dimillian Loads too slow. I guess due to graphics most users will be on x app then opening up to try. It has to run quick and startup",
+          "url": "https://x.com/hhl_gaming/status/2136537884413005952"
+        },
+        {
+          "author": "hhl_gaming",
+          "text": "@Dimillian Impressive",
+          "url": "https://x.com/hhl_gaming/status/2136537685162705061"
+        },
+        {
+          "author": "TolkienFragment",
+          "text": "@Dimillian passing this off as yours is something...  smh",
+          "url": "https://x.com/TolkienFragment/status/2136531529765650655"
+        },
+        {
+          "author": "SzymonDziak",
+          "text": "@Dimillian Could you please drop the prompt and tech stack to build this?",
+          "url": "https://x.com/SzymonDziak/status/2136521558789124154"
+        },
+        {
+          "author": "mycn18x",
+          "text": "@Dimillian Multiplayer please we need more multiplayer web based games we can play at the office 😭",
+          "url": "https://x.com/mycn18x/status/2136517899510796680"
+        },
+        {
+          "author": "grassy429",
+          "text": "@Dimillian https://t.co/bnPaWNCU35\n\n婚礼也是  GPT-6.3 Astra  作品,哈哈哈,",
+          "url": "https://x.com/grassy429/status/2136511930911359179"
+        },
+        {
+          "author": "ailoverpjxy",
+          "text": "@Dimillian how many iterations on the gameplay?",
+          "url": "https://x.com/ailoverpjxy/status/2136511271143117027"
+        },
+        {
+          "author": "ailoverpjxy",
+          "text": "@Dimillian this was actually fun to play!",
+          "url": "https://x.com/ailoverpjxy/status/2136511170811208152"
+        },
+        {
+          "author": "zhouzewang666",
+          "text": "@Dimillian 效果你看虽然很好，但是你没有发现UI跟整体场景不同吗？感觉很虚假的一款游戏，并且没有自己的风格，也没有自己的优势，只能做一个技术性的demo展示，没有任何意义",
+          "url": "https://x.com/zhouzewang666/status/2136510453128060976"
+        },
+        {
+          "author": "MiloKove",
+          "text": "@Dimillian A lot of the games that are shared on x aren’t fun to play on the phone this one is. You figured it out and it’s easy to get into it right away",
+          "url": "https://x.com/MiloKove/status/2136508002412724366"
+        },
+        {
+          "author": "pawelk411",
+          "text": "@Dimillian Its kinda sad because people will see this and then think that astra sucks at topology and animation but its just bad prompting",
+          "url": "https://x.com/pawelk411/status/2136487883607290217"
+        },
+        {
+          "author": "stephendayai",
+          "text": "@Dimillian I’d be interested in your full process. My 6.3 Astra even using blender, unreal engine, references etc… and even feeding it your past post to learn from them it still doesn’t even come out to this level of quality.",
+          "url": "https://x.com/stephendayai/status/2136485545522114762"
+        },
+        {
+          "author": "bijanbowen",
+          "text": "@Dimillian sigh..... https://t.co/W6SYzarqTa",
+          "url": "https://x.com/bijanbowen/status/2136476032773595351"
+        },
+        {
+          "author": "Dysnome_Be",
+          "text": "@Dimillian @bijanbowen 👀",
+          "url": "https://x.com/Dysnome_Be/status/2136471019992887671"
+        },
+        {
+          "author": "charlesbine",
+          "text": "@Dimillian The lack of ADS was a bit painful to watch. Looks nice though!",
+          "url": "https://x.com/charlesbine/status/2136467914232369213"
+        },
+        {
+          "author": "JonJinlei",
+          "text": "@Dimillian Can you tell where the zombies are just by listening?",
+          "url": "https://x.com/JonJinlei/status/2136465979760927139"
+        },
+        {
+          "author": "rayanabdulcader",
+          "text": "@Dimillian Another banger 🔥",
+          "url": "https://x.com/rayanabdulcader/status/2136465333414228018"
+        },
+        {
+          "author": "ZealousRend",
+          "text": "@Dimillian That doesn't look fun at all",
+          "url": "https://x.com/ZealousRend/status/2136442763394826637"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-26",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "astra",
+      "made_with_source": "https://x.com/Dimillian/status/2136350266886619543",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/Dimillian/status/2136350266886619543",
+        "verified": true
+      },
+      "tags": [
+        "shooter",
+        "horror"
+      ],
+      "video_path": "videos/ligne-morte.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/Dimillian/status/2136350266886619543",
+      "video_poster": "videos/ligne-morte.jpg",
+      "videos": [
+        {
+          "path": "videos/ligne-morte.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/ligne-morte.jpg",
+      "screenshot_score": 9,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Distinct station details and emergency lighting carry through fast combat. Smoke and hit effects occasionally obscure targets.",
+      "checked_at": "2026-12-26",
+      "check_result": "working",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "play_url_note": "Requires WebGPU.",
+      "added_at": "2026-12-25T21:04:14.752441Z",
+      "published_at": "2026-12-25T06:36:09.751Z"
+    },
+    {
+      "id": "afterlight",
+      "title": "Afterlight",
+      "description": "Explore Piscine des Ormes, an abandoned pool complex where daylight filters through high windows and reflects off the water.",
+      "play_url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+      "source_url": "https://x.com/Dimillian/status/2131676819099361417",
+      "likes_source_url": "https://x.com/Dimillian/status/2131676819099361417",
+      "found_via": "X literal Astra 6.3",
+      "found_via_network": "x",
+      "author": "Dimillian",
+      "x_handle": "Dimillian",
+      "remote_likes": 12756,
+      "comment_count": 455,
+      "comments": [
+        {
+          "author": "BuddhaRey",
+          "text": "@Dimillian Is it on purpose or a bug not able to run up and down the stairs, also not able to climb any ladders. There is also bug where jump from corner of pool into pool and respawns me out of pool",
+          "url": "https://x.com/BuddhaRey/status/2135892569796317305"
+        },
+        {
+          "author": "janag0uda",
+          "text": "@Dimillian collected this one, it's linked now",
+          "url": "https://x.com/janag0uda/status/2135835322164363639"
+        },
+        {
+          "author": "wiesson",
+          "text": "@Dimillian How did you generate all the details? Or what did you tell Astra to have such details? I'm working on some procedural level generation to have a first goal that I can play like forever. I'm looking to have the vibes of games such as Alien Dark Decent",
+          "url": "https://x.com/wiesson/status/2135395268006985892"
+        },
+        {
+          "author": "Dimillian",
+          "text": "@wiesson Astra did, it's a mix of imagen texturemap, procedural wear and tear, noise etc...",
+          "url": "https://x.com/Dimillian/status/2135396667713376565"
+        },
+        {
+          "author": "wiesson",
+          "text": "@Dimillian Hmm, I still have 10% left but somehow I might have the wrong tools 😵‍💫",
+          "url": "https://x.com/wiesson/status/2135396963222978618"
+        },
+        {
+          "author": "wiesson",
+          "text": "@Dimillian Ok, it seems like I have asked the right questions https://t.co/RtqgFl8Ezg",
+          "url": "https://x.com/wiesson/status/2135412813485269019"
+        },
+        {
+          "author": "SagelessRanger",
+          "text": "@Dimillian This is absolutely insane",
+          "url": "https://x.com/SagelessRanger/status/2135244937964990558"
+        },
+        {
+          "author": "vvliang6537",
+          "text": "@Dimillian This one stuck with me, so I rebuilt it from your write-up in three.js + Vite. Here's the layer-by-layer breakdown, from clay blockout to the final lit scene. Source: https://t.co/Qr62e5ifKL https://t.co/9BskmOoFtn",
+          "url": "https://x.com/vvliang6537/status/2134275779131502794"
+        },
+        {
+          "author": "BobOngTrader",
+          "text": "@Dimillian whats ur github",
+          "url": "https://x.com/BobOngTrader/status/2133973250560737448"
+        },
+        {
+          "author": "jowlhan",
+          "text": "@Dimillian this was definitely not on my 2026 bingo card",
+          "url": "https://x.com/jowlhan/status/2133820116144144700"
+        },
+        {
+          "author": "Jey4wrb",
+          "text": "@Dimillian 太疯狂了 尤其是看到蔚蓝的星球映入眼帘 真实且美到令人失语 头号玩家的世界就在眼前！",
+          "url": "https://x.com/Jey4wrb/status/2133278217666789467"
+        },
+        {
+          "author": "Cryptogenik",
+          "text": "@Dimillian That's crazy cool",
+          "url": "https://x.com/Cryptogenik/status/2133272162400423997"
+        },
+        {
+          "author": "MoYingLZ",
+          "text": "一开始只想让模型写一版干净的全局光照实现，结果做成了一个能在浏览器里走的废弃泳池。我反而觉得后面这步更难：GI 算法对不对，看一张图就能判断；一个场景耐不耐看，要人走进去转一圈。\n\n这条视频我来回看了几遍。拱形大窗整排逆光，太阳从窗格漏进来，光束里有灰；池底淤泥、积水、长出来的草都压在暖色里，池壁的绿瓷砖泛着潮。光照是主体，废墟只是给光找的载体。\n\n能成立，我觉得是先把光定下来，再往里填脏。很多 AI 场景反过来，先堆道具，最后补一层滤镜，所以看着满但不通透。\n\n局限也在这里：首发时还是纯漫游，没有目标，逛两圈就不知道往哪走了，这也是他自己后来提到要补 lore 和解谜的原因。\n\n做场景的可以借一个做法：先只验收光照，模型、道具、贴图都往后放，光不过关就不往下做。",
+          "url": "https://x.com/MoYingLZ/status/2133168885398462900"
+        },
+        {
+          "author": "makigriever",
+          "text": "@Dimillian Is that only the game engine or actually it also generated all the meshes and textures? If generated the meshes, then did it went through some kind of Blender MCP or did it in another, custom, magical way?",
+          "url": "https://x.com/makigriever/status/2133133397921030203"
+        },
+        {
+          "author": "KatRocket367930",
+          "text": "@Dimillian Amazing work",
+          "url": "https://x.com/KatRocket367930/status/2133102443861012624"
+        },
+        {
+          "author": "Colonthreee",
+          "text": "@Dimillian Did you forget to set the normals and tangents for the zippercubes...? https://t.co/s8UBd3Qvtp",
+          "url": "https://x.com/Colonthreee/status/2132756796251254884"
+        },
+        {
+          "author": "caramelito777wt",
+          "text": "@Dimillian gg, el arte del video juego llego a su fin",
+          "url": "https://x.com/caramelito777wt/status/2132743830621311453"
+        },
+        {
+          "author": "tlabus1979",
+          "text": "@Dimillian The future of real estate listings",
+          "url": "https://x.com/tlabus1979/status/2132543401585484101"
+        },
+        {
+          "author": "d_jaremko1982",
+          "text": "@Dimillian Looks like the scene out of Van Helsing series",
+          "url": "https://x.com/d_jaremko1982/status/2132387261392298297"
+        },
+        {
+          "author": "mrmoclan",
+          "text": "@Dimillian Nhìn hấp dẫn quá nhỉ",
+          "url": "https://x.com/mrmoclan/status/2132325673649971670"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-26",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "astra",
+      "made_with_source": "https://x.com/Dimillian/status/2131676819099361417",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/Dimillian/status/2131676819099361417",
+        "verified": true
+      },
+      "tags": [
+        "adventure",
+        "demo"
+      ],
+      "video_path": "videos/afterlight.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/Dimillian/status/2131676819099361417",
+      "video_poster": "videos/afterlight.jpg",
+      "videos": [
+        {
+          "path": "videos/afterlight.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/afterlight.jpg",
+      "screenshot_score": 9,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Reflections, wet tiles and shafts of light give each room depth. Motion blur softens quick turns.",
+      "checked_at": "2026-12-26",
+      "check_result": "working",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "play_url_note": "Requires WebGPU.",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-12T09:05:32.970Z"
+    },
+    {
+      "id": "ui8-rally",
+      "title": "UI8 Rally",
+      "description": "Steer through wet forest bends from the cockpit of a rally car. Switch views and use the handbrake for tight corners.",
+      "play_url": "https://rally.ui8.dev/",
+      "source_url": "https://x.com/creativedash/status/2136375486217650188",
+      "likes_source_url": "https://x.com/creativedash/status/2136375486217650188",
+      "found_via": "X bookmarks",
+      "found_via_network": "x",
+      "author": "creativedash",
+      "x_handle": "creativedash",
+      "remote_likes": 46,
+      "comment_count": 4,
+      "comments": [
+        {
+          "author": "ItsMeTazzDev",
+          "text": "@creativedash It’s pretty insane at reflections, environments, lightning, I’m in love with opus 5.6 ngl",
+          "url": "https://x.com/ItsMeTazzDev/status/2136486782242070595"
+        },
+        {
+          "author": "amfonte",
+          "text": "@creativedash Wild choice for hand placement on the steering wheel. Ha",
+          "url": "https://x.com/amfonte/status/2136472582618570848"
+        },
+        {
+          "author": "youungpit",
+          "text": "@creativedash I built something similar! \nhttps://t.co/9H29voD4Li",
+          "url": "https://x.com/youungpit/status/2136408435012886812"
+        },
+        {
+          "author": "creativedash",
+          "text": "@youungpit love it! will play with something similar 🔥",
+          "url": "https://x.com/creativedash/status/2136411747594781044"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-26",
+      "browser_playable": true,
+      "iframe": false,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/creativedash/status/2136375486217650188",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/creativedash/status/2136375486217650188",
+        "verified": true
+      },
+      "tags": [
+        "racing",
+        "simulation"
+      ],
+      "video_path": "videos/ui8-rally.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/creativedash/status/2136375486217650188",
+      "video_poster": "videos/ui8-rally.jpg",
+      "videos": [
+        {
+          "path": "videos/ui8-rally.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/ui8-rally.jpg",
+      "screenshot_score": 8.5,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Convincing driver motion, windshield rain and fog. The low contrast makes some corners difficult to read.",
+      "checked_at": "2026-12-26",
+      "check_result": "working",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "iframe_block_reason": "X-Frame-Options DENY",
+      "play_url_note": "Requires WebGPU.",
+      "added_at": "2026-12-25T21:04:19.156945Z",
+      "published_at": "2026-12-25T08:16:22.508Z"
+    },
+    {
+      "id": "wakefire",
+      "title": "Wakefire",
+      "description": "Race across open water with other players, switch to first person and shoot at rivals from your jetboard.",
+      "play_url": "https://wakefire.vercel.app/",
+      "source_url": "https://x.com/Alexxcastlee/status/2135519285606859014",
+      "likes_source_url": "https://x.com/Alexxcastlee/status/2135519285606859014",
+      "found_via": "X Opus variants and creator profile",
+      "found_via_network": "x",
+      "author": "Alexxcastlee",
+      "x_handle": "Alexxcastlee",
+      "remote_likes": 126,
+      "comment_count": 54,
+      "comments": [
+        {
+          "author": "ImJustDoom",
+          "text": "@Alexxcastlee Yes, yes I am",
+          "url": "https://x.com/ImJustDoom/status/2136431379739214081"
+        },
+        {
+          "author": "VIB3ZART",
+          "text": "@Alexxcastlee I think I will just clone it for myself",
+          "url": "https://x.com/VIB3ZART/status/2136204535043428844"
+        },
+        {
+          "author": "Alexxcastlee",
+          "text": "@VIB3ZART 🤣🤣🤣",
+          "url": "https://x.com/Alexxcastlee/status/2136209111020699952"
+        },
+        {
+          "author": "AD18635783",
+          "text": "@Alexxcastlee reminds me of an arcade game",
+          "url": "https://x.com/AD18635783/status/2135844288382853126"
+        },
+        {
+          "author": "Alexxcastlee",
+          "text": "@AD18635783 that's my vision",
+          "url": "https://x.com/Alexxcastlee/status/2135845931367157911"
+        },
+        {
+          "author": "quraysh69",
+          "text": "@Alexxcastlee tested the game, it sucks, horrible gameplay. \n\nLearn how to make games for sake",
+          "url": "https://x.com/quraysh69/status/2135807838274666849"
+        },
+        {
+          "author": "Alexxcastlee",
+          "text": "@quraysh69 Can you tell me what you didn’t like more specifically? Consider that this is an early stage(started 10 days ago), I’m just testing the concept and trying to find the best solution in almost every aspect",
+          "url": "https://x.com/Alexxcastlee/status/2135808535074410698"
+        },
+        {
+          "author": "zeroof50",
+          "text": "@Alexxcastlee A whale jumping next to an oil rig while I'm doing 139 km/h with a rifle? That's not slop, that's a Tuesday I want to have. Slop is when nobody plays a second round. Do people come back for one?",
+          "url": "https://x.com/zeroof50/status/2135798999185830042"
+        },
+        {
+          "author": "Alexxcastlee",
+          "text": "@zeroof50 well yes, they are, i'm receveing lots of positive feedback, though there are still issues to fix and refine",
+          "url": "https://x.com/Alexxcastlee/status/2135877780302651871"
+        },
+        {
+          "author": "zeroof50",
+          "text": "@Alexxcastlee People coming back is the hard part, so you're ahead of me. What's the first thing on your fix list?",
+          "url": "https://x.com/zeroof50/status/2136094746364043707"
+        },
+        {
+          "author": "The_Evan",
+          "text": "@Alexxcastlee We have a standard already for this: get someone to buy it. Let us know.",
+          "url": "https://x.com/The_Evan/status/2135790602025332934"
+        },
+        {
+          "author": "Alexxcastlee",
+          "text": "@The_Evan I will",
+          "url": "https://x.com/Alexxcastlee/status/2135793619521122370"
+        },
+        {
+          "author": "Zaphod_Erisberg",
+          "text": "@Alexxcastlee Slop? No. Tech demo with little depth that requires a whole lot more work? Yes.",
+          "url": "https://x.com/Zaphod_Erisberg/status/2135790137745519006"
+        },
+        {
+          "author": "Alexxcastlee",
+          "text": "@Zaphod_Erisberg Have you played it? Btw still requires a lot of work even if it at the moment it’s not just a tech demo",
+          "url": "https://x.com/Alexxcastlee/status/2135791351039942917"
+        },
+        {
+          "author": "brunofelici",
+          "text": "@Alexxcastlee Macbook pro m3 https://t.co/Mzf7gawrEt",
+          "url": "https://x.com/brunofelici/status/2135774742141690331"
+        },
+        {
+          "author": "Alexxcastlee",
+          "text": "@brunofelici checking now",
+          "url": "https://x.com/Alexxcastlee/status/2135877250935312537"
+        },
+        {
+          "author": "emotw1nk_",
+          "text": "@Alexxcastlee music sounds ass and I'd get bored in about 3 minutes. Graphics look terrible and there doesn't seem to be any interesting plot or story that would actually get me to play. make more slop loset",
+          "url": "https://x.com/emotw1nk_/status/2135725499196243984"
+        },
+        {
+          "author": "Alexxcastlee",
+          "text": "@emotw1nk_ working on it",
+          "url": "https://x.com/Alexxcastlee/status/2135877867938472232"
+        },
+        {
+          "author": "nowwhataryan",
+          "text": "@Alexxcastlee Is this all three js and webgl? https://t.co/9K780fN0Yz",
+          "url": "https://x.com/nowwhataryan/status/2135722536105292144"
+        },
+        {
+          "author": "Alexxcastlee",
+          "text": "@nowwhataryan Yes except 2 or 3 things",
+          "url": "https://x.com/Alexxcastlee/status/2135745827406774274"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-26",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/Alexxcastlee/status/2135519285606859014",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/Alexxcastlee/status/2135519285606859014",
+        "verified": true
+      },
+      "tags": [
+        "racing",
+        "shooter",
+        "multiplayer"
+      ],
+      "video_path": "videos/wakefire.mp4",
+      "video_source": "x",
+      "video_source_url": "https://x.com/Alexxcastlee/status/2135519285606859014",
+      "video_poster": "videos/wakefire.jpg",
+      "videos": [
+        {
+          "path": "videos/wakefire.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/wakefire.jpg",
+      "screenshot_score": 8,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Clear weapon silhouettes and bright water effects. Distant scenery is sparse.",
+      "checked_at": "2026-12-26",
+      "check_result": "working",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "platforms": [
+        "desktop"
+      ],
+      "play_url_note": "Desktop only. The mobile page says phones are not supported yet.",
+      "added_at": "2026-12-23T03:12:17.841868Z",
+      "published_at": "2026-12-22T23:34:08.375Z"
     }
   ],
   "totals": {
-    "count": 942,
+    "count": 946,
     "made_with": {
       "unknown": 420,
       "opus-5.5": 346,
-      "astra": 138,
+      "astra": 140,
       "sonnet-5.5": 12,
       "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 2,
-      "opus-5.6": 7,
+      "opus-5.6": 9,
       "fable-5.2": 1,
       "fable-5.1": 1,
       "fable": 1
