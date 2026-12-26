@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "scoring_rubric": "screenshot_score 1-10: visual clarity, composition, how well the still shows the game, production polish. NOT gameplay quality.",
   "games": [
     {
@@ -1672,7 +1672,7 @@
       "page_url": "https://sangoku.tokyoaivisuals.club/",
       "iframe": true,
       "iframe_block_reason": null,
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "check_result": "working",
       "tags": [
         "cards"
@@ -4937,7 +4937,7 @@
       "tags": [
         "soonlab"
       ],
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "check_result": "wrapper_only",
       "play_url_note": "SoonLab wrapper page: banners, then Play Now starts the game",
       "check_note": "Igor marked broken; loads only inside soonlab page with promo popups"
@@ -6241,7 +6241,7 @@
       "tags": [
         "mobile"
       ],
-      "checked_at": "2026-11-01",
+      "checked_at": "2026-12-27",
       "check_result": "working"
     },
     {
@@ -7648,7 +7648,7 @@
           "created_at": "2026-10-01T03:03:31Z"
         }
       ],
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "check_result": "broken",
       "tags": [
         "2-player"
@@ -10094,7 +10094,7 @@
       ],
       "screenshot_score": 4.0,
       "screenshot_score_notes": "Isometric snowy Devias scene with a winged hero, monsters and full hotbar is unmistakably MU Online, though textures are low-res and the HUD is cluttered. | report: Igor marked broken; page loads to LOG IN / PLAY NOW, account needed to play (2026-11-01)",
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "check_result": "timeout",
       "requires_login": true,
       "tags": [
@@ -16462,7 +16462,7 @@
         }
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "check_result": "timeout"
     },
     {
@@ -26699,7 +26699,7 @@
         "rec"
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "check_result": "broken"
     },
     {
@@ -31805,7 +31805,10 @@
       "published_at": "2026-10-16T05:01:46Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-23",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "racing"
+      ]
     },
     {
       "id": "mechanics-vs-customers",
@@ -32078,7 +32081,11 @@
       "published_at": "2026-10-16T21:03:46.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-24",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "racing",
+        "simulation"
+      ]
     },
     {
       "id": "roadster-city",
@@ -32124,7 +32131,11 @@
       "last_seen": "2026-10-17T01:30:00.000Z",
       "published_at": "2026-10-16T15:13:21.000Z",
       "checked_at": "2026-12-24",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "sandbox",
+        "racing"
+      ]
     },
     {
       "id": "sandbox-roadster-argon",
@@ -32346,7 +32357,11 @@
       "published_at": "2026-10-16T22:02:52.000Z",
       "checked_at": "2026-12-24",
       "check_result": "working",
-      "page_url": "https://nathan6609.github.io/roadster-launch/"
+      "page_url": "https://nathan6609.github.io/roadster-launch/",
+      "tags": [
+        "racing",
+        "arcade"
+      ]
     },
     {
       "id": "mecha-royale",
@@ -32534,7 +32549,11 @@
       "published_at": "2026-10-17T09:32:05Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-24",
-      "check_result": "timeout"
+      "check_result": "timeout",
+      "tags": [
+        "multiplayer",
+        "shooter"
+      ]
     },
     {
       "id": "voltane",
@@ -32886,7 +32905,11 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "engine_detail": "webrts",
       "checked_at": "2026-12-24",
-      "check_result": "wrapper_only"
+      "check_result": "wrapper_only",
+      "tags": [
+        "multiplayer",
+        "strategy"
+      ]
     },
     {
       "id": "simtower-browser-port",
@@ -33232,7 +33255,11 @@
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-15T09:47:29Z",
       "checked_at": "2026-12-24",
-      "check_result": "broken"
+      "check_result": "broken",
+      "tags": [
+        "racing",
+        "multiplayer"
+      ]
     },
     {
       "id": "easy-cargo",
@@ -33294,7 +33321,11 @@
       "published_at": "2026-10-16T15:30:57Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-24",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation",
+        "racing"
+      ]
     },
     {
       "id": "apostle-holdout",
@@ -33396,7 +33427,10 @@
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-17T00:29:15Z",
       "checked_at": "2026-11-12",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "shooter"
+      ]
     },
     {
       "id": "bubenjump",
@@ -33472,7 +33506,11 @@
       "published_at": "2026-10-17T09:46:59Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-25",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "sports",
+        "retro"
+      ]
     },
     {
       "id": "three-stars-autobattle",
@@ -33584,7 +33622,10 @@
       "published_at": "2026-10-17T12:07:04Z",
       "engine_detail": "Bevy",
       "checked_at": "2026-12-25",
-      "check_result": "timeout"
+      "check_result": "timeout",
+      "tags": [
+        "strategy"
+      ]
     },
     {
       "id": "crimson-steel",
@@ -33705,7 +33746,11 @@
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-17T14:31:27Z",
       "checked_at": "2026-12-25",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "strategy",
+        "puzzle"
+      ]
     },
     {
       "id": "birds-with-guns",
@@ -33816,7 +33861,11 @@
       "published_at": "2026-10-17T14:32:01Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-25",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "multiplayer",
+        "shooter"
+      ]
     },
     {
       "id": "hard-counter-stickman",
@@ -33979,7 +34028,11 @@
       "last_seen": "2026-10-18T01:30:00.000Z",
       "published_at": "2026-10-17T19:32:16Z",
       "checked_at": "2026-12-25",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation",
+        "cozy"
+      ]
     },
     {
       "id": "moonfall",
@@ -34063,7 +34116,11 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-25",
       "check_result": "working",
-      "page_url": "https://moonfall.io/"
+      "page_url": "https://moonfall.io/",
+      "tags": [
+        "cards",
+        "puzzle"
+      ]
     },
     {
       "id": "mx-club",
@@ -36601,7 +36658,9 @@
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-17T21:22:25.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-27",
+      "check_result": "working"
     },
     {
       "id": "thrust-run",
@@ -36736,7 +36795,9 @@
       ],
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
-      "published_at": "2026-10-18T09:09:08.000Z"
+      "published_at": "2026-10-18T09:09:08.000Z",
+      "checked_at": "2026-12-27",
+      "check_result": "working"
     },
     {
       "id": "roadster-hours",
@@ -36883,7 +36944,9 @@
       "published_at": "2026-10-18T04:54:30.000Z",
       "tags": [
         "crayon"
-      ]
+      ],
+      "checked_at": "2026-12-27",
+      "check_result": "wrapper_only"
     },
     {
       "id": "charterbound",
@@ -36963,7 +37026,9 @@
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-18T12:35:10.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-27",
+      "check_result": "working"
     },
     {
       "id": "roadster-flight-lab",
@@ -37022,7 +37087,9 @@
       "first_seen": "2026-10-19T01:30:00.000Z",
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-18T09:46:09.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-27",
+      "check_result": "working"
     },
     {
       "id": "swbf2-browser-reconstruction",
@@ -37317,7 +37384,9 @@
       "first_seen": "2026-10-19T16:00:00.000Z",
       "last_seen": "2026-10-19T16:00:00.000Z",
       "published_at": "2026-10-14T15:40:47.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-27",
+      "check_result": "working"
     },
     {
       "id": "pokesurvivor",
@@ -37516,7 +37585,9 @@
       "last_seen": "2026-10-19T16:00:00.000Z",
       "published_at": "2026-10-10T09:18:26.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "engine_detail": "Canvas 2D"
+      "engine_detail": "Canvas 2D",
+      "checked_at": "2026-12-27",
+      "check_result": "working"
     },
     {
       "id": "virtual-on-web",
@@ -37598,7 +37669,7 @@
       "id": "un-banished",
       "title": "Un-Banished",
       "description": "From-scratch Rust reimplementation of the Banished city-builder engine: native on Windows/macOS/Linux and in the browser via WebAssembly/wgpu. Uses the game files from your own copy of Banished; reads and writes the original save format.",
-      "play_url": "https://tanepiper.github.io/unbanished/",
+      "play_url": "https://tanepiper.github.io/unbanished/game/index.html",
       "source_url": "https://www.reddit.com/r/decomps/comments/1x9w77w/unbanished_a_modern_crossplatform_browser_rust/",
       "likes_source_url": "https://www.reddit.com/r/decomps/comments/1x9w77w/unbanished_a_modern_crossplatform_browser_rust/",
       "github_url": "https://github.com/tanepiper/unbanished",
@@ -37655,13 +37726,16 @@
       "first_seen": "2026-10-19T16:40:00.000Z",
       "last_seen": "2026-10-19T16:40:00.000Z",
       "likes_checked": "2026-10-19",
-      "engine_detail": "Rust/wgpu"
+      "engine_detail": "Rust/wgpu",
+      "checked_at": "2026-12-27",
+      "check_result": "working",
+      "page_url": "https://tanepiper.github.io/unbanished/"
     },
     {
       "id": "booym",
       "title": "Booym",
       "description": "Static decomp of a 1999 PC ball-breaker from the Galaxy of Games Yellow Edition CD, ported to browser (~35 MB), Windows, and Android. Two-player brick-smashing duel; keyboard/mouse on PC, touch on phone. Plays instantly with no extra game files.",
-      "play_url": "https://oldkid.net/booym/",
+      "play_url": "https://oldkid.net/booym/play/booym.html?v=2bf83c666b",
       "source_url": "https://www.reddit.com/r/decomps/comments/1x96zkd/booym_decomp_1999_pc_ball_breaker_game/",
       "likes_source_url": "https://www.reddit.com/r/decomps/comments/1x96zkd/booym_decomp_1999_pc_ball_breaker_game/",
       "github_url": null,
@@ -37707,7 +37781,10 @@
       "published_at": "2026-10-18T16:08:36Z",
       "first_seen": "2026-10-19T16:40:00.000Z",
       "last_seen": "2026-10-19T16:40:00.000Z",
-      "likes_checked": "2026-10-19"
+      "likes_checked": "2026-10-19",
+      "checked_at": "2026-12-27",
+      "check_result": "working",
+      "page_url": "https://oldkid.net/booym/"
     },
     {
       "id": "last-drop",
@@ -37893,7 +37970,9 @@
       "first_seen": "2026-10-20T01:30:00.000Z",
       "last_seen": "2026-10-20T01:30:00.000Z",
       "published_at": "2026-10-19T06:01:52Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-27",
+      "check_result": "working"
     },
     {
       "id": "pocket-genesis",
@@ -38082,7 +38161,9 @@
       "tags": [
         "rec"
       ],
-      "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 8.51 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 3.53x (was 1x), output 20.3 unique fps at 30 fps, 12.9 s, no audio."
+      "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 8.51 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 3.53x (was 1x), output 20.3 unique fps at 30 fps, 12.9 s, no audio.",
+      "checked_at": "2026-12-27",
+      "check_result": "working"
     },
     {
       "id": "georgluif-birds",
@@ -38199,7 +38280,9 @@
       "first_seen": "2026-10-20T01:30:00.000Z",
       "last_seen": "2026-10-20T01:30:00.000Z",
       "published_at": "2026-10-19T18:18:00Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-27",
+      "check_result": "wrapper_only"
     },
     {
       "id": "retro86",
@@ -38266,7 +38349,9 @@
       "first_seen": "2026-10-20T01:30:00.000Z",
       "last_seen": "2026-10-20T01:30:00.000Z",
       "published_at": "2026-10-19T12:18:42Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-27",
+      "check_result": "working"
     },
     {
       "id": "cinderbelt",
@@ -38332,18 +38417,20 @@
       "first_seen": "2026-10-20T01:30:00.000Z",
       "last_seen": "2026-10-20T01:30:00.000Z",
       "published_at": "2026-10-19T22:10:39Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-27",
+      "check_result": "wrapper_only"
     },
     {
       "id": "technically-fishing",
       "title": "Technically Fishing",
-      "description": "Diving and fishing game with a Claude-built sea, now with a playable loop where fish react to you and a parrotfish school to chase. Free download for Windows and macOS on itch.io while the Steam page is reviewed.",
+      "description": "Dive below the surface and chase a school of parrotfish as they react to your movements. The browser demo runs on itch.io. Downloads are also available for Windows and macOS.",
       "play_url": "https://dept47-games.itch.io/technically-fishing",
       "found_via": "r/aigamedev Claude-built sea, now playable (u/Panda5Studio)",
       "made_with": "unknown",
       "iframe": false,
-      "iframe_block_reason": "native-download",
-      "browser_playable": false,
+      "iframe_block_reason": "Creator page limits framing to itch.io.",
+      "browser_playable": true,
       "download_url": "https://dept47-games.itch.io/technically-fishing",
       "download_platforms": [
         "windows",
@@ -38429,7 +38516,10 @@
       "tags": [
         "itchio"
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-27",
+      "check_result": "working",
+      "embed_url": "https://html-classic.itch.zone/html/20471991-2877848/index.html?v=1798285305"
     },
     {
       "id": "flying-car-simulator",
@@ -53732,7 +53822,7 @@
       "published_at": "2026-10-26T23:17:52.000Z",
       "author_note": "Poster @prodsystems_ shared it; the creator is described only as a solo developer in Korea.",
       "tags": [],
-      "checked_at": "2026-12-26",
+      "checked_at": "2026-12-27",
       "check_result": "working"
     },
     {
