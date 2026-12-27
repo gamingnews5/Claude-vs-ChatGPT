@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "scoring_rubric": "screenshot_score 1-10: visual clarity, composition, how well the still shows the game, production polish. NOT gameplay quality.",
   "games": [
     {
@@ -1672,7 +1672,7 @@
       "page_url": "https://sangoku.tokyoaivisuals.club/",
       "iframe": true,
       "iframe_block_reason": null,
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "check_result": "working",
       "tags": [
         "cards"
@@ -4937,7 +4937,7 @@
       "tags": [
         "soonlab"
       ],
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "check_result": "wrapper_only",
       "play_url_note": "SoonLab wrapper page: banners, then Play Now starts the game",
       "check_note": "Igor marked broken; loads only inside soonlab page with promo popups"
@@ -6241,7 +6241,7 @@
       "tags": [
         "mobile"
       ],
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "check_result": "working"
     },
     {
@@ -6572,7 +6572,7 @@
       "first_seen": "2026-09-30T03:48:00.000Z",
       "last_seen": "2026-09-30T07:51:31.000Z",
       "likes_check": "unreachable (Reddit listing limit/rate limit) 2026-10-12",
-      "checked_at": "2026-11-01",
+      "checked_at": "2026-12-28",
       "check_result": "working",
       "tags": [
         "simulation",
@@ -7648,7 +7648,7 @@
           "created_at": "2026-10-01T03:03:31Z"
         }
       ],
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "check_result": "broken",
       "tags": [
         "2-player"
@@ -10094,7 +10094,7 @@
       ],
       "screenshot_score": 4.0,
       "screenshot_score_notes": "Isometric snowy Devias scene with a winged hero, monsters and full hotbar is unmistakably MU Online, though textures are low-res and the HUD is cluttered. | report: Igor marked broken; page loads to LOG IN / PLAY NOW, account needed to play (2026-11-01)",
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "check_result": "timeout",
       "requires_login": true,
       "tags": [
@@ -16462,7 +16462,7 @@
         }
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "check_result": "timeout"
     },
     {
@@ -18368,8 +18368,8 @@
           "source": "gameer-preview"
         }
       ],
-      "checked_at": "2026-11-07",
-      "check_result": "needs_login"
+      "checked_at": "2026-12-28",
+      "check_result": "working"
     },
     {
       "id": "gameer-qlskwgb5vmbs8c3czlwb",
@@ -26699,7 +26699,7 @@
         "rec"
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "check_result": "broken"
     },
     {
@@ -34183,7 +34183,11 @@
       "published_at": "2026-10-17T22:05:31Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-25",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "racing",
+        "sports"
+      ]
     },
     {
       "id": "magic-gambit-eugor",
@@ -34341,7 +34345,10 @@
       "published_at": "2026-10-17T06:04:04Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-25",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "shooter"
+      ]
     },
     {
       "id": "unit-112",
@@ -34465,7 +34472,11 @@
       "published_at": "2026-10-17T08:23:02.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-25",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "racing",
+        "simulation"
+      ]
     },
     {
       "id": "wind-path",
@@ -34534,7 +34545,10 @@
       "published_at": "2026-10-17T09:45:05.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-25",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "adventure"
+      ]
     },
     {
       "id": "the-last-run-remix",
@@ -34760,7 +34774,11 @@
       "published_at": "2026-10-18T16:19:34Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-26",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "shooter",
+        "co-op"
+      ]
     },
     {
       "id": "civitas",
@@ -34948,7 +34966,12 @@
       "published_at": "2026-10-18T20:10:35Z",
       "checked_at": "2026-12-26",
       "check_result": "working",
-      "page_url": "https://civitas.reneo.app/"
+      "page_url": "https://civitas.reneo.app/",
+      "tags": [
+        "simulation",
+        "multiplayer",
+        "strategy"
+      ]
     },
     {
       "id": "coverband",
@@ -35031,7 +35054,11 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-26",
       "check_result": "wrapper_only",
-      "page_url": "https://www.playcoverband.com/"
+      "page_url": "https://www.playcoverband.com/",
+      "tags": [
+        "rhythm",
+        "co-op"
+      ]
     },
     {
       "id": "agentic-wars-conquest",
@@ -35483,7 +35510,10 @@
       "published_at": "2026-10-19T00:34:29Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-26",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "retro"
+      ]
     },
     {
       "id": "tunnelbana",
@@ -35530,7 +35560,11 @@
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-17T17:47:01Z",
       "checked_at": "2026-12-26",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "action",
+        "roguelite"
+      ]
     },
     {
       "id": "roadthruster",
@@ -35608,7 +35642,10 @@
       "checked_at": "2026-12-26",
       "check_result": "wrapper_only",
       "page_url": "https://roadthruster.versezero.com/",
-      "play_url_note": "Use Play on VerseZero. The standalone game requires a VerseZero session grant."
+      "play_url_note": "Use Play on VerseZero. The standalone game requires a VerseZero session grant.",
+      "tags": [
+        "racing"
+      ]
     },
     {
       "id": "road-rash-2026",
@@ -35683,7 +35720,11 @@
       "published_at": "2026-10-18T21:16:33Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-26",
-      "check_result": "timeout"
+      "check_result": "timeout",
+      "tags": [
+        "racing",
+        "fighting"
+      ]
     },
     {
       "id": "hellstrand",
@@ -35765,7 +35806,10 @@
       "published_at": "2026-10-17T15:22:07Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-26",
-      "check_result": "timeout"
+      "check_result": "timeout",
+      "tags": [
+        "adventure"
+      ]
     },
     {
       "id": "powerstate",
@@ -35953,7 +35997,11 @@
       "published_at": "2026-10-15T09:47:20Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-26",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "strategy",
+        "simulation"
+      ]
     },
     {
       "id": "retzar",
@@ -36472,7 +36520,10 @@
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-18T09:15:48Z",
       "checked_at": "2026-12-26",
-      "check_result": "wrapper_only"
+      "check_result": "wrapper_only",
+      "tags": [
+        "shooter"
+      ]
     },
     {
       "id": "lost-marbles",
@@ -36660,7 +36711,10 @@
       "published_at": "2026-10-17T21:22:25.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-27",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "arcade"
+      ]
     },
     {
       "id": "thrust-run",
@@ -38585,7 +38639,9 @@
       ],
       "first_seen": "2026-10-20T01:30:00.000Z",
       "last_seen": "2026-10-20T01:30:00.000Z",
-      "published_at": "2026-10-19T16:35:33Z"
+      "published_at": "2026-10-19T16:35:33Z",
+      "checked_at": "2026-12-28",
+      "check_result": "working"
     },
     {
       "id": "scalelog",
@@ -38710,7 +38766,9 @@
       "tags": [
         "rec"
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-28",
+      "check_result": "working"
     },
     {
       "id": "hollow-county",
@@ -38799,7 +38857,9 @@
       "first_seen": "2026-10-20T01:30:00.000Z",
       "last_seen": "2026-10-20T01:30:00.000Z",
       "published_at": "2026-10-19T03:18:33Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-28",
+      "check_result": "working"
     },
     {
       "id": "beastball",
@@ -38868,7 +38928,9 @@
       "tags": [
         "rec"
       ],
-      "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 2.63 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 11.42x (was 4x), output 22.1 unique fps at 30 fps, 3.8 s, no audio. Clip is under 8 s because the whole usable recording (43.4 s of raw) only holds 114 unique frames. Earlier: fps fix 2026-10-21: headless recording measured ~6.4 unique fps during motion (mpdecimate on raw Playwright webm); re-encoded sped up 4x (target 30fps, capped at 4x) to 10.8s, no audio"
+      "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 2.63 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 11.42x (was 4x), output 22.1 unique fps at 30 fps, 3.8 s, no audio. Clip is under 8 s because the whole usable recording (43.4 s of raw) only holds 114 unique frames. Earlier: fps fix 2026-10-21: headless recording measured ~6.4 unique fps during motion (mpdecimate on raw Playwright webm); re-encoded sped up 4x (target 30fps, capped at 4x) to 10.8s, no audio",
+      "checked_at": "2026-12-28",
+      "check_result": "timeout"
     },
     {
       "id": "chateau-de-sable",
@@ -38966,7 +39028,9 @@
       "published_at": "2026-10-19T14:46:48Z",
       "tags": [
         "screenshots"
-      ]
+      ],
+      "checked_at": "2026-12-28",
+      "check_result": "working"
     },
     {
       "id": "working-the-margins",
@@ -39021,7 +39085,9 @@
       "published_at": "2026-10-19T10:53:34Z",
       "tags": [
         "rec"
-      ]
+      ],
+      "checked_at": "2026-12-28",
+      "check_result": "working"
     },
     {
       "id": "balls-of-furry",
@@ -39065,7 +39131,9 @@
       "comments": [],
       "first_seen": "2026-10-20T01:30:00.000Z",
       "last_seen": "2026-10-20T01:30:00.000Z",
-      "published_at": "2026-10-19T14:02:42Z"
+      "published_at": "2026-10-19T14:02:42Z",
+      "checked_at": "2026-12-28",
+      "check_result": "working"
     },
     {
       "id": "shabang",
@@ -39136,7 +39204,9 @@
       "tags": [
         "rec"
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-28",
+      "check_result": "working"
     },
     {
       "id": "hypergrip",
@@ -39208,7 +39278,9 @@
       "tags": [
         "rec"
       ],
-      "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 12.79 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 2.34x (was 1x), output 22.8 unique fps at 30 fps, 19.3 s, no audio."
+      "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 12.79 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 2.34x (was 1x), output 22.8 unique fps at 30 fps, 19.3 s, no audio.",
+      "checked_at": "2026-12-28",
+      "check_result": "working"
     },
     {
       "id": "klarbase",
@@ -39302,7 +39374,9 @@
       ],
       "first_seen": "2026-10-20T01:30:00.000Z",
       "last_seen": "2026-10-20T01:30:00.000Z",
-      "published_at": "2026-10-19T08:24:06Z"
+      "published_at": "2026-10-19T08:24:06Z",
+      "checked_at": "2026-12-28",
+      "check_result": "timeout"
     },
     {
       "id": "starman-run",
@@ -39376,7 +39450,9 @@
       "first_seen": "2026-10-20T01:30:00.000Z",
       "last_seen": "2026-10-20T01:30:00.000Z",
       "published_at": "2026-10-19T13:45:27.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-28",
+      "check_result": "working"
     },
     {
       "id": "birdieswing-island-run",
@@ -39420,7 +39496,9 @@
       "comments": [],
       "first_seen": "2026-10-20T01:30:00.000Z",
       "last_seen": "2026-10-20T01:30:00.000Z",
-      "published_at": "2026-10-19T18:06:59.000Z"
+      "published_at": "2026-10-19T18:06:59.000Z",
+      "checked_at": "2026-12-28",
+      "check_result": "working"
     },
     {
       "id": "jig-game-boy",
@@ -39597,7 +39675,9 @@
         "jig"
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "engine_detail": "Jig"
+      "engine_detail": "Jig",
+      "checked_at": "2026-12-28",
+      "check_result": "working"
     },
     {
       "id": "pplx-2049-san-francisco",
@@ -39778,7 +39858,9 @@
       "last_seen": "2026-10-20T01:30:00.000Z",
       "published_at": "2026-10-18T16:01:22.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "engine_detail": "Perplexity Computer"
+      "engine_detail": "Perplexity Computer",
+      "checked_at": "2026-12-28",
+      "check_result": "timeout"
     },
     {
       "id": "pvz2-gardendless",
@@ -39835,7 +39917,9 @@
       "first_seen": "2026-10-20T04:10:00.000Z",
       "last_seen": "2026-10-20T04:10:00.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "engine_detail": "Cocos Creator"
+      "engine_detail": "Cocos Creator",
+      "checked_at": "2026-12-28",
+      "check_result": "working"
     },
     {
       "id": "nfsu2-web",
@@ -53822,7 +53906,7 @@
       "published_at": "2026-10-26T23:17:52.000Z",
       "author_note": "Poster @prodsystems_ shared it; the creator is described only as a solo developer in Korea.",
       "tags": [],
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "check_result": "working"
     },
     {
@@ -74352,9 +74436,9 @@
         }
       ],
       "screenshot_path": "videos/cats-vs-dogs.jpg",
-      "screenshot_score": 8.3,
-      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. The bright team colors, expressive animal faces and varied arenas are easy to distinguish in motion.",
-      "checked_at": "2026-12-25",
+      "screenshot_score": 9.5,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. The bright team colors, expressive animal faces and varied arenas are easy to distinguish in motion. | admin: Igor set 9.5 on 2026-12-27 (bot score was 8.3)",
+      "checked_at": "2026-12-28",
       "check_result": "working",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
@@ -74860,6 +74944,7 @@
         "verified": true
       },
       "tags": [
+        "mobile",
         "shooter",
         "horror"
       ],
@@ -74876,8 +74961,8 @@
       "screenshot_path": "videos/ligne-morte.jpg",
       "screenshot_score": 9,
       "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Distinct station details and emergency lighting carry through fast combat. Smoke and hit effects occasionally obscure targets.",
-      "checked_at": "2026-12-26",
-      "check_result": "working",
+      "checked_at": "2026-12-28",
+      "check_result": "timeout",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "play_url_note": "Requires WebGPU.",
@@ -75571,19 +75656,806 @@
       ],
       "added_at": "2026-12-27T00:11:06.497084Z",
       "published_at": "2026-12-26T18:07:08.249Z"
+    },
+    {
+      "id": "tough-crowd",
+      "title": "Tough Crowd",
+      "description": "Balance a circus clown on a wheel through four increasingly precarious rehearsals.",
+      "play_url": "https://tough-crowd-demo.madebymax1m.chatgpt.site/",
+      "source_url": "https://x.com/MadeByMax1m/status/2137281446347743361",
+      "likes_source_url": "https://x.com/MadeByMax1m/status/2137281446347743361",
+      "found_via": "X Astra 6.3 Latest",
+      "found_via_network": "x",
+      "author": "MadeByMax1m",
+      "remote_likes": 6,
+      "comments": [
+        {
+          "author": "GunsTires",
+          "text": "@MadeByMax1m @xQc reinvent the wheel (pun intended)",
+          "url": "https://x.com/GunsTires/status/2137282297426497706"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-28",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "astra",
+      "made_with_source": "https://x.com/MadeByMax1m/status/2137281446347743361",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/MadeByMax1m/status/2137281446347743361",
+        "verified": true
+      },
+      "tags": [
+        "arcade",
+        "platformer"
+      ],
+      "video_path": "videos/tough-crowd.mp4",
+      "video_poster": "videos/tough-crowd.jpg",
+      "videos": [
+        {
+          "path": "videos/tough-crowd.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/tough-crowd.jpg",
+      "screenshot_score": 8.5,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Detailed circus sets and a very readable clown silhouette.",
+      "checked_at": "2026-12-28",
+      "check_result": "working",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "comment_count": 1,
+      "x_handle": "MadeByMax1m",
+      "video_source": "x",
+      "video_source_url": "https://x.com/MadeByMax1m/status/2137281446347743361",
+      "added_at": "2026-12-27T21:04:06.551131Z",
+      "published_at": "2026-12-27T20:16:20.235Z"
+    },
+    {
+      "id": "waves-pro",
+      "title": "Waves Pro",
+      "description": "Surf with other players, slow time and launch over obstacles.",
+      "play_url": "https://wavespro.app/surf",
+      "source_url": "https://x.com/andrewzotov/status/2137267798497792246",
+      "likes_source_url": "https://x.com/andrewzotov/status/2137267798497792246",
+      "found_via": "X Opus 5.6 Top",
+      "found_via_network": "x",
+      "author": "andrewzotov",
+      "remote_likes": 7,
+      "comments": [],
+      "likes_source": "x",
+      "likes_checked": "2026-12-28",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/andrewzotov/status/2137267798497792246",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/andrewzotov/status/2137267798497792246",
+        "verified": true
+      },
+      "tags": [
+        "sports",
+        "multiplayer"
+      ],
+      "video_path": "videos/waves-pro.mp4",
+      "video_poster": "videos/waves-pro.jpg",
+      "videos": [
+        {
+          "path": "videos/waves-pro.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/waves-pro.jpg",
+      "screenshot_score": 8.5,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Convincing surf, long sightlines and a distinct rider.",
+      "checked_at": "2026-12-28",
+      "check_result": "working",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "comment_count": 0,
+      "x_handle": "andrewzotov",
+      "video_source": "x",
+      "video_source_url": "https://x.com/andrewzotov/status/2137267798497792246",
+      "added_at": "2026-12-27T21:05:17.675951Z",
+      "published_at": "2026-12-27T19:22:06.334Z"
+    },
+    {
+      "id": "da-nang-pickleball",
+      "title": "Da Nang Pickleball",
+      "description": "Rally on Mỹ Khê beach, on An Thượng street and beneath the fire-breathing Dragon Bridge.",
+      "play_url": "https://pickleball.midego.net/",
+      "source_url": "https://x.com/midego1/status/2136660243799278025",
+      "likes_source_url": "https://x.com/midego1/status/2136660243799278025",
+      "found_via": "X bookmarks",
+      "found_via_network": "x",
+      "author": "midego1",
+      "remote_likes": 283,
+      "comments": [
+        {
+          "author": "midego1",
+          "text": "@tominerd @kitlangton https://t.co/nvQVBbcaCw",
+          "url": "https://x.com/midego1/status/2137219514769293728"
+        },
+        {
+          "author": "tominerd",
+          "text": "@midego1 @kitlangton no hahahaha, it's actually dificult to score",
+          "url": "https://x.com/tominerd/status/2137217900859855046"
+        },
+        {
+          "author": "midego1",
+          "text": "@ugshanyu @kitlangton I don't like that I need to sign up first, I will pass on it but thanks for mentioning",
+          "url": "https://x.com/midego1/status/2137069124291584454"
+        },
+        {
+          "author": "ugshanyu",
+          "text": "@midego1 @kitlangton it is a chatting app. people can send games to each other and able to play it together. it is good man. Give it a try.",
+          "url": "https://x.com/ugshanyu/status/2137064854238400758"
+        },
+        {
+          "author": "midego1",
+          "text": "@YoonConner @kitlangton Thanks! That was Opus 5.6 too, all written in Blood",
+          "url": "https://x.com/midego1/status/2137032982548656521"
+        },
+        {
+          "author": "AnshulGarg1986",
+          "text": "@midego1 @kitlangton Ok",
+          "url": "https://x.com/AnshulGarg1986/status/2137031161088290917"
+        },
+        {
+          "author": "custom_odyssey",
+          "text": "@midego1 @kitlangton Pretty cool",
+          "url": "https://x.com/custom_odyssey/status/2137029083737587895"
+        },
+        {
+          "author": "midego1",
+          "text": "@Playthora_games @kitlangton Thanks! How does that work on your side?",
+          "url": "https://x.com/midego1/status/2137028374254207155"
+        },
+        {
+          "author": "midego1",
+          "text": "@Ethanvzb @kitlangton Thanks, that bridge was asking for a game",
+          "url": "https://x.com/midego1/status/2137028248601338082"
+        },
+        {
+          "author": "midego1",
+          "text": "@benjngu @kitlangton Thanks Ben, come play online",
+          "url": "https://x.com/midego1/status/2137028125154574402"
+        },
+        {
+          "author": "midego1",
+          "text": "@TrninhHuy1 @kitlangton Cảm ơn Huy!",
+          "url": "https://x.com/midego1/status/2137028000948646342"
+        },
+        {
+          "author": "midego1",
+          "text": "@ChaseButteyo @kitlangton Haha it had to be pickleball",
+          "url": "https://x.com/midego1/status/2137027880152649750"
+        },
+        {
+          "author": "midego1",
+          "text": "@majjjubu @kitlangton ❤️🏓",
+          "url": "https://x.com/midego1/status/2137027696383430767"
+        },
+        {
+          "author": "midego1",
+          "text": "@crypto_ff99 @kitlangton 谢谢 👊",
+          "url": "https://x.com/midego1/status/2137027573913891283"
+        },
+        {
+          "author": "midego1",
+          "text": "@NawemSible @kitlangton Cảm ơn!",
+          "url": "https://x.com/midego1/status/2137027455114506329"
+        },
+        {
+          "author": "midego1",
+          "text": "@hackapreneur @kitlangton Thanks Justin 🤜",
+          "url": "https://x.com/midego1/status/2137027330237444244"
+        },
+        {
+          "author": "midego1",
+          "text": "@aslan_julius @kitlangton Then you have home advantage on that court 😄",
+          "url": "https://x.com/midego1/status/2137027205930876943"
+        },
+        {
+          "author": "midego1",
+          "text": "@MattStopa @kitlangton Best compliment so far, thanks man",
+          "url": "https://x.com/midego1/status/2137027030218903670"
+        },
+        {
+          "author": "midego1",
+          "text": "@custom_odyssey @kitlangton Yep, Opus 5.6",
+          "url": "https://x.com/midego1/status/2137026912967155959"
+        },
+        {
+          "author": "midego1",
+          "text": "@ebisu888888 @kitlangton Yes way 😂",
+          "url": "https://x.com/midego1/status/2137026792078848047"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-28",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/midego1/status/2137026912967155959",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/midego1/status/2137026912967155959",
+        "verified": true
+      },
+      "tags": [
+        "sports"
+      ],
+      "video_path": "videos/da-nang-pickleball.mp4",
+      "video_poster": "videos/da-nang-pickleball.jpg",
+      "videos": [
+        {
+          "path": "videos/da-nang-pickleball.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/da-nang-pickleball.jpg",
+      "screenshot_score": 9,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Carefully lit courts, expressive players and a striking dragon backdrop.",
+      "checked_at": "2026-12-28",
+      "check_result": "working",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "x_handle": "midego1",
+      "video_source": "x",
+      "video_source_url": "https://x.com/midego1/status/2136660243799278025",
+      "added_at": "2026-12-27T21:03:29.459057Z",
+      "published_at": "2026-12-26T03:07:54.006Z"
+    },
+    {
+      "id": "mud-wheels",
+      "title": "Mud Wheels",
+      "description": "Take an off-road truck through muddy forest tracks, snow and desert canyons.",
+      "play_url": "https://mud-wheels.mindblown.ai/",
+      "source_url": "https://x.com/mindblown_ai/status/2136566013315747911",
+      "likes_source_url": "https://x.com/mindblown_ai/status/2136566013315747911",
+      "found_via": "X Opus 5.6 Top",
+      "found_via_network": "x",
+      "author": "mindblown_ai",
+      "remote_likes": 230,
+      "comments": [
+        {
+          "author": "ericdjav",
+          "text": "@mindblown_ai Mud Wheels has its own page: https://gamehunt.lol/g/mud-wheels\n\nSign in with X and you can claim it. We go live tomorrow, 3pm Paris.",
+          "url": "https://x.com/ericdjav/status/2136935500111892917"
+        },
+        {
+          "author": "ericdjav",
+          "text": "@mindblown_ai noted, the mud has a fan club already 😄",
+          "url": "https://x.com/ericdjav/status/2136901039345525099"
+        },
+        {
+          "author": "mindblown_ai",
+          "text": "@ericdjav you ♥️",
+          "url": "https://x.com/mindblown_ai/status/2136899591089820122"
+        },
+        {
+          "author": "ericdjav",
+          "text": "@mindblown_ai I'm launching a daily vote for the best AI-made game tomorrow. Mud Wheels starts against an F1 game with no engine. Who wins?",
+          "url": "https://x.com/ericdjav/status/2136898652513714510"
+        },
+        {
+          "author": "mindblown_ai",
+          "text": "@1AmirJalali Looks good, needs some improvement for driving and terrain!",
+          "url": "https://x.com/mindblown_ai/status/2136855166980633069"
+        },
+        {
+          "author": "mindblown_ai",
+          "text": "@Batuganhan Checking right now!",
+          "url": "https://x.com/mindblown_ai/status/2136852882372862079"
+        },
+        {
+          "author": "mindblown_ai",
+          "text": "@online_dem51647 Thank you!",
+          "url": "https://x.com/mindblown_ai/status/2136852815863816557"
+        },
+        {
+          "author": "mindblown_ai",
+          "text": "@Eliexploringai Thanks Eli",
+          "url": "https://x.com/mindblown_ai/status/2136852767515783331"
+        },
+        {
+          "author": "mindblown_ai",
+          "text": "@liyafu_ Thanks! Will improve the gameplay further",
+          "url": "https://x.com/mindblown_ai/status/2136852697928056943"
+        },
+        {
+          "author": "mindblown_ai",
+          "text": "@Haihao0307 Thank you!",
+          "url": "https://x.com/mindblown_ai/status/2136852607347904935"
+        },
+        {
+          "author": "1AmirJalali",
+          "text": "@mindblown_ai Check this out Astra 6.3\nhttps://www.arzbin.com/games/tehran-drive?utm_source=tw&utm_medium=soc&utm_campaign=gtatehran",
+          "url": "https://x.com/1AmirJalali/status/2136852415165145531"
+        },
+        {
+          "author": "Batuganhan",
+          "text": "@mindblown_ai Telefondan açılmıyor neden?",
+          "url": "https://x.com/Batuganhan/status/2136847101665456541"
+        },
+        {
+          "author": "online_dem51647",
+          "text": "@mindblown_ai Cool, it’s recorded at https://vibe-arcade.onlinedemo44.workers.dev/",
+          "url": "https://x.com/online_dem51647/status/2136803228075675839"
+        },
+        {
+          "author": "Haihao0307",
+          "text": "@mindblown_ai 我試了一下，非常有趣！期待更多！😆",
+          "url": "https://x.com/Haihao0307/status/2136723987782942801"
+        },
+        {
+          "author": "Eliexploringai",
+          "text": "@mindblown_ai This is insane",
+          "url": "https://x.com/Eliexploringai/status/2136702357388099772"
+        },
+        {
+          "author": "mindblown_ai",
+          "text": "@ItsMeTazzDev The game itself is crazyyyy",
+          "url": "https://x.com/mindblown_ai/status/2136602824226095544"
+        },
+        {
+          "author": "ItsMeTazzDev",
+          "text": "@mindblown_ai Crazyyy",
+          "url": "https://x.com/ItsMeTazzDev/status/2136598105298485445"
+        },
+        {
+          "author": "mindblown_ai",
+          "text": "@theogdimension It does! Try it yourself",
+          "url": "https://x.com/mindblown_ai/status/2136589231803797975"
+        },
+        {
+          "author": "theogdimension",
+          "text": "@mindblown_ai Mud, rain, snow, and lightning all live in Three.js is wild. Does the mud actually change grip, or is it visual?",
+          "url": "https://x.com/theogdimension/status/2136586803746365646"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-28",
+      "browser_playable": true,
+      "iframe": false,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/mindblown_ai/status/2136566013315747911",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/mindblown_ai/status/2136566013315747911",
+        "verified": true
+      },
+      "tags": [
+        "simulation",
+        "racing"
+      ],
+      "video_path": "videos/mud-wheels.mp4",
+      "video_poster": "videos/mud-wheels.jpg",
+      "videos": [
+        {
+          "path": "videos/mud-wheels.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/mud-wheels.jpg",
+      "screenshot_score": 9,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Strong terrain detail and rain on the windshield contrast with bright desert trails.",
+      "checked_at": "2026-12-28",
+      "check_result": "working",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "engine": "mindblown.ai",
+      "comment_count": 11,
+      "x_handle": "mindblown_ai",
+      "video_source": "x",
+      "video_source_url": "https://x.com/mindblown_ai/status/2136566013315747911",
+      "added_at": "2026-12-25T21:04:49.517169Z",
+      "published_at": "2026-12-25T20:53:27.708Z"
+    },
+    {
+      "id": "absheron",
+      "title": "Abşeron",
+      "description": "Explore a full-scale Baku by air and drive along the city streets.",
+      "play_url": "https://absheron.pages.dev/",
+      "source_url": "https://x.com/baktiyargasanov/status/2136441570278920395",
+      "likes_source_url": "https://x.com/baktiyargasanov/status/2136441570278920395",
+      "found_via": "X Opus 5.6 Top",
+      "found_via_network": "x",
+      "author": "baktiyargasanov",
+      "remote_likes": 405,
+      "comments": [
+        {
+          "author": "mesutfelat",
+          "text": "@baktiyargasanov The tests said \"no errors\" while a building floated in mid-air. I know that feeling.\n\nOpus 5.6 wrote all the code for my Istanbul film, but the wrong colour on Hagia Sophia and the bad transitions only showed up by watching it.\n\nhttps://x.com/mesutfelat/status/2136839458586534198",
+          "url": "https://x.com/mesutfelat/status/2136846460712833069"
+        },
+        {
+          "author": "Orxan1987S",
+          "text": "@baktiyargasanov The embarrassing part is trying to fool people who actually understand this industry. You might fool some locals, but not experienced professionals.I've worked in this field for years, and you couldnt fool me.What do you think international experts will think when they see this?",
+          "url": "https://x.com/Orxan1987S/status/2136767619411988936"
+        },
+        {
+          "author": "Orxan1987S",
+          "text": "@baktiyargasanov I've never seen such terrible work on Twitter. I wouldn't even dare to showcase this. Three days for a generic car and airplane video? The models don't even match the movements. What were you even trying to achieve?😡",
+          "url": "https://x.com/Orxan1987S/status/2136766879872225287"
+        },
+        {
+          "author": "r0melus",
+          "text": "@baktiyargasanov This is incredible. Excellent job!",
+          "url": "https://x.com/r0melus/status/2136757483192389943"
+        },
+        {
+          "author": "yuralothaire",
+          "text": "@baktiyargasanov S'évader à moindre voyager rêver",
+          "url": "https://x.com/yuralothaire/status/2136750871673266627"
+        },
+        {
+          "author": "yuralothaire",
+          "text": "@baktiyargasanov Splendide",
+          "url": "https://x.com/yuralothaire/status/2136750766584975409"
+        },
+        {
+          "author": "imsomadfr",
+          "text": "@baktiyargasanov “We tried to ..” yea yea, me too me too, yesterday I ask Cloude for that",
+          "url": "https://x.com/imsomadfr/status/2136729945686569076"
+        },
+        {
+          "author": "XiMingzeUSA",
+          "text": "@baktiyargasanov 这是哪个城市，是开源项目吗？@grok",
+          "url": "https://x.com/XiMingzeUSA/status/2136696868054917329"
+        },
+        {
+          "author": "whoisadityaj",
+          "text": "@baktiyargasanov It's lagging a lot couldn't even start, maybe make a mac app instead of browser only and only a mini version for browser",
+          "url": "https://x.com/whoisadityaj/status/2136598461474832443"
+        },
+        {
+          "author": "tekisbetter",
+          "text": "@baktiyargasanov please open source this",
+          "url": "https://x.com/tekisbetter/status/2136569081738281426"
+        },
+        {
+          "author": "dawiddrzala",
+          "text": "@baktiyargasanov This is not game",
+          "url": "https://x.com/dawiddrzala/status/2136509443995046087"
+        },
+        {
+          "author": "baktiyargasanov",
+          "text": "@paulod_a Not for now 😶‍🌫️",
+          "url": "https://x.com/baktiyargasanov/status/2136488513864614264"
+        },
+        {
+          "author": "baktiyargasanov",
+          "text": "It's most likely not your GPU. In a browser, nearly all draw calls go through a single CPU thread, and the game sends 1,000–1,600 of them per frame with around 10 million triangles, so the card can end up waiting. On Windows, Chrome also translates WebGL to DirectX, which adds more CPU work, and DLSS isn't available in the browser. On top of that, the game picks the High preset when it sees an RTX card and 8+ CPU threads. We built and tested it on an M4 Max Mac, not on an RTX PC, so this feedback really helps. You can start it on Light here: https://absheron.pages.dev/?q=0",
+          "url": "https://x.com/baktiyargasanov/status/2136488315574693938"
+        },
+        {
+          "author": "Hjjjhhgtyu99",
+          "text": "@baktiyargasanov i'm lagging with a 5060ti 16gb",
+          "url": "https://x.com/Hjjjhhgtyu99/status/2136475638202790310"
+        },
+        {
+          "author": "baktiyargasanov",
+          "text": "blog article: https://tedroid.com/meqale/baki-simulyasiyasi-brauzerde",
+          "url": "https://x.com/baktiyargasanov/status/2136441581985304825"
+        },
+        {
+          "author": "baktiyargasanov",
+          "text": "We looked. 133 messages in 3 days.\n\nWhen the tests said \"no errors\", we were looking at a building floating in mid-air. Only someone from Baku can tell you if it feels like Baku.",
+          "url": "https://x.com/baktiyargasanov/status/2136441579812565499"
+        },
+        {
+          "author": "baktiyargasanov",
+          "text": "$5,459 at API-equivalent prices. 93% of the tokens were read from cache. \n\nOur most expensive mistake was waiting. Agents sitting through long tests burned roughly $1,900.",
+          "url": "https://x.com/baktiyargasanov/status/2136441577627386093"
+        },
+        {
+          "author": "baktiyargasanov",
+          "text": "Buildings weren't the hard part. Roads were.\n\nA robot driver tried 20 big interchanges 457 times and got stuck 116 times.\n\nWe recalculated the ramps and bridges. On the next 468 runs, only 22 failed.",
+          "url": "https://x.com/baktiyargasanov/status/2136441575559549063"
+        },
+        {
+          "author": "baktiyargasanov",
+          "text": "How do 393 agents work on one city without wrecking each other's work?\n\nTiny jobs. One wrote only the sea. One wrote the flight physics. One did nothing but the Maiden Tower.\n\nAt one point 80 ran at once. The AI was fine. Our computer wasn't. https://t.co/mZZZgoTpmV",
+          "url": "https://x.com/baktiyargasanov/status/2136441573491757205"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-28",
+      "browser_playable": true,
+      "iframe": false,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/baktiyargasanov/status/2136441570278920395",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/baktiyargasanov/status/2136441570278920395",
+        "verified": true
+      },
+      "tags": [
+        "simulation",
+        "sandbox"
+      ],
+      "video_path": "videos/absheron.mp4",
+      "video_poster": "videos/absheron.jpg",
+      "videos": [
+        {
+          "path": "videos/absheron.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/absheron.jpg",
+      "screenshot_score": 9,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Dense street grids, long shadows and a recognizable waterfront.",
+      "checked_at": "2026-12-28",
+      "check_result": "working",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "comment_count": 25,
+      "x_handle": "baktiyargasanov",
+      "video_source": "x",
+      "video_source_url": "https://x.com/baktiyargasanov/status/2136441570278920395",
+      "added_at": "2026-12-27T21:11:00.796351Z",
+      "published_at": "2026-12-25T12:38:58.176Z"
+    },
+    {
+      "id": "fayfa-rush",
+      "title": "Fayfa Rush",
+      "description": "Race through the mountains of Fayfa in Saudi Arabia on rain-slick roads.",
+      "play_url": "https://fayfa-rush.n200n.chatgpt.site/",
+      "source_url": "https://x.com/NawafAi_/status/2132919590774816879",
+      "likes_source_url": "https://x.com/NawafAi_/status/2132919590774816879",
+      "found_via": "X Astra 6.3 literal Top",
+      "found_via_network": "x",
+      "author": "NawafAi_",
+      "remote_likes": 1823,
+      "comments": [
+        {
+          "author": "NawafAi_",
+          "text": "@i3mr1 الله يسعدك يا عمرو 🤍",
+          "url": "https://x.com/NawafAi_/status/2132986284771795332"
+        },
+        {
+          "author": "NawafAi_",
+          "text": "@khashemhantosh آره، جنگل هم داریم 😄🇸🇦 این بازی رو با الهام از کوه‌های فیفا در جنوب غربی عربستان ساختم. یه بار «جبال فيفاء بعد المطر» رو سرچ کن، طبیعت واقعی اونجا از خود بازی هم قشنگ‌تره 🌿",
+          "url": "https://x.com/NawafAi_/status/2132984404335091900"
+        },
+        {
+          "author": "Mrrffo",
+          "text": "@NawafAi_ عززززززززززززززززززززززز ايييي يا شيخ ذا الكلاااااااااااااااام\nاخيرا",
+          "url": "https://x.com/Mrrffo/status/2132983433160720823"
+        },
+        {
+          "author": "NawafAi_",
+          "text": "@MikelaMenace4 J’ai tout fait avec mon abonnement ChatGPT à 100 $ par mois. Le développement du jeu, toutes les améliorations et même les vidéos, sans dépenser un seul dollar de plus 😄🤍",
+          "url": "https://x.com/NawafAi_/status/2132983396343169491"
+        },
+        {
+          "author": "i3mr1",
+          "text": "@NawafAi_ رهيبة والفكرة في فيفاء جدا جميلة",
+          "url": "https://x.com/i3mr1/status/2132969743392833976"
+        },
+        {
+          "author": "NawafAi_",
+          "text": "@harbime قريب إن شاء الله حتى أنت تقدر تضيف مراحل ببلاش\n\nالكود كامل عندي وبنزّله مفتوح المصدر، ولو ألغيت اشتراكي اليوم أقدر أكمل تطوير اللعبة بنفسي.\n\nأما التكلفة فالمشروع كامل مع الفيديوهات كان ضمن اشتراكي أبو 100 دولار، ولا كريدت إضافي..",
+          "url": "https://x.com/NawafAi_/status/2132965537030545550"
+        },
+        {
+          "author": "NawafAi_",
+          "text": "@osamanehad الله يسعدك يا أسامة 🤍 خليت شات يرجع للسجلات ويحسبها، وطلع إن المشروع بكل تعديلاته + الفيديوهات أخذ حوالي 6 ملايين توكن بدون الكاش، ومع الكاش قربنا من نص مليار توكن",
+          "url": "https://x.com/NawafAi_/status/2132956958499983663"
+        },
+        {
+          "author": "NawafAi_",
+          "text": "@Trewpac Apparently, X sometimes hides the link when translating the post. You can either tap “Show original” or access it directly here 👇🏻\n\nhttps://fayfa-rush.n200n.chatgpt.site",
+          "url": "https://x.com/NawafAi_/status/2132955559548653859"
+        },
+        {
+          "author": "3bdullah_3li_89",
+          "text": "@NawafAi_ 😍 https://t.co/z5bDEnegrE",
+          "url": "https://x.com/3bdullah_3li_89/status/2132954012769308706"
+        },
+        {
+          "author": "NawafAi_",
+          "text": "@sama_hoy حبيبي يا عبدالله، جرّب من إعدادات السباق تغيّر الصعوبة إلى «خبير» وبتلاحظ فرق كبير في التحكم",
+          "url": "https://x.com/NawafAi_/status/2132950942404546633"
+        },
+        {
+          "author": "sama_hoy",
+          "text": "@NawafAi_ لعبتها, لاحظت أن فيه تحكم آلي يعدل السيارة على الطريق لو تضيفه كأعداد تعطيل وتفعيل التحكم الآلي او مساعد القيادة الخ لكن اللعبة حلوة",
+          "url": "https://x.com/sama_hoy/status/2132950175240814746"
+        },
+        {
+          "author": "livewalker2",
+          "text": "@NawafAi_ فعلا احسن كتير",
+          "url": "https://x.com/livewalker2/status/2132945282673336449"
+        },
+        {
+          "author": "NawafAi_",
+          "text": "@jhin12345maste1 أبشر، قريب راح أخلي المشروع أوبن سورس إن شاء الله، ومتحمس أشوف نسختك في تونس 🇹🇳🤍",
+          "url": "https://x.com/NawafAi_/status/2132938323975086587"
+        },
+        {
+          "author": "NawafAi_",
+          "text": "@madhoundes هلا أحمد، ما استخدمت Blender MCP، استخدمت Blender بشكل محدود عن طريق سكربتات Python لتجهيز النباتات.\n\nأما الرندر والإضاءة فباستخدام Three.js وWebGL مع شيدرز مخصصة بـ GLSL وإضاءة HDR ومحاكاة للإضاءة المرتدة، وللانعكاسات استخدمت Real-time Planar Reflections 🤍",
+          "url": "https://x.com/NawafAi_/status/2132937983557046759"
+        },
+        {
+          "author": "NawafAi_",
+          "text": "@livewalker2 فيه خيار من إعدادات السباق تقدر تغيّر الرسومات إلى «أداء» وبتصير اللعبة أخف عليك، جرّبها وعلّمني إذا فرقت معك 🤍",
+          "url": "https://x.com/NawafAi_/status/2132937025234047122"
+        },
+        {
+          "author": "livewalker2",
+          "text": "@NawafAi_ جميلة وصعبة ولازم تشيل ايدك من البنزين في النص عشان متخبطش\n\n بس لو تقدر تتيح جودات اقل عشان الفريمات بتقع في النت البطيئ\n❤️❤️ https://t.co/hZJGufKnCQ",
+          "url": "https://x.com/livewalker2/status/2132927674028818521"
+        },
+        {
+          "author": "jhin12345maste1",
+          "text": "@NawafAi_ تقدر تنشر المراحل عشان سوا نفس العالم 3D ؟؟ لأني ابغى اسوي فكرة زي ذي بس في تونس او بلد عربي اخر",
+          "url": "https://x.com/jhin12345maste1/status/2132924724535812182"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-28",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "astra",
+      "made_with_source": "https://x.com/NawafAi_/status/2132919590774816879",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/NawafAi_/status/2132919590774816879",
+        "verified": true
+      },
+      "tags": [
+        "racing",
+        "mobile"
+      ],
+      "video_path": "videos/fayfa-rush.mp4",
+      "video_poster": "videos/fayfa-rush.jpg",
+      "videos": [
+        {
+          "path": "videos/fayfa-rush.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/fayfa-rush.jpg",
+      "screenshot_score": 9,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Wet asphalt reflections, tire spray and layered hills make the turns easy to read.",
+      "checked_at": "2026-12-28",
+      "check_result": "working",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "comment_count": 106,
+      "x_handle": "NawafAi_",
+      "video_source": "x",
+      "video_source_url": "https://x.com/NawafAi_/status/2132919590774816879",
+      "added_at": "2026-12-22T00:51:34.782459Z",
+      "published_at": "2026-12-15T19:23:52.827Z"
+    },
+    {
+      "id": "mudline-jungle-circuit",
+      "title": "Mudline — Jungle Circuit",
+      "description": "Drift through a wet jungle circuit and line up eight jumps to chase a high score.",
+      "play_url": "https://whiteout-freestyle.vercel.app/",
+      "source_url": "https://x.com/ektelligence/status/2137271600269688901",
+      "likes_source_url": "https://x.com/ektelligence/status/2137271600269688901",
+      "found_via": "X Opus 5.6 Top",
+      "found_via_network": "x",
+      "author": "ektelligence",
+      "remote_likes": 8,
+      "comments": [],
+      "likes_source": "x",
+      "likes_checked": "2026-12-28",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/ektelligence/status/2137271600269688901",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/ektelligence/status/2137271600269688901",
+        "verified": true
+      },
+      "tags": [
+        "racing",
+        "arcade"
+      ],
+      "video_path": "videos/mudline-jungle-circuit.mp4",
+      "video_poster": "videos/mudline-jungle-circuit.jpg",
+      "videos": [
+        {
+          "path": "videos/mudline-jungle-circuit.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/mudline-jungle-circuit.jpg",
+      "screenshot_score": 8.5,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Rich foliage and wet clay make a striking backdrop to the red truck.",
+      "checked_at": "2026-12-28",
+      "check_result": "working",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "comment_count": 0,
+      "x_handle": "ektelligence",
+      "video_source": "x",
+      "video_source_url": "https://x.com/ektelligence/status/2137271600269688901",
+      "added_at": "2026-12-27T21:10:18.426414Z",
+      "published_at": "2026-12-27T19:37:12.747Z"
+    },
+    {
+      "id": "chess-in-the-park",
+      "title": "Chess in the Park",
+      "description": "Play timed chess against five animal opponents and unlock the next park bench with each win.",
+      "play_url": "https://chess-in-the-park.crisp-rain-5916.chatgpt.site/",
+      "source_url": "https://news.ycombinator.com/item?id=51073713",
+      "likes_source_url": "https://news.ycombinator.com/item?id=51073713",
+      "found_via": "Show HN",
+      "found_via_network": "hn",
+      "author": "coziestSoup",
+      "remote_likes": 4,
+      "comments": [
+        {
+          "author": "electricbismuth",
+          "text": "Looks really cool. I like the retro vibes.",
+          "url": "https://news.ycombinator.com/item?id=51074750"
+        },
+        {
+          "author": "fernloop",
+          "text": "I like the style and it feels clean to play. Why do guide arrows only come up for a subset of possible moves?",
+          "url": "https://news.ycombinator.com/item?id=51076821"
+        }
+      ],
+      "likes_source": "hn",
+      "likes_checked": "2026-12-28",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "astra",
+      "made_with_source": "https://news.ycombinator.com/item?id=51073713",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://news.ycombinator.com/item?id=51073713",
+        "verified": true
+      },
+      "tags": [
+        "strategy",
+        "puzzle",
+        "rec"
+      ],
+      "video_path": "videos/chess-in-the-park.mp4",
+      "video_poster": "videos/chess-in-the-park.jpg",
+      "videos": [
+        {
+          "path": "videos/chess-in-the-park.mp4",
+          "source": "self-recorded"
+        }
+      ],
+      "screenshot_path": "videos/chess-in-the-park.jpg",
+      "screenshot_score": 9,
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Animated pixel art, expressive opponents and a legible layered chessboard.",
+      "checked_at": "2026-12-28",
+      "check_result": "working",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "video_note": "Local Chromium against Milo. Measured 41.6 distinct frames per second, played at 60 fps (1.44×).",
+      "comment_count": 2,
+      "video_source": "self-recorded",
+      "added_at": "2026-12-27T21:02:12.558191Z",
+      "published_at": "2026-12-27T13:43:09.000Z"
     }
   ],
   "totals": {
-    "count": 952,
+    "count": 960,
     "made_with": {
       "unknown": 420,
       "opus-5.5": 346,
-      "astra": 141,
+      "astra": 144,
       "sonnet-5.5": 12,
       "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 2,
-      "opus-5.6": 14,
+      "opus-5.6": 19,
       "fable-5.2": 1,
       "fable-5.1": 1,
       "fable": 1
