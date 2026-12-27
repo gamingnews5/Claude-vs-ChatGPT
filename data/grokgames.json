@@ -75727,7 +75727,7 @@
       "likes_source": "x",
       "likes_checked": "2026-12-28",
       "browser_playable": true,
-      "iframe": true,
+      "iframe": false,
       "made_with": "opus-5.6",
       "made_with_source": "https://x.com/andrewzotov/status/2137267798497792246",
       "model_attribution": {
