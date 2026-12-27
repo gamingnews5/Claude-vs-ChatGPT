@@ -75261,19 +75261,329 @@
       "play_url_note": "Desktop only. The mobile page says phones are not supported yet.",
       "added_at": "2026-12-23T03:12:17.841868Z",
       "published_at": "2026-12-22T23:34:08.375Z"
+    },
+    {
+      "id": "hill-raisers",
+      "title": "Hill Raisers SF",
+      "play_url": "https://hillraisers.milespember.com/",
+      "source_url": "https://x.com/MilesPember/status/2136952921887834175",
+      "likes_source_url": "https://x.com/MilesPember/status/2136952921887834175",
+      "description": "Ride a dirt bike across San Francisco. Race the clock, explore the city or escape the police in Hooligan Mode.",
+      "found_via": "X Astra variants",
+      "found_via_network": "x",
+      "author": "MilesPember",
+      "x_handle": "MilesPember",
+      "remote_likes": 4,
+      "comment_count": 2,
+      "likes_source": "x",
+      "likes_checked": "2026-12-27",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "astra",
+      "made_with_source": "https://x.com/MilesPember/status/2136952921887834175",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/MilesPember/status/2136952921887834175",
+        "verified": true
+      },
+      "tags": [
+        "racing",
+        "sandbox"
+      ],
+      "video_path": "videos/hill-raisers.mp4",
+      "video_poster": "videos/hill-raisers.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/MilesPember/status/2136952921887834175",
+      "videos": [
+        {
+          "path": "videos/hill-raisers.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/hill-raisers.jpg",
+      "screenshot_score": 8.2,
+      "screenshot_score_notes": "Creator gameplay frames and poster. Strong depth on the bridge and clear bikes in traffic. Distant cars lose detail.",
+      "checked_at": "2026-12-27",
+      "check_result": "working",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "platforms": [
+        "desktop"
+      ],
+      "play_url_note": "Desktop. Requires a window at least 1024 × 576 and an aspect ratio of 3:2 or wider. Use hardware acceleration.",
+      "added_at": "2026-12-26T23:43:34.790876Z",
+      "published_at": "2026-12-26T22:30:53.900Z"
+    },
+    {
+      "id": "f1-race-theta",
+      "title": "F1 Race",
+      "play_url": "https://f1-race-theta.vercel.app/",
+      "source_url": "https://x.com/MDdevaD/status/2136131379977138293",
+      "likes_source_url": "https://x.com/MDdevaD/status/2136131379977138293",
+      "description": "Drive a Formula car from the cockpit, chasing rivals through wet corners and along floodlit straights.",
+      "found_via": "X Opus 5.6 Top",
+      "found_via_network": "x",
+      "author": "MDdevaD",
+      "x_handle": "MDdevaD",
+      "remote_likes": 556,
+      "comment_count": 25,
+      "likes_source": "x",
+      "likes_checked": "2026-12-27",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/MDdevaD/status/2136131379977138293",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/MDdevaD/status/2136131379977138293",
+        "verified": true
+      },
+      "tags": [
+        "racing",
+        "simulation"
+      ],
+      "video_path": "videos/f1-race-theta.mp4",
+      "video_poster": "videos/f1-race-theta.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/MDdevaD/status/2136131379977138293",
+      "videos": [
+        {
+          "path": "videos/f1-race-theta.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/f1-race-theta.jpg",
+      "screenshot_score": 8.3,
+      "screenshot_score_notes": "Creator gameplay frames and poster. Rain reflections and readable corner lines. Dense HUD competes with the road.",
+      "checked_at": "2026-12-27",
+      "check_result": "working",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "platforms": [
+        "desktop"
+      ],
+      "play_url_note": "Large initial download. Hardware acceleration recommended.",
+      "added_at": "2026-12-26T23:58:14.537867Z",
+      "published_at": "2026-12-24T16:06:23.045Z"
+    },
+    {
+      "id": "fighterz-tactics",
+      "title": "FighterZ Tactics",
+      "play_url": "https://dragonballtft.online/",
+      "source_url": "https://x.com/GamefxAI/status/2136586503178592306",
+      "likes_source_url": "https://x.com/GamefxAI/status/2136586503178592306",
+      "description": "Buy fighters, combine matching units and arrange your team on the board before each automatic battle.",
+      "found_via": "X bookmarks and creator search",
+      "found_via_network": "x",
+      "author": "GamefxAI",
+      "x_handle": "GamefxAI",
+      "remote_likes": 523,
+      "comment_count": 30,
+      "likes_source": "x",
+      "likes_checked": "2026-12-27",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/GamefxAI/status/2136586503178592306",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/GamefxAI/status/2136586503178592306",
+        "verified": true
+      },
+      "tags": [
+        "strategy",
+        "fighting"
+      ],
+      "video_path": "videos/fighterz-tactics.mp4",
+      "video_poster": "videos/fighterz-tactics.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/GamefxAI/status/2136586503178592306",
+      "videos": [
+        {
+          "path": "videos/fighterz-tactics.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/fighterz-tactics.jpg",
+      "screenshot_score": 8.1,
+      "screenshot_score_notes": "Creator gameplay frames and poster. Distinct units, bright boards and clear attacks. Small shop labels.",
+      "checked_at": "2026-12-27",
+      "check_result": "working",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "platforms": [
+        "desktop"
+      ],
+      "play_url_note": "Use hardware acceleration. Software graphics can reset when starting a match.",
+      "added_at": "2026-12-27T00:04:51.232516Z",
+      "published_at": "2026-12-25T22:14:52.872Z"
+    },
+    {
+      "id": "climb-el-capitan",
+      "title": "CLIMB",
+      "play_url": "https://patch.gg/play/jakey/climb",
+      "source_url": "https://x.com/jakeackerm/status/2136961791557001621",
+      "likes_source_url": "https://x.com/jakeackerm/status/2136961791557001621",
+      "description": "Free solo El Capitan in first person. Reach for holds and look down at the valley below.",
+      "found_via": "X Opus 5.6 variants and creator reply",
+      "found_via_network": "x",
+      "author": "jakeackerm",
+      "x_handle": "jakeackerm",
+      "remote_likes": 94,
+      "comment_count": 15,
+      "likes_source": "x",
+      "likes_checked": "2026-12-27",
+      "browser_playable": true,
+      "iframe": false,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/jakeackerm/status/2136961791557001621",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/jakeackerm/status/2136961791557001621",
+        "verified": true
+      },
+      "tags": [
+        "sports",
+        "adventure",
+        "patch"
+      ],
+      "video_path": "videos/climb-el-capitan.mp4",
+      "video_poster": "videos/climb-el-capitan.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/jakeackerm/status/2136961791557001621",
+      "videos": [
+        {
+          "path": "videos/climb-el-capitan.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/climb-el-capitan.jpg",
+      "screenshot_score": 8.2,
+      "screenshot_score_notes": "Creator gameplay frames and poster. Convincing scale and detailed granite. Similar colors make some holds hard to distinguish.",
+      "checked_at": "2026-12-27",
+      "check_result": "working",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "platforms": [
+        "desktop"
+      ],
+      "page_url": "https://patch.gg/games/jakey/climb",
+      "iframe_block_reason": "Content-Security-Policy frame-ancestors 'self'",
+      "added_at": "2026-12-26T23:43:51.435375Z",
+      "published_at": "2026-12-26T23:06:08.594Z"
+    },
+    {
+      "id": "blade-lab",
+      "title": "Blade Lab",
+      "play_url": "https://blade-lab.pages.dev/",
+      "source_url": "https://x.com/Haruk9an/status/2136934086082257165",
+      "likes_source_url": "https://x.com/Haruk9an/status/2136934086082257165",
+      "description": "Duel samurai, cut through targets with a katana and switch to a bow for longer shots.",
+      "found_via": "X bookmark creator search",
+      "found_via_network": "x",
+      "author": "Haruk9an",
+      "x_handle": "Haruk9an",
+      "remote_likes": 20,
+      "comment_count": 13,
+      "likes_source": "x",
+      "likes_checked": "2026-12-27",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/Haruk9an/status/2136934086082257165",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/Haruk9an/status/2136934086082257165",
+        "verified": true
+      },
+      "tags": [
+        "fighting"
+      ],
+      "video_path": "videos/blade-lab.mp4",
+      "video_poster": "videos/blade-lab.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/Haruk9an/status/2136934086082257165",
+      "videos": [
+        {
+          "path": "videos/blade-lab.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/blade-lab.jpg",
+      "screenshot_score": 7.8,
+      "screenshot_score_notes": "Creator gameplay frames and poster. Clear weapon silhouettes, stylized scenery and legible targets.",
+      "checked_at": "2026-12-27",
+      "check_result": "working",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "platforms": [
+        "desktop"
+      ],
+      "added_at": "2026-12-27T00:11:16.504808Z",
+      "published_at": "2026-12-26T21:16:03.094Z"
+    },
+    {
+      "id": "kiraz-gecidi",
+      "title": "Sakura Pass (Kiraz Geçidi)",
+      "play_url": "https://kiraz-gecidi.vercel.app/",
+      "source_url": "https://x.com/Buraclaude/status/2136886544296464766",
+      "likes_source_url": "https://x.com/Buraclaude/status/2136886544296464766",
+      "description": "Pick one of eight Japanese cars and drift around the bends of a mountain pass.",
+      "found_via": "X bookmark creator search",
+      "found_via_network": "x",
+      "author": "Buraclaude",
+      "x_handle": "Buraclaude",
+      "remote_likes": 17,
+      "comment_count": 5,
+      "likes_source": "x",
+      "likes_checked": "2026-12-27",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/Buraclaude/status/2136886544296464766",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/Buraclaude/status/2136886544296464766",
+        "verified": true
+      },
+      "tags": [
+        "racing"
+      ],
+      "video_path": "videos/kiraz-gecidi.mp4",
+      "video_poster": "videos/kiraz-gecidi.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/Buraclaude/status/2136886544296464766",
+      "videos": [
+        {
+          "path": "videos/kiraz-gecidi.mp4",
+          "source": "x"
+        }
+      ],
+      "screenshot_path": "videos/kiraz-gecidi.jpg",
+      "screenshot_score": 8,
+      "screenshot_score_notes": "Creator gameplay frames and poster. Readable corners and clear car silhouettes in motion. Low sun washes out the hillside.",
+      "checked_at": "2026-12-27",
+      "check_result": "working",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "platforms": [
+        "desktop"
+      ],
+      "added_at": "2026-12-27T00:11:06.497084Z",
+      "published_at": "2026-12-26T18:07:08.249Z"
     }
   ],
   "totals": {
-    "count": 946,
+    "count": 952,
     "made_with": {
       "unknown": 420,
       "opus-5.5": 346,
-      "astra": 140,
+      "astra": 141,
       "sonnet-5.5": 12,
       "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 2,
-      "opus-5.6": 9,
+      "opus-5.6": 14,
       "fable-5.2": 1,
       "fable-5.1": 1,
       "fable": 1
