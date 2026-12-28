@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "scoring_rubric": "screenshot_score 1-10: visual clarity, composition, how well the still shows the game, production polish. NOT gameplay quality.",
   "games": [
     {
@@ -290,8 +290,8 @@
       "found_via": "AI IDE List case study and MagicCreator demo; creator README play URL",
       "found_via_network": "catalog",
       "screenshot_path": "screenshots/02-transport-ship.jpg",
-      "screenshot_score": 7.8,
-      "screenshot_score_notes": "The first-person view, weapon, map space, enemy, and objective HUD are immediately legible, with some visual clutter from overlays.",
+      "screenshot_score": 6.8,
+      "screenshot_score_notes": "The first-person view, weapon, map space, enemy, and objective HUD are immediately legible, with some visual clutter from overlays. | Chinese-only essential controls or instructions (-1 point)",
       "first_seen": "2026-09-28",
       "last_seen": "2026-09-29",
       "made_with": "opus-5.5",
@@ -307,10 +307,11 @@
         }
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-10-30",
+      "checked_at": "2026-12-29",
       "check_result": "working",
       "tags": [
-        "shooter"
+        "shooter",
+        "chinese"
       ]
     },
     {
@@ -1672,7 +1673,7 @@
       "page_url": "https://sangoku.tokyoaivisuals.club/",
       "iframe": true,
       "iframe_block_reason": null,
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "check_result": "working",
       "tags": [
         "cards"
@@ -2985,7 +2986,7 @@
       "video_source": "feed-local",
       "remote_likes": 230,
       "likes_source": "x",
-      "checked_at": "2026-11-05",
+      "checked_at": "2026-12-29",
       "check_result": "working",
       "tags": [
         "horror"
@@ -4937,7 +4938,7 @@
       "tags": [
         "soonlab"
       ],
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "check_result": "wrapper_only",
       "play_url_note": "SoonLab wrapper page: banners, then Play Now starts the game",
       "check_note": "Igor marked broken; loads only inside soonlab page with promo popups"
@@ -6241,7 +6242,7 @@
       "tags": [
         "mobile"
       ],
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "check_result": "working"
     },
     {
@@ -7648,7 +7649,7 @@
           "created_at": "2026-10-01T03:03:31Z"
         }
       ],
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "check_result": "broken",
       "tags": [
         "2-player"
@@ -10094,7 +10095,7 @@
       ],
       "screenshot_score": 4.0,
       "screenshot_score_notes": "Isometric snowy Devias scene with a winged hero, monsters and full hotbar is unmistakably MU Online, though textures are low-res and the HUD is cluttered. | report: Igor marked broken; page loads to LOG IN / PLAY NOW, account needed to play (2026-11-01)",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "check_result": "timeout",
       "requires_login": true,
       "tags": [
@@ -13035,8 +13036,8 @@
       "screenshot_score": 8.3,
       "screenshot_score_notes": "Hearthstone-like board with hero portraits, minions and a hand of cards inside a purple phone frame; recognisable, but small and framed. | admin: Igor set 8.3 on 2026-11-22 (bot score was 6)",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-18",
-      "check_result": "working",
+      "checked_at": "2026-12-29",
+      "check_result": "needs_login",
       "tags": [
         "cards"
       ]
@@ -14149,8 +14150,8 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "needs_isolation": true,
       "play_url_note": "Open in Chrome; crashes in the in-app browser",
-      "checked_at": "2026-11-05",
-      "check_result": "working",
+      "checked_at": "2026-12-29",
+      "check_result": "timeout",
       "engine_detail": "Ryft"
     },
     {
@@ -16462,7 +16463,7 @@
         }
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "check_result": "timeout"
     },
     {
@@ -26699,7 +26700,7 @@
         "rec"
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "check_result": "broken"
     },
     {
@@ -36851,7 +36852,10 @@
       "last_seen": "2026-10-19T01:30:00.000Z",
       "published_at": "2026-10-18T09:09:08.000Z",
       "checked_at": "2026-12-27",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "racing"
+      ]
     },
     {
       "id": "roadster-hours",
@@ -37082,7 +37086,11 @@
       "published_at": "2026-10-18T12:35:10.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-27",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "strategy",
+        "adventure"
+      ]
     },
     {
       "id": "roadster-flight-lab",
@@ -37143,7 +37151,11 @@
       "published_at": "2026-10-18T09:46:09.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-27",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation",
+        "racing"
+      ]
     },
     {
       "id": "swbf2-browser-reconstruction",
@@ -38026,7 +38038,10 @@
       "published_at": "2026-10-19T06:01:52Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-27",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation"
+      ]
     },
     {
       "id": "pocket-genesis",
@@ -38336,7 +38351,11 @@
       "published_at": "2026-10-19T18:18:00Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-27",
-      "check_result": "wrapper_only"
+      "check_result": "wrapper_only",
+      "tags": [
+        "multiplayer",
+        "arcade"
+      ]
     },
     {
       "id": "retro86",
@@ -38405,7 +38424,11 @@
       "published_at": "2026-10-19T12:18:42Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-27",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation",
+        "retro"
+      ]
     },
     {
       "id": "cinderbelt",
@@ -38473,7 +38496,11 @@
       "published_at": "2026-10-19T22:10:39Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-27",
-      "check_result": "wrapper_only"
+      "check_result": "wrapper_only",
+      "tags": [
+        "strategy",
+        "simulation"
+      ]
     },
     {
       "id": "technically-fishing",
@@ -38641,7 +38668,11 @@
       "last_seen": "2026-10-20T01:30:00.000Z",
       "published_at": "2026-10-19T16:35:33Z",
       "checked_at": "2026-12-28",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "racing",
+        "simulation"
+      ]
     },
     {
       "id": "scalelog",
@@ -38859,7 +38890,11 @@
       "published_at": "2026-10-19T03:18:33Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-28",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "horror",
+        "shooter"
+      ]
     },
     {
       "id": "beastball",
@@ -39133,7 +39168,10 @@
       "last_seen": "2026-10-20T01:30:00.000Z",
       "published_at": "2026-10-19T14:02:42Z",
       "checked_at": "2026-12-28",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "sports"
+      ]
     },
     {
       "id": "shabang",
@@ -39376,7 +39414,11 @@
       "last_seen": "2026-10-20T01:30:00.000Z",
       "published_at": "2026-10-19T08:24:06Z",
       "checked_at": "2026-12-28",
-      "check_result": "timeout"
+      "check_result": "timeout",
+      "tags": [
+        "puzzle",
+        "cozy"
+      ]
     },
     {
       "id": "starman-run",
@@ -39452,7 +39494,11 @@
       "published_at": "2026-10-19T13:45:27.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-28",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "racing",
+        "mobile"
+      ]
     },
     {
       "id": "birdieswing-island-run",
@@ -39498,7 +39544,10 @@
       "last_seen": "2026-10-20T01:30:00.000Z",
       "published_at": "2026-10-19T18:06:59.000Z",
       "checked_at": "2026-12-28",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "sports"
+      ]
     },
     {
       "id": "jig-game-boy",
@@ -39860,7 +39909,11 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "engine_detail": "Perplexity Computer",
       "checked_at": "2026-12-28",
-      "check_result": "timeout"
+      "check_result": "timeout",
+      "tags": [
+        "simulation",
+        "racing"
+      ]
     },
     {
       "id": "pvz2-gardendless",
@@ -40111,7 +40164,9 @@
       "last_seen": "2026-10-21T14:12:56.000Z",
       "published_at": "2026-10-19T13:48:21Z",
       "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 15.95 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 1.88x (was 1x), output 22.8 unique fps at 30 fps, 52.1 s, no audio. Earlier: Re-recorded 2026-10-21 with a WebGPU-enabled headless browser: the game now starts and plays its intro cinematics; the previous clip only showed the start page. trimmed to 30s (2026-10-26)",
-      "engine_detail": "WebAssembly"
+      "engine_detail": "WebAssembly",
+      "checked_at": "2026-12-29",
+      "check_result": "wrapper_only"
     },
     {
       "id": "thoosie",
@@ -40225,7 +40280,13 @@
       "last_seen": "2026-10-21T02:30:00.000Z",
       "published_at": "2026-10-20T12:25:21Z",
       "screenshot_score": 6,
-      "screenshot_score_notes": "Flat 2D roller coasters drawn on white scaffolds at sunset, by day and at night, then a theme park with a Ferris wheel and tents; clean and readable. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating)."
+      "screenshot_score_notes": "Flat 2D roller coasters drawn on white scaffolds at sunset, by day and at night, then a theme park with a Ferris wheel and tents; clean and readable. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
+      "tags": [
+        "simulation",
+        "sandbox"
+      ],
+      "checked_at": "2026-12-29",
+      "check_result": "working"
     },
     {
       "id": "isometric-doom",
@@ -40312,7 +40373,9 @@
       "published_at": "2026-10-20T16:25:24Z",
       "screenshot_score": 7,
       "screenshot_score_notes": "Classic Doom maps from an isometric 3/4 camera with solid wall blocks, rockets, a cyberdemon and an options menu; faithful pixel look in a new view. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-29",
+      "check_result": "working"
     },
     {
       "id": "wave-blast",
@@ -40438,7 +40501,9 @@
       "screenshot_score_notes": "Blocky jetskis racing over bright turquoise water, through waterfalls and a sunset volcano track with a busy Mario Kart-style HUD; colourful. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
       "tags": [
         "playgama"
-      ]
+      ],
+      "checked_at": "2026-12-29",
+      "check_result": "broken"
     },
     {
       "id": "ace-1917",
@@ -40712,7 +40777,9 @@
       "screenshot_score": 7.3,
       "screenshot_score_notes": "Vertical promo clip of ATV riders on dirt tracks, jumps and online freeride with bold text overlays; decent but narrow frame. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating). | admin: Igor set 7.3 on 2026-11-14",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "engine_detail": "Rust/WebAssembly"
+      "engine_detail": "Rust/WebAssembly",
+      "checked_at": "2026-12-29",
+      "check_result": "working"
     },
     {
       "id": "nappy",
@@ -40829,7 +40896,9 @@
       "published_at": "2026-10-20T12:28:17Z",
       "screenshot_score": 7,
       "screenshot_score_notes": "Top-down pixel city of streets and crossings with a parent pushing a stroller, a calm park scene and the Nappy title card; cohesive and charming. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-29",
+      "check_result": "working"
     },
     {
       "id": "stones-from-heaven",
@@ -40883,7 +40952,9 @@
       "screenshot_score_notes": "Dark orbital map with a sun, two planets, an asteroid ring, ships and side panels for each planet; clean but abstract. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
       "tags": [
         "rec"
-      ]
+      ],
+      "checked_at": "2026-12-29",
+      "check_result": "working"
     },
     {
       "id": "rockman-dash-5-islands",
@@ -40946,7 +41017,9 @@
       "published_at": "2026-10-19T20:16:39Z",
       "screenshot_score": 4,
       "screenshot_score_notes": "Japanese Rockman DASH title screen, then the island map menu; faithful but no action in the clip. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
-      "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 5.31 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 5.65x (was 4x), output 21.8 unique fps at 30 fps, 6.0 s, no audio. Clip is under 8 s because the whole usable recording (33.9 s of raw) only holds 180 unique frames. Earlier: fps fix 2026-10-21: headless recording measured ~7.3 unique fps during motion (mpdecimate on raw Playwright webm); re-encoded sped up 4x (target 30fps, capped at 4x) to 8.5s, no audio; under 10s after speed-up, kept anyway"
+      "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 5.31 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 5.65x (was 4x), output 21.8 unique fps at 30 fps, 6.0 s, no audio. Clip is under 8 s because the whole usable recording (33.9 s of raw) only holds 180 unique frames. Earlier: fps fix 2026-10-21: headless recording measured ~7.3 unique fps during motion (mpdecimate on raw Playwright webm); re-encoded sped up 4x (target 30fps, capped at 4x) to 8.5s, no audio; under 10s after speed-up, kept anyway",
+      "checked_at": "2026-12-29",
+      "check_result": "broken"
     },
     {
       "id": "roomio",
@@ -41051,7 +41124,9 @@
       "tags": [
         "rec"
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-29",
+      "check_result": "working"
     },
     {
       "id": "hellswarm",
@@ -41107,7 +41182,9 @@
       "first_seen": "2026-10-21T02:30:00.000Z",
       "last_seen": "2026-10-21T02:30:00.000Z",
       "published_at": "2026-10-20T23:25:18Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-29",
+      "check_result": "working"
     },
     {
       "id": "nocthyr",
@@ -41153,7 +41230,9 @@
       "published_at": "2026-10-20T22:40:35Z",
       "screenshot_score": 6,
       "screenshot_score_notes": "Gothic castle courtyard at dusk with candle lamps, a vampire heroine and red neon accents; atmospheric but dark. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-29",
+      "check_result": "working"
     },
     {
       "id": "riftriddle",
@@ -41202,7 +41281,9 @@
       "tags": [
         "rec"
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-29",
+      "check_result": "working"
     },
     {
       "id": "echo-horror",
@@ -41258,7 +41339,9 @@
       "tags": [
         "screenshots"
       ],
-      "video_note": "fps fix 2026-10-21: headless recording measured ~12.9 unique fps during motion (mpdecimate on raw Playwright webm); re-encoded sped up 2.33x (target 30fps, capped at 4x) to 24.5s, no audio"
+      "video_note": "fps fix 2026-10-21: headless recording measured ~12.9 unique fps during motion (mpdecimate on raw Playwright webm); re-encoded sped up 2.33x (target 30fps, capped at 4x) to 24.5s, no audio",
+      "checked_at": "2026-12-29",
+      "check_result": "timeout"
     },
     {
       "id": "claybound",
@@ -41444,7 +41527,9 @@
       "published_at": "2026-10-18T08:27:44Z",
       "screenshot_score": 8,
       "screenshot_score_notes": "Claymation platformer: red clay cliffs, mushroom-ledge trees, candy-coloured hills and a gear factory with a tiny clay hero; very distinctive. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-29",
+      "check_result": "working"
     },
     {
       "id": "lythravel",
@@ -41630,7 +41715,9 @@
       "published_at": "2026-10-19T15:34:32Z",
       "screenshot_score": 7,
       "screenshot_score_notes": "Voxel MMORPG scenes: forest roads with an armoured hero, a glowing dungeon, green meadows, a river and a beach town; bright and varied. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-29",
+      "check_result": "wrapper_only"
     },
     {
       "id": "flipper-from-hell",
@@ -53906,7 +53993,7 @@
       "published_at": "2026-10-26T23:17:52.000Z",
       "author_note": "Poster @prodsystems_ shared it; the creator is described only as a solo developer in Korea.",
       "tags": [],
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "check_result": "working"
     },
     {
@@ -76443,10 +76530,703 @@
       "video_source": "self-recorded",
       "added_at": "2026-12-27T21:02:12.558191Z",
       "published_at": "2026-12-27T13:43:09.000Z"
+    },
+    {
+      "id": "descenso",
+      "title": "Descenso",
+      "description": "Race a mountain bike down snowy slopes, line up jumps and weave through the pack.",
+      "play_url": "https://kalaanakonda.github.io/descenso/",
+      "source_url": "https://x.com/suriadesign/status/2136884949123059946",
+      "likes_source_url": "https://x.com/suriadesign/status/2136884949123059946",
+      "found_via": "X bookmarks",
+      "found_via_network": "x",
+      "author": "suriadesign",
+      "remote_likes": 65,
+      "comments": [
+        {
+          "author": "ox_zeroox",
+          "text": "@suriadesign downhill dream game, potato warning yogi",
+          "url": "https://x.com/ox_zeroox/status/2137042151158731111"
+        },
+        {
+          "author": "Renexion_",
+          "text": "@suriadesign downhill dream built",
+          "url": "https://x.com/Renexion_/status/2136958745980948712"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-29",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/suriadesign/status/2136884949123059946",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/suriadesign/status/2136884949123059946",
+        "verified": true
+      },
+      "tags": [
+        "racing",
+        "sports"
+      ],
+      "screenshot_score": 9,
+      "checked_at": "2026-12-29",
+      "check_result": "working",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "x_handle": "suriadesign",
+      "comment_count": 5,
+      "video_path": "videos/descenso.mp4",
+      "video_poster": "videos/descenso.jpg",
+      "videos": [
+        {
+          "path": "videos/descenso.mp4",
+          "source": "x"
+        }
+      ],
+      "video_source": "x",
+      "video_source_url": "https://x.com/suriadesign/status/2137204747455402114",
+      "screenshot_path": "videos/descenso.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Snow spray, dense rider groups and detailed mountain scenery.",
+      "added_at": "2026-12-28T21:04:51.460124Z",
+      "published_at": "2026-12-26T18:00:47.930Z"
+    },
+    {
+      "id": "pigeon-gang",
+      "title": "Pigeon Gang",
+      "description": "Fly over a busy town, aim at pedestrians and escape the pigeon police.",
+      "play_url": "https://pigeon-gang.vercel.app/",
+      "source_url": "https://x.com/ialixai/status/2137603880535896091",
+      "likes_source_url": "https://x.com/ialixai/status/2137603880535896091",
+      "found_via": "X Astra 6.3 try it",
+      "found_via_network": "x",
+      "author": "ialixai",
+      "remote_likes": 4,
+      "comments": [
+        {
+          "author": "ialixai",
+          "text": "@mentsavar_ Olmaz mı 🙂2. bölüm komple o, adı da \"Yeni Yıkanmış Araba\". Cemal'in arabası normal arabadan neredeyse iki kat puan veriyor, cama denk getirirsen üstüne bir de bonus var. Adam siliyor, sen yine pisliyorsun",
+          "url": "https://x.com/ialixai/status/2137645886859862299"
+        },
+        {
+          "author": "ialixai",
+          "text": "@farukvscode çaycı saçlı haliymiş :D güzel oyun olmuş. bol hitler olsıun :)",
+          "url": "https://x.com/ialixai/status/2137623869867323547"
+        },
+        {
+          "author": "farukvscode",
+          "text": "@ialixai hepsi akraba gibi 😄 bizimki de bu https://x.com/farukvscode/status/2137237379761176681",
+          "url": "https://x.com/farukvscode/status/2137621543962521669"
+        },
+        {
+          "author": "ialixai",
+          "text": "@farukvscode kendim test ederken eğlendim. Kuş olmak varmış :D bıyıklı amca isteyince ai hep bu tarz veriyor sanırım :)",
+          "url": "https://x.com/ialixai/status/2137619353449205830"
+        },
+        {
+          "author": "farukvscode",
+          "text": "@ialixai güvercinlerin tarafını tutmak iyi fikirmiş 😄 bıyıklı amca bizim oyundaki çaycıya benziyor",
+          "url": "https://x.com/farukvscode/status/2137615614789513629"
+        },
+        {
+          "author": "ialixai",
+          "text": "Opus'u ekip şefi gibi kullandım, işi parçalara böldü, çıkanı kontrol etti. Astra da asıl üretimi yaptı, 3D modeller de onda. Önce karakterin çizimini yaptırdım, sonra Blender'da ona benzettirdim. Ağaç gibi birkaç parça hazır model.\n\nEn çok insanlar uğraştırdı, pastacıyı 2-3 kere baştan yaptırdım. Bir de güvercin sürekli bankın, evin içinden geçiyordu, onu oynaya oynaya düzelttik. Mesela evle ağaç arasından geçemiyordu dedim bu ve bunun gibileri çöz 20bin tane olasılık varmış hepsini çözdü. yine de eksikler çıkabilir ama bayağı oynadım test ettirdim.",
+          "url": "https://x.com/ialixai/status/2137611565016744321"
+        },
+        {
+          "author": "Tungarix",
+          "text": "@ialixai Güvercinlerin tarafına geçmek çok iyi fikir :D Opus ile Astra arasında işi nasıl böldün, 3D modelleri hangisi yaptı? En çok düzeltme isteyen kısım neresiydi?",
+          "url": "https://x.com/Tungarix/status/2137607020627087855"
+        },
+        {
+          "author": "ialixai",
+          "text": "日本語版 🎬\n\nハトがうちのベランダや車にフンを落とし続けるので、いっそハトの側につくことにしました。🐦💩\n\nOpus 5.6とAstra 6.3で、数時間で作ったおバカな3Dゲームです。3Dモデル、イラスト、ステージ、効果音、この動画まで全部。\n\nブラウザで無料で遊べます 👉 https://pigeon-gang.vercel.app https://t.co/CP53Yk8AKq",
+          "url": "https://x.com/ialixai/status/2137604932526084540"
+        },
+        {
+          "author": "ialixai",
+          "text": "한국어 버전 🎬\n\n비둘기들이 자꾸 우리 집 발코니랑 차에 똥을 싸서, 그냥 비둘기 편이 되기로 했습니다. 🐦💩\n\nOpus 5.6과 Astra 6.3으로 몇 시간 만에 만든 웃긴 3D 게임이에요. 3D 모델, 그림, 스테이지, 효과음, 이 영상까지 전부요.\n\n브라우저에서 무료로 플레이 👉 https://pigeon-gang.vercel.app https://t.co/ST9jPY84LK",
+          "url": "https://x.com/ialixai/status/2137604683795468415"
+        },
+        {
+          "author": "ialixai",
+          "text": "中文版 🎬\n\n鸽子老是在我家阳台和车上拉屎，所以我干脆加入了它们。🐦💩\n\n我用 Opus 5.6 和 Astra 6.3，几个小时就做出了这款搞笑的 3D 游戏：3D 模型、画面、关卡、音效，连这支视频也是。\n\n打开浏览器就能免费玩 👉 https://pigeon-gang.vercel.app https://t.co/aWu6Ad7gyG",
+          "url": "https://x.com/ialixai/status/2137604448730165509"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-29",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/ialixai/status/2137603880535896091",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/ialixai/status/2137603880535896091",
+        "verified": true
+      },
+      "tags": [
+        "arcade",
+        "action"
+      ],
+      "screenshot_score": 8.5,
+      "checked_at": "2026-12-29",
+      "check_result": "working",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "play_url_note": "The creator credits both Opus 5.6 and Astra 6.3.",
+      "x_handle": "ialixai",
+      "comment_count": 6,
+      "video_path": "videos/pigeon-gang.mp4",
+      "video_poster": "videos/pigeon-gang.jpg",
+      "videos": [
+        {
+          "path": "videos/pigeon-gang.mp4",
+          "source": "x"
+        }
+      ],
+      "video_source": "x",
+      "video_source_url": "https://x.com/ialixai/status/2137603880535896091",
+      "screenshot_path": "videos/pigeon-gang.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Colorful streets, expressive faces and comic cutaways.",
+      "added_at": "2026-12-28T21:07:05.917008Z",
+      "published_at": "2026-12-28T17:37:34.536Z"
+    },
+    {
+      "id": "sora-drift",
+      "title": "Sora Drift",
+      "description": "Carve downhill on a skateboard, dodge traffic and chain tricks on the open road.",
+      "play_url": "https://somnath-07.github.io/sora-drift/",
+      "source_url": "https://x.com/SomnathMhnta/status/2136386029099868243",
+      "likes_source_url": "https://x.com/SomnathMhnta/status/2136386029099868243",
+      "found_via": "X Opus 5.6 Top",
+      "found_via_network": "x",
+      "author": "SomnathMhnta",
+      "remote_likes": 702,
+      "comments": [
+        {
+          "author": "ethan_hauchew",
+          "text": "@SomnathMhnta Cool !  I don't spend time on games,   but i tried this many times !",
+          "url": "https://x.com/ethan_hauchew/status/2137196732593103210"
+        },
+        {
+          "author": "SomnathMhnta",
+          "text": "https://somnath-07.github.io/sora-drift/\n\nHere is the Link of the game guys! Have Fun!",
+          "url": "https://x.com/SomnathMhnta/status/2136945867043262836"
+        },
+        {
+          "author": "noxdrift_",
+          "text": "@SomnathMhnta Look amazing",
+          "url": "https://x.com/noxdrift_/status/2136760670213333274"
+        },
+        {
+          "author": "gregalthoff",
+          "text": "@SomnathMhnta You're a good builder - I'll want to connect with you after the holidays",
+          "url": "https://x.com/gregalthoff/status/2136732968672731221"
+        },
+        {
+          "author": "Densitylucky",
+          "text": "@SomnathMhnta awesome",
+          "url": "https://x.com/Densitylucky/status/2136724978037084326"
+        },
+        {
+          "author": "sirChen19",
+          "text": "@SomnathMhnta How did you do it",
+          "url": "https://x.com/sirChen19/status/2136723541232103914"
+        },
+        {
+          "author": "SomnathMhnta",
+          "text": "@Dhivert_ I'm fine with it.",
+          "url": "https://x.com/SomnathMhnta/status/2137583959290921307"
+        },
+        {
+          "author": "SomnathMhnta",
+          "text": "@gregalthoff Sure! Hit me up anytime DMs are open",
+          "url": "https://x.com/SomnathMhnta/status/2136741421021647124"
+        },
+        {
+          "author": "SomnathMhnta",
+          "text": "@kivo_ix I will definitely. Can you ping me on my DM?",
+          "url": "https://x.com/SomnathMhnta/status/2136724439463321674"
+        },
+        {
+          "author": "SomnathMhnta",
+          "text": "@BruceYandex Using Opus 5.6 and My creativity 🙂‍↔️",
+          "url": "https://x.com/SomnathMhnta/status/2136724272320332101"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-29",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/SomnathMhnta/status/2136386029099868243",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/SomnathMhnta/status/2136386029099868243",
+        "verified": true
+      },
+      "tags": [
+        "racing",
+        "sports",
+        "multiplayer"
+      ],
+      "screenshot_score": 8.5,
+      "checked_at": "2026-12-29",
+      "check_result": "working",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "x_handle": "SomnathMhnta",
+      "comment_count": 40,
+      "video_path": "videos/sora-drift.mp4",
+      "video_poster": "videos/sora-drift.jpg",
+      "videos": [
+        {
+          "path": "videos/sora-drift.mp4",
+          "source": "x"
+        }
+      ],
+      "video_source": "x",
+      "video_source_url": "https://x.com/SomnathMhnta/status/2136386029099868243",
+      "screenshot_path": "videos/sora-drift.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Clear road markings, vivid skies and expressive skating animations.",
+      "added_at": "2026-12-25T21:05:11.340825Z",
+      "published_at": "2026-12-25T08:58:16.127Z"
+    },
+    {
+      "id": "wildblocks",
+      "title": "Wildblocks",
+      "description": "Solve arithmetic puzzles and battle number monsters on floating islands.",
+      "play_url": "https://a-better-life.github.io/wildblocks/",
+      "source_url": "https://x.com/BeardyBrandon/status/2137379563038761382",
+      "likes_source_url": "https://x.com/BeardyBrandon/status/2137379563038761382",
+      "found_via": "X Opus 5.6 Top",
+      "found_via_network": "x",
+      "author": "BeardyBrandon",
+      "remote_likes": 686,
+      "comments": [
+        {
+          "author": "PiotrSzpulek",
+          "text": "@BeardyBrandon @claudeai Jeez I don't like loop creations but I think it looks pretty decent actually^",
+          "url": "https://x.com/PiotrSzpulek/status/2137656745950675296"
+        },
+        {
+          "author": "BeardyBrandon",
+          "text": "Okay, SO many of you asked... it's yours. Open Sourced (never done this before! Cool!)\n\nPlay it, copy it, change it, whatever you want. All free.\n\nPlay it: https://a-better-life.github.io/wildblocks/ Get the code: https://github.com/a-better-life/wildblocks\n\nIf your kid gets hooked on math, you have to tell me lol",
+          "url": "https://x.com/BeardyBrandon/status/2137656173746860300"
+        },
+        {
+          "author": "SeeJst96404",
+          "text": "@BeardyBrandon これだけ？",
+          "url": "https://x.com/SeeJst96404/status/2137654211076870382"
+        },
+        {
+          "author": "CryptoPsyo",
+          "text": "@BeardyBrandon @claudeai Share with the rest of us!",
+          "url": "https://x.com/CryptoPsyo/status/2137635756554502384"
+        },
+        {
+          "author": "BjKlock",
+          "text": "@BeardyBrandon @claudeai Lmao 🤣 🧢🧢🧢🧢🧢 bruh how much anthropic paying u for these ai videos larping building something? 😭🤣 cut the bullshit.",
+          "url": "https://x.com/BjKlock/status/2137627927638610025"
+        },
+        {
+          "author": "JamSourRy",
+          "text": "@BeardyBrandon @claudeai This is awesome",
+          "url": "https://x.com/JamSourRy/status/2137615320231940535"
+        },
+        {
+          "author": "ChillGamingH",
+          "text": "@BeardyBrandon @claudeai where the link",
+          "url": "https://x.com/ChillGamingH/status/2137604761247785375"
+        },
+        {
+          "author": "collinskreation",
+          "text": "@BeardyBrandon @claudeai This is beautiful",
+          "url": "https://x.com/collinskreation/status/2137593960251982271"
+        },
+        {
+          "author": "omarbohorquez",
+          "text": "@BeardyBrandon @claudeai Link?",
+          "url": "https://x.com/omarbohorquez/status/2137592763768263094"
+        },
+        {
+          "author": "camperry21",
+          "text": "@ArthurSteijn @BeardyBrandon @claudeai I think you may need to give it games as inspiration to use to help guide it too",
+          "url": "https://x.com/camperry21/status/2137586083873665167"
+        },
+        {
+          "author": "camperry21",
+          "text": "@BeardyBrandon @claudeai This is cool as hell",
+          "url": "https://x.com/camperry21/status/2137585746412282266"
+        },
+        {
+          "author": "walls_jason1",
+          "text": "@BeardyBrandon @claudeai This is so dope I made my kids a bunch of learning style games all available on my explore page.  \n\nhttps://claude.ai/artifact/4kBJvQCAiE5GT8LfLr1aig https://t.co/YXtU0Eb1mY",
+          "url": "https://x.com/walls_jason1/status/2137563599719760324"
+        },
+        {
+          "author": "AlfinCodes",
+          "text": "@BeardyBrandon @claudeai Your son nailed it",
+          "url": "https://x.com/AlfinCodes/status/2137562482902438009"
+        },
+        {
+          "author": "Cato666998",
+          "text": "@BeardyBrandon @claudeai May I ask if the animations, illustrations, and models are also generated automatically?",
+          "url": "https://x.com/Cato666998/status/2137549278629474602"
+        },
+        {
+          "author": "tomxdevai",
+          "text": "@BeardyBrandon Let me try",
+          "url": "https://x.com/tomxdevai/status/2137547294279127105"
+        },
+        {
+          "author": "tonywoo",
+          "text": "@BeardyBrandon why not share your code to save the tokens:)",
+          "url": "https://x.com/tonywoo/status/2137543007188791719"
+        },
+        {
+          "author": "espchl",
+          "text": "@BeardyBrandon @claudeai 你儿子已经违反了他们的政策 @claudeai 把他封了.",
+          "url": "https://x.com/espchl/status/2137542300012368166"
+        },
+        {
+          "author": "jgzy4t77jt",
+          "text": "@BeardyBrandon @claudeai open source so we don't have to burn our tokens",
+          "url": "https://x.com/jgzy4t77jt/status/2137541891478507773"
+        },
+        {
+          "author": "555CK",
+          "text": "@BeardyBrandon @claudeai Can you web host a link?",
+          "url": "https://x.com/555CK/status/2137533328018280461"
+        },
+        {
+          "author": "yxz1025",
+          "text": "@BeardyBrandon @claudeai 这个画面很干净",
+          "url": "https://x.com/yxz1025/status/2137530392597160057"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-29",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/BeardyBrandon/status/2137379563038761382",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/BeardyBrandon/status/2137379563038761382",
+        "verified": true
+      },
+      "tags": [
+        "puzzle",
+        "adventure"
+      ],
+      "screenshot_score": 8.5,
+      "checked_at": "2026-12-29",
+      "check_result": "working",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "x_handle": "BeardyBrandon",
+      "comment_count": 40,
+      "video_path": "videos/wildblocks.mp4",
+      "video_poster": "videos/wildblocks.jpg",
+      "videos": [
+        {
+          "path": "videos/wildblocks.mp4",
+          "source": "x"
+        }
+      ],
+      "video_source": "x",
+      "video_source_url": "https://x.com/BeardyBrandon/status/2137379563038761382",
+      "screenshot_path": "videos/wildblocks.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Bright block characters, readable numbers and lush miniature worlds.",
+      "added_at": "2026-12-28T21:07:34.318988Z",
+      "published_at": "2026-12-28T02:46:13.077Z"
+    },
+    {
+      "id": "uwing",
+      "title": "U-wing Simulator",
+      "description": "Pilot two ships over five planets, fly through an asteroid field and jump into hyperspace.",
+      "play_url": "https://uwing.imugilabs.com/",
+      "source_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/i_used_opus_56_to_build_a_free_star_wars_flight/",
+      "likes_source_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/i_used_opus_56_to_build_a_free_star_wars_flight/",
+      "found_via": "r/ClaudeGameDev",
+      "found_via_network": "reddit",
+      "author": "DirkTheOilPump",
+      "remote_likes": 194,
+      "comments": [
+        {
+          "author": "Sovem",
+          "text": "Did you get any push back from Claude, using Star Wars without the rights? ",
+          "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/i_used_opus_56_to_build_a_free_star_wars_flight/19us1jx15wwn6/"
+        },
+        {
+          "author": "No_Reveal_7826",
+          "text": "I know it's a flying sim, but it would be nice if things were actually damaged when you shot them :-) I enjoying running the canyons although \"bouncing\" seems too forgiving. Maybe an automatic rewind to try again or something?",
+          "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/i_used_opus_56_to_build_a_free_star_wars_flight/19us3kwejtnb9/"
+        },
+        {
+          "author": "LawOfOneModeration",
+          "text": "Looks fucking great, but needs wind shear effects.",
+          "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/i_used_opus_56_to_build_a_free_star_wars_flight/19us97a8t4m69/"
+        },
+        {
+          "author": "CaveLightOfficial",
+          "text": "Definitly try to make it playable on a phone! This project looks amazing!",
+          "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/i_used_opus_56_to_build_a_free_star_wars_flight/19us33cb12lhh/"
+        }
+      ],
+      "likes_source": "reddit",
+      "likes_checked": "2026-12-29",
+      "browser_playable": true,
+      "iframe": false,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/i_used_opus_56_to_build_a_free_star_wars_flight/",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/i_used_opus_56_to_build_a_free_star_wars_flight/",
+        "verified": true
+      },
+      "tags": [
+        "simulation"
+      ],
+      "screenshot_score": 9,
+      "checked_at": "2026-12-29",
+      "check_result": "working",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "comment_count": 43,
+      "video_path": "videos/uwing.mp4",
+      "video_poster": "videos/uwing.jpg",
+      "videos": [
+        {
+          "path": "videos/uwing.mp4",
+          "source": "reddit"
+        }
+      ],
+      "video_source": "reddit",
+      "video_source_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yv70o7/i_used_opus_56_to_build_a_free_star_wars_flight/",
+      "screenshot_path": "videos/uwing.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Distinctive terrain, cockpit details and strong atmospheric lighting.",
+      "added_at": "2026-12-28T21:06:13.383490Z",
+      "published_at": "2026-12-28T00:06:22Z"
+    },
+    {
+      "id": "sperm-race",
+      "title": "Sperm Race",
+      "description": "Steer through currents and obstacles, time your boosts and race to the egg.",
+      "play_url": "https://play-sperm-race.vercel.app/",
+      "source_url": "https://x.com/defisensei7/status/2137640382036840954",
+      "likes_source_url": "https://x.com/defisensei7/status/2137640382036840954",
+      "found_via": "X Opus 5.6 Latest",
+      "found_via_network": "x",
+      "author": "defisensei7",
+      "remote_likes": 14,
+      "comments": [
+        {
+          "author": "defisensei7",
+          "text": "@techmessiah7 you can try haha, i made it hard to win again",
+          "url": "https://x.com/defisensei7/status/2137652147873534008"
+        },
+        {
+          "author": "defisensei7",
+          "text": "@kamisama_fo Show screenshot when you win again 😂",
+          "url": "https://x.com/defisensei7/status/2137644309675651173"
+        },
+        {
+          "author": "defisensei7",
+          "text": "@0xedodm edo, i promise it will take a lot of tries even in easy mode to win the race again 😂😂",
+          "url": "https://x.com/defisensei7/status/2137644241107181770"
+        },
+        {
+          "author": "kamisama_fo",
+          "text": "@defisensei7 easy peasy \nI’m here cause I won before anyways",
+          "url": "https://x.com/kamisama_fo/status/2137644068608073909"
+        },
+        {
+          "author": "0xedodm",
+          "text": "@defisensei7 guess we all won this once",
+          "url": "https://x.com/0xedodm/status/2137643874025681156"
+        },
+        {
+          "author": "defisensei7",
+          "text": "@livebagsx Do you 😂",
+          "url": "https://x.com/defisensei7/status/2137642647171051859"
+        },
+        {
+          "author": "techmessiah7",
+          "text": "@defisensei7 I won before, i can do so again, cool game! 😂🤣",
+          "url": "https://x.com/techmessiah7/status/2137642040166953194"
+        },
+        {
+          "author": "livebagsx",
+          "text": "@defisensei7 Hold my beer, i am gonna win this race again!!!",
+          "url": "https://x.com/livebagsx/status/2137641233707061514"
+        },
+        {
+          "author": "defisensei7",
+          "text": "@ScientificBrad @OpenAI I’m loyal to credits, tell em 😂🤣",
+          "url": "https://x.com/defisensei7/status/2137641019856580660"
+        },
+        {
+          "author": "ScientificBrad",
+          "text": "@defisensei7 thats fucking sick @OpenAI give this man some credits whys he using opus!! :)",
+          "url": "https://x.com/ScientificBrad/status/2137640859424432182"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-29",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/defisensei7/status/2137640382036840954",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/defisensei7/status/2137640382036840954",
+        "verified": true
+      },
+      "tags": [
+        "racing",
+        "arcade",
+        "mobile"
+      ],
+      "screenshot_score": 8,
+      "checked_at": "2026-12-29",
+      "check_result": "working",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "x_handle": "defisensei7",
+      "comment_count": 5,
+      "video_path": "videos/sperm-race.mp4",
+      "video_poster": "videos/sperm-race.jpg",
+      "videos": [
+        {
+          "path": "videos/sperm-race.mp4",
+          "source": "x"
+        }
+      ],
+      "video_source": "x",
+      "video_source_url": "https://x.com/defisensei7/status/2137640382036840954",
+      "screenshot_path": "videos/sperm-race.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Bright particle trails and clear course markers on shifting backgrounds.",
+      "added_at": "2026-12-28T21:11:26.974190Z",
+      "published_at": "2026-12-28T20:02:37.172Z"
+    },
+    {
+      "id": "white-hollow",
+      "title": "White Hollow",
+      "description": "Chase a rival snowmobile through a forest and across a narrow bridge.",
+      "play_url": "https://white-hollow.vercel.app/",
+      "source_url": "https://x.com/ImagineArt_X/status/2137644162006622627",
+      "likes_source_url": "https://x.com/ImagineArt_X/status/2137644162006622627",
+      "found_via": "X Opus 5.6 Latest",
+      "found_via_network": "x",
+      "author": "ImagineArt_X",
+      "remote_likes": 11,
+      "comments": [
+        {
+          "author": "nicravesh",
+          "text": "@ImagineArt_X im team yellow already,yall cooked with this one",
+          "url": "https://x.com/nicravesh/status/2137644648499978466"
+        },
+        {
+          "author": "ImagineArt_X",
+          "text": "play here:\nhttps://white-hollow.vercel.app",
+          "url": "https://x.com/ImagineArt_X/status/2137644274871320902"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-29",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/ImagineArt_X/status/2137644162006622627",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/ImagineArt_X/status/2137644162006622627",
+        "verified": true
+      },
+      "tags": [
+        "racing"
+      ],
+      "screenshot_score": 9,
+      "checked_at": "2026-12-29",
+      "check_result": "working",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "x_handle": "ImagineArt_X",
+      "comment_count": 5,
+      "video_path": "videos/white-hollow.mp4",
+      "video_poster": "videos/white-hollow.jpg",
+      "videos": [
+        {
+          "path": "videos/white-hollow.mp4",
+          "source": "x"
+        }
+      ],
+      "video_source": "x",
+      "video_source_url": "https://x.com/ImagineArt_X/status/2137644162006622627",
+      "screenshot_path": "videos/white-hollow.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Snowy branches, deep tire tracks and a detailed first-person dashboard.",
+      "added_at": "2026-12-28T21:11:26.974190Z",
+      "published_at": "2026-12-28T20:17:38.387Z"
+    },
+    {
+      "id": "breakwater-opus",
+      "title": "Breakwater",
+      "description": "Join a squad and fight for control of a container port in this first-person shooter.",
+      "play_url": "https://papik47.github.io/breakwater/",
+      "source_url": "https://github.com/Papik47/breakwater",
+      "likes_source_url": "https://github.com/Papik47/breakwater",
+      "found_via": "GitHub",
+      "found_via_network": "github",
+      "author": "Papik47",
+      "remote_likes": 4,
+      "comments": [],
+      "likes_source": "github",
+      "likes_checked": "2026-12-29",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://github.com/Papik47/breakwater",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://github.com/Papik47/breakwater",
+        "verified": true
+      },
+      "tags": [
+        "shooter",
+        "screenshots"
+      ],
+      "screenshot_score": 7.5,
+      "checked_at": "2026-12-29",
+      "check_result": "working",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "screenshots": [
+        {
+          "path": "screenshots/breakwater-opus-1.jpg"
+        },
+        {
+          "path": "screenshots/breakwater-opus-2.jpg"
+        },
+        {
+          "path": "screenshots/breakwater-opus-3.jpg"
+        },
+        {
+          "path": "screenshots/breakwater-opus-4.jpg"
+        },
+        {
+          "path": "screenshots/breakwater-opus-5.jpg"
+        }
+      ],
+      "screenshot_path": "screenshots/breakwater-opus-1.jpg",
+      "screenshot_score_notes": "Rated from five gameplay screenshots. Detailed weapon models, harbour cranes and a clear HUD. Views cover the opening deployment only.",
+      "added_at": "2026-12-26T21:02:52.143076Z"
     }
   ],
   "totals": {
-    "count": 960,
+    "count": 968,
     "made_with": {
       "unknown": 420,
       "opus-5.5": 346,
@@ -76455,7 +77235,7 @@
       "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 2,
-      "opus-5.6": 19,
+      "opus-5.6": 27,
       "fable-5.2": 1,
       "fable-5.1": 1,
       "fable": 1
