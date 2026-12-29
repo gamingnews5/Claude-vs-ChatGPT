@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "scoring_rubric": "screenshot_score 1-10: visual clarity, composition, how well the still shows the game, production polish. NOT gameplay quality.",
   "games": [
     {
@@ -307,7 +307,7 @@
         }
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-29",
+      "checked_at": "2026-12-30",
       "check_result": "working",
       "tags": [
         "shooter",
@@ -1673,7 +1673,7 @@
       "page_url": "https://sangoku.tokyoaivisuals.club/",
       "iframe": true,
       "iframe_block_reason": null,
-      "checked_at": "2026-12-29",
+      "checked_at": "2026-12-30",
       "check_result": "working",
       "tags": [
         "cards"
@@ -4938,7 +4938,7 @@
       "tags": [
         "soonlab"
       ],
-      "checked_at": "2026-12-29",
+      "checked_at": "2026-12-30",
       "check_result": "wrapper_only",
       "play_url_note": "SoonLab wrapper page: banners, then Play Now starts the game",
       "check_note": "Igor marked broken; loads only inside soonlab page with promo popups"
@@ -6242,7 +6242,7 @@
       "tags": [
         "mobile"
       ],
-      "checked_at": "2026-12-29",
+      "checked_at": "2026-12-30",
       "check_result": "working"
     },
     {
@@ -7649,7 +7649,7 @@
           "created_at": "2026-10-01T03:03:31Z"
         }
       ],
-      "checked_at": "2026-12-29",
+      "checked_at": "2026-12-30",
       "check_result": "broken",
       "tags": [
         "2-player"
@@ -10095,7 +10095,7 @@
       ],
       "screenshot_score": 4.0,
       "screenshot_score_notes": "Isometric snowy Devias scene with a winged hero, monsters and full hotbar is unmistakably MU Online, though textures are low-res and the HUD is cluttered. | report: Igor marked broken; page loads to LOG IN / PLAY NOW, account needed to play (2026-11-01)",
-      "checked_at": "2026-12-29",
+      "checked_at": "2026-12-30",
       "check_result": "timeout",
       "requires_login": true,
       "tags": [
@@ -13036,8 +13036,8 @@
       "screenshot_score": 8.3,
       "screenshot_score_notes": "Hearthstone-like board with hero portraits, minions and a hand of cards inside a purple phone frame; recognisable, but small and framed. | admin: Igor set 8.3 on 2026-11-22 (bot score was 6)",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-29",
-      "check_result": "needs_login",
+      "checked_at": "2026-12-30",
+      "check_result": "timeout",
       "tags": [
         "cards"
       ]
@@ -14150,7 +14150,7 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "needs_isolation": true,
       "play_url_note": "Open in Chrome; crashes in the in-app browser",
-      "checked_at": "2026-12-29",
+      "checked_at": "2026-12-30",
       "check_result": "timeout",
       "engine_detail": "Ryft"
     },
@@ -16463,7 +16463,7 @@
         }
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-29",
+      "checked_at": "2026-12-30",
       "check_result": "timeout"
     },
     {
@@ -26700,7 +26700,7 @@
         "rec"
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-29",
+      "checked_at": "2026-12-30",
       "check_result": "broken"
     },
     {
@@ -40375,7 +40375,11 @@
       "screenshot_score_notes": "Classic Doom maps from an isometric 3/4 camera with solid wall blocks, rockets, a cyberdemon and an options menu; faithful pixel look in a new view. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-29",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "shooter",
+        "retro"
+      ]
     },
     {
       "id": "wave-blast",
@@ -40556,7 +40560,12 @@
       "screenshot_score": 7,
       "screenshot_score_notes": "WWI biplane over patchwork farmland and puffy clouds with a compact HUD and dogfight smoke trails; clear and pleasant. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
       "checked_at": "2026-11-12",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "multiplayer",
+        "shooter",
+        "simulation"
+      ]
     },
     {
       "id": "apokelypse-now",
@@ -40898,7 +40907,10 @@
       "screenshot_score_notes": "Top-down pixel city of streets and crossings with a parent pushing a stroller, a calm park scene and the Nappy title card; cohesive and charming. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-29",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "roguelite"
+      ]
     },
     {
       "id": "stones-from-heaven",
@@ -41232,7 +41244,11 @@
       "screenshot_score_notes": "Gothic castle courtyard at dusk with candle lamps, a vampire heroine and red neon accents; atmospheric but dark. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-29",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation",
+        "horror"
+      ]
     },
     {
       "id": "riftriddle",
@@ -41529,7 +41545,11 @@
       "screenshot_score_notes": "Claymation platformer: red clay cliffs, mushroom-ledge trees, candy-coloured hills and a gear factory with a tiny clay hero; very distinctive. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-29",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "platformer",
+        "adventure"
+      ]
     },
     {
       "id": "lythravel",
@@ -41717,7 +41737,11 @@
       "screenshot_score_notes": "Voxel MMORPG scenes: forest roads with an armoured hero, a glowing dungeon, green meadows, a river and a beach town; bright and varied. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-12-29",
-      "check_result": "wrapper_only"
+      "check_result": "wrapper_only",
+      "tags": [
+        "mmo",
+        "rpg"
+      ]
     },
     {
       "id": "flipper-from-hell",
@@ -41770,13 +41794,19 @@
       "screenshot_score": 5,
       "screenshot_score_notes": "multi-frame: 5 frames across the creator's README gameplay GIF plus poster: real fights throughout - two Neighbours-from-Hell-style brawlers trading punches and kicks with hit sparks, health/special bars, dithered street backdrop; strong hand-drawn pixel art for a 1-bit 128x64 screen, but monochrome orange, tiny and low-res.",
       "video_source_url": "https://github.com/Menrix/Flipper-Zero---Flipper-from-Hell---Game/blob/main/screenshots/gameplay.gif",
-      "video_note": "Clip is the creator's README GIF (screenshots/gameplay.gif) converted to MP4; replaces the earlier headless-recorded clip."
+      "video_note": "Clip is the creator's README GIF (screenshots/gameplay.gif) converted to MP4; replaces the earlier headless-recorded clip.",
+      "tags": [
+        "fighting",
+        "retro"
+      ],
+      "checked_at": "2026-12-30",
+      "check_result": "working"
     },
     {
       "id": "words-at-war",
       "title": "Words at War",
       "description": "First-person typing shooter set in Normandy, 1944: every correct letter fires a shot and movement is automatic, so you focus on typing enemy words and choosing which threat to handle first. Solo developer back after 8 years out of the industry, with AI-assisted coding and Unity Asset Store art; playable on itch.io.",
-      "play_url": "https://changhyup.itch.io/words-at-war",
+      "play_url": "https://studio-rhei.itch.io/words-at-war",
       "found_via": "r/aigamedev AI-assisted WWII typing shooter (u/Bright-Management-27)",
       "made_with": "unknown",
       "engine": "Unity",
@@ -41836,7 +41866,9 @@
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
       "page_url": "https://changhyup.itch.io/words-at-war",
-      "embed_url": "https://html-classic.itch.zone/html/20180907/index.html?v=1793460761"
+      "embed_url": "https://html-classic.itch.zone/html/21215706/index.html?v=1796740367",
+      "checked_at": "2026-12-30",
+      "check_result": "working"
     },
     {
       "id": "zygote-vs-shitcoins",
@@ -41901,13 +41933,18 @@
       "last_seen": "2026-10-21T02:30:00.000Z",
       "published_at": "2026-10-20T15:04:16.000Z",
       "screenshot_score": 5,
-      "screenshot_score_notes": "Pixel mascot in a dark jungle arena blasting coin icons with NO FOMO and PORTFOLIO CLEAN callouts; fun but repetitive. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating)."
+      "screenshot_score_notes": "Pixel mascot in a dark jungle arena blasting coin icons with NO FOMO and PORTFOLIO CLEAN callouts; fun but repetitive. Rated from 5 frames sampled across the gameplay clip plus the poster (multi-frame rating).",
+      "tags": [
+        "arcade"
+      ],
+      "checked_at": "2026-12-30",
+      "check_result": "working"
     },
     {
       "id": "unrest",
       "title": "Unrest",
       "description": "Solo-dev survival game built with Opus 5.5 where you solve puzzles to escape the city, with multiple endings, a morality system and a psychological engine driving NPC behaviour. Free alpha on itch.io.",
-      "play_url": "https://c0gn8.itch.io/unrest-alpha",
+      "play_url": "https://c0gn8.itch.io/unrest",
       "found_via": "X @olidnejad Opus 5.5 survival puzzle game",
       "made_with": "opus-5.5",
       "iframe": true,
@@ -41952,7 +41989,9 @@
       ],
       "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 6.07 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 5.77x (was 2.52x), output 20.6 unique fps at 30 fps, 6.6 s, no audio. Clip is under 8 s because the whole usable recording (38.2 s of raw) only holds 232 unique frames. Earlier: fps fix 2026-10-21: headless recording measured ~11.9 unique fps during motion (mpdecimate on raw Playwright webm); re-encoded sped up 2.52x (target 30fps, capped at 4x) to 16.7s, no audio",
       "page_url": "https://c0gn8.itch.io/unrest-alpha",
-      "embed_url": "https://html-classic.itch.zone/html/20148452/index.html?v=1793358494"
+      "embed_url": "https://html-classic.itch.zone/html/20148452/index.html?v=1793358494",
+      "checked_at": "2026-12-30",
+      "check_result": "working"
     },
     {
       "id": "jev-cards",
@@ -42141,7 +42180,9 @@
       "tags": [
         "rec"
       ],
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2026-12-30",
+      "check_result": "wrapper_only"
     },
     {
       "id": "nolf-web",
@@ -42190,7 +42231,9 @@
       "last_seen": "2026-10-21T13:56:29.000Z",
       "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 3.36 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 8.93x (was 1x), output 23.5 unique fps at 30 fps, 22.7 s, no audio.",
       "catalog_source_url": "https://github.com/SubmitGame/awesome-decomp-games",
-      "engine_detail": "LithTech (WebAssembly/WebGL)"
+      "engine_detail": "LithTech (WebAssembly/WebGL)",
+      "checked_at": "2026-12-30",
+      "check_result": "wrapper_only"
     },
     {
       "id": "tf2-web",
@@ -42235,7 +42278,9 @@
       "last_seen": "2026-10-21T13:56:29.000Z",
       "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 3.16 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 9.49x (was 1x), output 25.5 unique fps at 30 fps, 10.5 s, no audio.",
       "catalog_source_url": "https://github.com/SubmitGame/awesome-decomp-games",
-      "engine_detail": "Source (WebAssembly/WebGL)"
+      "engine_detail": "Source (WebAssembly/WebGL)",
+      "checked_at": "2026-12-30",
+      "check_result": "working"
     },
     {
       "id": "portal-web",
@@ -42291,7 +42336,9 @@
       "last_seen": "2026-10-21T13:56:29.000Z",
       "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 4.59 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 6.53x (was 1x), output 23.4 unique fps at 30 fps, 27.1 s, no audio.",
       "catalog_source_url": "https://github.com/SubmitGame/awesome-decomp-games",
-      "engine_detail": "Source (Emscripten/WebGL)"
+      "engine_detail": "Source (Emscripten/WebGL)",
+      "checked_at": "2026-12-30",
+      "check_result": "broken"
     },
     {
       "id": "tekken-dr-recomp",
@@ -42339,7 +42386,9 @@
       "last_seen": "2026-10-21T13:56:29.000Z",
       "catalog_source_url": "https://github.com/SubmitGame/awesome-decomp-games",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "engine_detail": "PSP static recompilation (WebAssembly)"
+      "engine_detail": "PSP static recompilation (WebAssembly)",
+      "checked_at": "2026-12-30",
+      "check_result": "working"
     },
     {
       "id": "super-monkey-ball-online",
@@ -42393,7 +42442,9 @@
       "last_seen": "2026-10-21T13:56:29.000Z",
       "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 6.65 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 6.18x (was 1x), output 21.7 unique fps at 30 fps, 9.1 s, no audio.",
       "catalog_source_url": "https://github.com/SubmitGame/awesome-decomp-games",
-      "engine_detail": "SMB1 decompilation (WebAssembly/WebGL)"
+      "engine_detail": "SMB1 decompilation (WebAssembly/WebGL)",
+      "checked_at": "2026-12-30",
+      "check_result": "working"
     },
     {
       "id": "openjkdf2",
@@ -42449,7 +42500,9 @@
       "last_seen": "2026-10-21T13:56:29.000Z",
       "video_note": "fps fix 2026-10-23 (rule: sped-up clips must show >=20 real frames/s): raw headless recording measured 9.44 unique fps (default mpdecimate on the raw webm), re-encoded from the raw sped up 3.18x (was 1x), output 20.3 unique fps at 30 fps, 19.5 s, no audio.",
       "catalog_source_url": "https://github.com/SubmitGame/awesome-decomp-games",
-      "engine_detail": "OpenJKDF2 (Emscripten/WebGL)"
+      "engine_detail": "OpenJKDF2 (Emscripten/WebGL)",
+      "checked_at": "2026-12-30",
+      "check_result": "working"
     },
     {
       "id": "dbz-bt3-online",
@@ -42505,7 +42558,9 @@
       "first_seen": "2026-10-21T14:09:27.000Z",
       "last_seen": "2026-10-21T14:09:27.000Z",
       "catalog_source_url": "https://github.com/SubmitGame/awesome-decomp-games",
-      "engine_detail": "PS2 Web Recomp (WebGPU)"
+      "engine_detail": "PS2 Web Recomp (WebGPU)",
+      "checked_at": "2026-12-30",
+      "check_result": "timeout"
     },
     {
       "id": "goldenweb64",
@@ -42555,7 +42610,9 @@
       "first_seen": "2026-10-21T14:09:27.000Z",
       "last_seen": "2026-10-21T14:09:27.000Z",
       "catalog_source_url": "https://github.com/SubmitGame/awesome-decomp-games",
-      "engine_detail": "Raylib (WebAssembly)"
+      "engine_detail": "Raylib (WebAssembly)",
+      "checked_at": "2026-12-30",
+      "check_result": "wrapper_only"
     },
     {
       "id": "smash-fun",
@@ -42606,7 +42663,9 @@
       "first_seen": "2026-10-21T14:09:27.000Z",
       "last_seen": "2026-10-21T14:09:27.000Z",
       "catalog_source_url": "https://github.com/SubmitGame/awesome-decomp-games",
-      "engine_detail": "OpenSmash (WebAssembly)"
+      "engine_detail": "OpenSmash (WebAssembly)",
+      "checked_at": "2026-12-30",
+      "check_result": "working"
     },
     {
       "id": "dusklight-web",
@@ -42664,7 +42723,9 @@
       "first_seen": "2026-10-21T14:09:27.000Z",
       "last_seen": "2026-10-21T14:09:27.000Z",
       "catalog_source_url": "https://github.com/SubmitGame/awesome-decomp-games",
-      "engine_detail": "Dusklight / Aurora (WebGPU)"
+      "engine_detail": "Dusklight / Aurora (WebGPU)",
+      "checked_at": "2026-12-30",
+      "check_result": "wrapper_only"
     },
     {
       "id": "ctr-high-octane",
@@ -43438,7 +43499,11 @@
       "first_seen": "2026-10-22T07:00:00.000Z",
       "last_seen": "2026-10-22T07:00:00.000Z",
       "published_at": "2026-10-21T21:40:20Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "cozy",
+        "simulation"
+      ]
     },
     {
       "id": "rolling-republic",
@@ -43756,7 +43821,10 @@
       "first_seen": "2026-10-22T07:00:00.000Z",
       "last_seen": "2026-10-22T07:00:00.000Z",
       "published_at": "2026-10-21T11:26:57Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "platformer"
+      ]
     },
     {
       "id": "lumoria",
@@ -43942,7 +44010,11 @@
       "first_seen": "2026-10-22T07:00:00.000Z",
       "last_seen": "2026-10-22T07:00:00.000Z",
       "published_at": "2026-10-21T23:43:17Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "mmo",
+        "rpg"
+      ]
     },
     {
       "id": "vanai",
@@ -44232,7 +44304,10 @@
       "first_seen": "2026-10-22T07:00:00.000Z",
       "last_seen": "2026-10-22T07:00:00.000Z",
       "published_at": "2026-10-21T09:45:41Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "arcade"
+      ]
     },
     {
       "id": "pumpkin-patch-smash",
@@ -44494,7 +44569,11 @@
       ],
       "first_seen": "2026-10-22T07:00:00.000Z",
       "last_seen": "2026-10-22T07:00:00.000Z",
-      "published_at": "2026-10-21T06:21:47Z"
+      "published_at": "2026-10-21T06:21:47Z",
+      "tags": [
+        "adventure",
+        "multiplayer"
+      ]
     },
     {
       "id": "shuriken-slam-jam",
@@ -45234,7 +45313,10 @@
       "first_seen": "2026-10-23T07:00:00.000Z",
       "last_seen": "2026-10-23T07:00:00.000Z",
       "published_at": "2026-10-22T20:25:57.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "shooter"
+      ]
     },
     {
       "id": "paozu-runner",
@@ -45362,7 +45444,11 @@
       "first_seen": "2026-10-23T07:00:00.000Z",
       "last_seen": "2026-10-23T07:00:00.000Z",
       "published_at": "2026-10-22T08:11:15.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "multiplayer",
+        "puzzle"
+      ]
     },
     {
       "id": "ictus",
@@ -53993,7 +54079,7 @@
       "published_at": "2026-10-26T23:17:52.000Z",
       "author_note": "Poster @prodsystems_ shared it; the creator is described only as a solo developer in Korea.",
       "tags": [],
-      "checked_at": "2026-12-29",
+      "checked_at": "2026-12-30",
       "check_result": "working"
     },
     {
@@ -77223,20 +77309,315 @@
       "screenshot_path": "screenshots/breakwater-opus-1.jpg",
       "screenshot_score_notes": "Rated from five gameplay screenshots. Detailed weapon models, harbour cranes and a clear HUD. Views cover the opening deployment only.",
       "added_at": "2026-12-26T21:02:52.143076Z"
+    },
+    {
+      "id": "vyro",
+      "title": "Vyro",
+      "description": "Take a sports car through mountain passes, slide into hairpins and recover with the repair key.",
+      "play_url": "https://vyro.streamui.org/",
+      "source_url": "https://x.com/SohanRout06/status/2137868896325849169",
+      "likes_source_url": "https://x.com/SohanRout06/status/2137868896325849169",
+      "found_via": "X Opus 5.6 Latest",
+      "found_via_network": "x",
+      "author": "SohanRout06",
+      "remote_likes": 3,
+      "comments": [
+        {
+          "author": "SohanRout06",
+          "text": "Drive it free🏎️, right in your browser : https://vyro.streamui.org/",
+          "url": "https://x.com/SohanRout06/status/2137869200832205227"
+        }
+      ],
+      "likes_source": "x",
+      "likes_checked": "2026-12-30",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://x.com/SohanRout06/status/2137868896325849169",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/SohanRout06/status/2137868896325849169",
+        "verified": true
+      },
+      "tags": [
+        "racing",
+        "simulation"
+      ],
+      "screenshot_score": 8,
+      "checked_at": "2026-12-30",
+      "check_result": "working",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "x_handle": "SohanRout06",
+      "comment_count": 2,
+      "video_path": "videos/vyro.mp4",
+      "video_poster": "videos/vyro.jpg",
+      "videos": [
+        {
+          "path": "videos/vyro.mp4",
+          "source": "x"
+        }
+      ],
+      "video_source": "x",
+      "video_source_url": "https://x.com/SohanRout06/status/2138011391479197891",
+      "screenshot_path": "videos/vyro.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Detailed car bodywork, drifting spray and misty hills.",
+      "added_at": "2026-12-29T21:06:16.256145Z"
+    },
+    {
+      "id": "lummock",
+      "title": "Lummock",
+      "description": "Tilt the ground to roll a jelly creature over hills, collect berries and guide it home.",
+      "play_url": "https://ololo-dev.github.io/jelly-tilt-opus-5-6-blender/",
+      "source_url": "https://github.com/ololo-dev/jelly-tilt-opus-5-6-blender",
+      "likes_source_url": "https://github.com/ololo-dev/jelly-tilt-opus-5-6-blender",
+      "found_via": "GitHub",
+      "found_via_network": "github",
+      "author": "ololo-dev",
+      "remote_likes": 3,
+      "comments": [],
+      "likes_source": "github",
+      "likes_checked": "2026-12-30",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://github.com/ololo-dev/jelly-tilt-opus-5-6-blender",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://github.com/ololo-dev/jelly-tilt-opus-5-6-blender",
+        "verified": true
+      },
+      "tags": [
+        "puzzle",
+        "platformer",
+        "rec"
+      ],
+      "screenshot_score": 8.0,
+      "checked_at": "2026-12-30",
+      "check_result": "working",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "video_note": "Local Chromium. Measured 33.02 unique fps, played at 60 fps (1.82×).",
+      "video_path": "videos/lummock.mp4",
+      "video_poster": "videos/lummock.jpg",
+      "videos": [
+        {
+          "path": "videos/lummock.mp4",
+          "source": "self-recorded"
+        }
+      ],
+      "video_source": "self-recorded",
+      "screenshot_path": "videos/lummock.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Soft woodland layers, clear tilt cues and a bright jelly character.",
+      "added_at": "2026-12-23T03:12:56.955929Z"
+    },
+    {
+      "id": "blameless",
+      "title": "Blameless",
+      "description": "Answer a late-night pager alert and shoot down rogue processes inside a neon server room.",
+      "play_url": "https://blameless.games.petruhonk.com",
+      "source_url": "https://github.com/petruhonk/blameless",
+      "likes_source_url": "https://github.com/petruhonk/blameless",
+      "found_via": "GitHub",
+      "found_via_network": "github",
+      "author": "petruhonk",
+      "remote_likes": 4,
+      "comments": [],
+      "likes_source": "github",
+      "likes_checked": "2026-12-30",
+      "browser_playable": true,
+      "iframe": false,
+      "made_with": "fable-5.2",
+      "made_with_source": "https://github.com/petruhonk/blameless",
+      "model_attribution": {
+        "name": "Fable 5.2",
+        "url": "https://github.com/petruhonk/blameless",
+        "verified": true
+      },
+      "tags": [
+        "shooter",
+        "rec"
+      ],
+      "screenshot_score": 7.5,
+      "checked_at": "2026-12-30",
+      "check_result": "working",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "video_note": "Local Chromium. Measured 25.47 unique fps, played at 60 fps (2.36×).",
+      "video_path": "videos/blameless.mp4",
+      "video_poster": "videos/blameless.jpg",
+      "videos": [
+        {
+          "path": "videos/blameless.mp4",
+          "source": "self-recorded"
+        }
+      ],
+      "video_source": "self-recorded",
+      "screenshot_path": "videos/blameless.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Glowing green grids and bright orange enemies stay distinct in dark rooms.",
+      "added_at": "2026-12-29T21:19:29.886473Z"
+    },
+    {
+      "id": "turbolido",
+      "title": "Turbolido",
+      "description": "Pick a car and race seven rivals through coastal bends, using boosts to stay with the pack.",
+      "play_url": "https://racing-game.fly.dev/",
+      "source_url": "https://github.com/cktang88/racing-game",
+      "likes_source_url": "https://github.com/cktang88/racing-game",
+      "found_via": "GitHub",
+      "found_via_network": "github",
+      "author": "cktang88",
+      "remote_likes": 3,
+      "comments": [],
+      "likes_source": "github",
+      "likes_checked": "2026-12-30",
+      "browser_playable": true,
+      "iframe": false,
+      "made_with": "astra",
+      "made_with_source": "https://github.com/cktang88/racing-game",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://github.com/cktang88/racing-game",
+        "verified": true
+      },
+      "tags": [
+        "racing",
+        "multiplayer",
+        "rec"
+      ],
+      "screenshot_score": 8.5,
+      "checked_at": "2026-12-30",
+      "check_result": "working",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "video_note": "Local Chromium. Measured 3.33 unique fps, played at 60 fps (18.02×).",
+      "play_url_note": "The creator credits Astra 6.3 and Opus 5.6. Opens separately because of the same-origin resource policy.",
+      "video_path": "videos/turbolido.mp4",
+      "video_poster": "videos/turbolido.jpg",
+      "videos": [
+        {
+          "path": "videos/turbolido.mp4",
+          "source": "self-recorded"
+        }
+      ],
+      "video_source": "self-recorded",
+      "screenshot_path": "videos/turbolido.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Distinct car designs, clear speed indicators, road markings and detailed seaside scenery.",
+      "added_at": "2026-12-27T21:02:17.232093Z"
+    },
+    {
+      "id": "endless-winter",
+      "title": "Endless Winter",
+      "description": "Ski or snowboard down a mountain, carve across the powder and stay ahead of the avalanche.",
+      "play_url": "https://endless-winter-kappa.vercel.app",
+      "source_url": "https://github.com/poro/endless-winter",
+      "likes_source_url": "https://github.com/poro/endless-winter",
+      "found_via": "GitHub",
+      "found_via_network": "github",
+      "author": "poro",
+      "remote_likes": 5,
+      "comments": [],
+      "likes_source": "github",
+      "likes_checked": "2026-12-30",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://github.com/poro/endless-winter",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://github.com/poro/endless-winter",
+        "verified": true
+      },
+      "tags": [
+        "sports",
+        "multiplayer",
+        "rec"
+      ],
+      "screenshot_score": 8,
+      "checked_at": "2026-12-30",
+      "check_result": "working",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "video_note": "Local Chromium. Measured 3.16 unique fps, played at 60 fps (19.00×).",
+      "video_path": "videos/endless-winter.mp4",
+      "video_poster": "videos/endless-winter.jpg",
+      "videos": [
+        {
+          "path": "videos/endless-winter.mp4",
+          "source": "self-recorded"
+        }
+      ],
+      "video_source": "self-recorded",
+      "screenshot_path": "videos/endless-winter.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Snow haze, sunny peaks and a small bright rider set against open snow.",
+      "added_at": "2026-12-23T21:02:50.599318Z"
+    },
+    {
+      "id": "dustfall",
+      "title": "Dustfall",
+      "description": "Walk into Marrow Creek, meet the townsfolk and follow the trail of a burned homestead in an open-world western.",
+      "play_url": "https://dustfalls.netlify.app/",
+      "source_url": "https://github.com/webKing021/dustfall",
+      "likes_source_url": "https://github.com/webKing021/dustfall",
+      "found_via": "GitHub",
+      "found_via_network": "github",
+      "author": "webKing021",
+      "remote_likes": 7,
+      "comments": [],
+      "likes_source": "github",
+      "likes_checked": "2026-12-30",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "fable-5.2",
+      "made_with_source": "https://github.com/webKing021/dustfall",
+      "model_attribution": {
+        "name": "Fable 5.2",
+        "url": "https://github.com/webKing021/dustfall",
+        "verified": true
+      },
+      "tags": [
+        "adventure",
+        "screenshots"
+      ],
+      "screenshot_score": 7,
+      "checked_at": "2026-12-30",
+      "check_result": "working",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "screenshots": [
+        {
+          "path": "screenshots/dustfall-1.jpg"
+        },
+        {
+          "path": "screenshots/dustfall-2.jpg"
+        },
+        {
+          "path": "screenshots/dustfall-3.jpg"
+        },
+        {
+          "path": "screenshots/dustfall-4.jpg"
+        },
+        {
+          "path": "screenshots/dustfall-5.jpg"
+        }
+      ],
+      "screenshot_path": "screenshots/dustfall-1.jpg",
+      "screenshot_score_notes": "Rated from five gameplay screenshots. Western scenery, distinct silhouettes and a readable frontier map. Opening mission shown.",
+      "added_at": "2026-12-29T21:19:29.886473Z"
     }
   ],
   "totals": {
-    "count": 968,
+    "count": 974,
     "made_with": {
       "unknown": 420,
       "opus-5.5": 346,
-      "astra": 144,
+      "astra": 145,
       "sonnet-5.5": 12,
       "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 2,
-      "opus-5.6": 27,
-      "fable-5.2": 1,
+      "opus-5.6": 30,
+      "fable-5.2": 3,
       "fable-5.1": 1,
       "fable": 1
     }
