@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "scoring_rubric": "screenshot_score 1-10: visual clarity, composition, how well the still shows the game, production polish. NOT gameplay quality.",
   "games": [
     {
@@ -307,7 +307,7 @@
         }
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "check_result": "working",
       "tags": [
         "shooter",
@@ -1673,7 +1673,7 @@
       "page_url": "https://sangoku.tokyoaivisuals.club/",
       "iframe": true,
       "iframe_block_reason": null,
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "check_result": "working",
       "tags": [
         "cards"
@@ -4938,7 +4938,7 @@
       "tags": [
         "soonlab"
       ],
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "check_result": "wrapper_only",
       "play_url_note": "SoonLab wrapper page: banners, then Play Now starts the game",
       "check_note": "Igor marked broken; loads only inside soonlab page with promo popups"
@@ -6242,7 +6242,7 @@
       "tags": [
         "mobile"
       ],
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "check_result": "working"
     },
     {
@@ -7649,7 +7649,7 @@
           "created_at": "2026-10-01T03:03:31Z"
         }
       ],
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "check_result": "broken",
       "tags": [
         "2-player"
@@ -7821,7 +7821,7 @@
           "notes": "Synthwave canyon HUD with score/hull/missiles — in-game title screen."
         }
       ],
-      "checked_at": "2026-11-10",
+      "checked_at": "2026-12-31",
       "check_result": "working",
       "tags": [
         "shooter"
@@ -10095,7 +10095,7 @@
       ],
       "screenshot_score": 4.0,
       "screenshot_score_notes": "Isometric snowy Devias scene with a winged hero, monsters and full hotbar is unmistakably MU Online, though textures are low-res and the HUD is cluttered. | report: Igor marked broken; page loads to LOG IN / PLAY NOW, account needed to play (2026-11-01)",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "check_result": "timeout",
       "requires_login": true,
       "tags": [
@@ -13036,7 +13036,7 @@
       "screenshot_score": 8.3,
       "screenshot_score_notes": "Hearthstone-like board with hero portraits, minions and a hand of cards inside a purple phone frame; recognisable, but small and framed. | admin: Igor set 8.3 on 2026-11-22 (bot score was 6)",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "check_result": "timeout",
       "tags": [
         "cards"
@@ -14150,7 +14150,7 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "needs_isolation": true,
       "play_url_note": "Open in Chrome; crashes in the in-app browser",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "check_result": "timeout",
       "engine_detail": "Ryft"
     },
@@ -16463,7 +16463,7 @@
         }
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "check_result": "timeout"
     },
     {
@@ -26700,7 +26700,7 @@
         "rec"
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "check_result": "broken"
     },
     {
@@ -26810,8 +26810,8 @@
       "first_seen": "2026-10-15T01:30:00.000Z",
       "last_seen": "2026-10-15T01:30:00.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-11-08",
-      "check_result": "working",
+      "checked_at": "2026-12-31",
+      "check_result": "wrapper_only",
       "tags": [
         "racing"
       ]
@@ -42782,7 +42782,9 @@
       "first_seen": "2026-10-21T14:09:27.000Z",
       "last_seen": "2026-10-21T14:09:27.000Z",
       "catalog_source_url": "https://github.com/SubmitGame/awesome-decomp-games",
-      "engine_detail": "CTR decompilation (Emscripten)"
+      "engine_detail": "CTR decompilation (Emscripten)",
+      "checked_at": "2026-12-31",
+      "check_result": "working"
     },
     {
       "id": "opensro",
@@ -42837,7 +42839,9 @@
       "last_seen": "2026-10-21T14:11:30.000Z",
       "catalog_source_url": "https://github.com/SubmitGame/awesome-decomp-games",
       "page_url": "https://opensro.online/",
-      "engine_detail": "WebGPU client + Go server"
+      "engine_detail": "WebGPU client + Go server",
+      "checked_at": "2026-12-31",
+      "check_result": "timeout"
     },
     {
       "id": "celeste-wasm",
@@ -42901,7 +42905,9 @@
       "first_seen": "2026-10-21T14:11:30.000Z",
       "last_seen": "2026-10-21T14:11:30.000Z",
       "catalog_source_url": "https://github.com/SubmitGame/awesome-decomp-games",
-      "engine_detail": ".NET 9 WebAssembly (FNA)"
+      "engine_detail": ".NET 9 WebAssembly (FNA)",
+      "checked_at": "2026-12-31",
+      "check_result": "working"
     },
     {
       "id": "terraria-wasm",
@@ -43141,7 +43147,9 @@
       "first_seen": "2026-10-21T14:20:19.000Z",
       "last_seen": "2026-10-21T14:20:19.000Z",
       "catalog_source_url": "https://github.com/SubmitGame/awesome-decomp-games",
-      "engine_detail": "PS2 Web Recomp (WebGPU)"
+      "engine_detail": "PS2 Web Recomp (WebGPU)",
+      "checked_at": "2026-12-31",
+      "check_result": "working"
     },
     {
       "id": "battle-drones",
@@ -43333,7 +43341,9 @@
       ],
       "first_seen": "2026-10-22T07:00:00.000Z",
       "last_seen": "2026-10-22T07:00:00.000Z",
-      "published_at": "2026-10-20T19:43:22Z"
+      "published_at": "2026-10-20T19:43:22Z",
+      "checked_at": "2026-12-31",
+      "check_result": "wrapper_only"
     },
     {
       "id": "momiji-lake",
@@ -43503,7 +43513,9 @@
       "tags": [
         "cozy",
         "simulation"
-      ]
+      ],
+      "checked_at": "2026-12-31",
+      "check_result": "working"
     },
     {
       "id": "rolling-republic",
@@ -43561,7 +43573,9 @@
       ],
       "first_seen": "2026-10-22T07:00:00.000Z",
       "last_seen": "2026-10-22T07:00:00.000Z",
-      "published_at": "2026-10-21T23:05:50Z"
+      "published_at": "2026-10-21T23:05:50Z",
+      "checked_at": "2026-12-31",
+      "check_result": "wrapper_only"
     },
     {
       "id": "panache",
@@ -43633,7 +43647,9 @@
       ],
       "first_seen": "2026-10-22T07:00:00.000Z",
       "last_seen": "2026-10-22T07:00:00.000Z",
-      "published_at": "2026-10-21T14:07:57Z"
+      "published_at": "2026-10-21T14:07:57Z",
+      "checked_at": "2026-12-31",
+      "check_result": "timeout"
     },
     {
       "id": "chulk-runner",
@@ -43824,7 +43840,9 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "tags": [
         "platformer"
-      ]
+      ],
+      "checked_at": "2026-12-31",
+      "check_result": "timeout"
     },
     {
       "id": "lumoria",
@@ -44014,7 +44032,9 @@
       "tags": [
         "mmo",
         "rpg"
-      ]
+      ],
+      "checked_at": "2026-12-31",
+      "check_result": "wrapper_only"
     },
     {
       "id": "vanai",
@@ -44209,7 +44229,9 @@
       "last_seen": "2026-10-22T07:00:00.000Z",
       "published_at": "2026-10-21T21:32:14Z",
       "page_url": "https://www.vanaiworld.com/",
-      "iframe_block_reason": null
+      "iframe_block_reason": null,
+      "checked_at": "2026-12-31",
+      "check_result": "working"
     },
     {
       "id": "star-hop",
@@ -44307,7 +44329,9 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "tags": [
         "arcade"
-      ]
+      ],
+      "checked_at": "2026-12-31",
+      "check_result": "working"
     },
     {
       "id": "pumpkin-patch-smash",
@@ -44496,7 +44520,9 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "page_url": "https://mobicat.itch.io/pumpkin-patch-smash",
       "embed_url": "",
-      "play_url_note": "itch embed 404 on 2026-11-11 and no web player found on the itch page; play_url kept (candidate for removal if still no web build)"
+      "play_url_note": "itch embed 404 on 2026-11-11 and no web player found on the itch page; play_url kept (candidate for removal if still no web build)",
+      "checked_at": "2026-12-31",
+      "check_result": "wrapper_only"
     },
     {
       "id": "spellblunder",
@@ -44573,7 +44599,9 @@
       "tags": [
         "adventure",
         "multiplayer"
-      ]
+      ],
+      "checked_at": "2026-12-31",
+      "check_result": "timeout"
     },
     {
       "id": "shuriken-slam-jam",
@@ -44631,7 +44659,9 @@
       "last_seen": "2026-10-22T07:00:00.000Z",
       "published_at": "2026-10-21T08:28:27Z",
       "page_url": "https://groowl.itch.io/shuriken-slam-jam-demo",
-      "embed_url": "https://html-classic.itch.zone/html/20084939/index.html?v=1793138285"
+      "embed_url": "https://html-classic.itch.zone/html/20084939/index.html?v=1793138285",
+      "checked_at": "2026-12-31",
+      "check_result": "working"
     },
     {
       "id": "granny-vs-rent",
@@ -45613,7 +45643,11 @@
       "first_seen": "2026-10-23T07:00:00.000Z",
       "last_seen": "2026-10-23T07:00:00.000Z",
       "published_at": "2026-10-22T15:17:52Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "sandbox",
+        "demo"
+      ]
     },
     {
       "id": "sphere-of-doom",
@@ -45749,7 +45783,11 @@
       ],
       "first_seen": "2026-10-24T07:00:00.000Z",
       "last_seen": "2026-10-24T07:00:00.000Z",
-      "published_at": "2026-10-23T01:59:47Z"
+      "published_at": "2026-10-23T01:59:47Z",
+      "tags": [
+        "strategy",
+        "multiplayer"
+      ]
     },
     {
       "id": "tap-tavern",
@@ -45830,7 +45868,10 @@
       ],
       "first_seen": "2026-10-24T07:00:00.000Z",
       "last_seen": "2026-10-24T07:00:00.000Z",
-      "published_at": "2026-10-23T20:20:24Z"
+      "published_at": "2026-10-23T20:20:24Z",
+      "tags": [
+        "multiplayer"
+      ]
     },
     {
       "id": "reflow-repair-shop",
@@ -45926,7 +45967,10 @@
       "first_seen": "2026-10-24T07:00:00.000Z",
       "last_seen": "2026-10-24T07:00:00.000Z",
       "published_at": "2026-10-23T14:25:52Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "cards"
+      ]
     },
     {
       "id": "bathed-in-blood",
@@ -45993,7 +46037,10 @@
       ],
       "first_seen": "2026-10-24T07:00:00.000Z",
       "last_seen": "2026-10-24T07:00:00.000Z",
-      "published_at": "2026-10-23T21:59:42Z"
+      "published_at": "2026-10-23T21:59:42Z",
+      "tags": [
+        "rpg"
+      ]
     },
     {
       "id": "scoville",
@@ -46038,7 +46085,11 @@
       "comments": [],
       "first_seen": "2026-10-24T07:00:00.000Z",
       "last_seen": "2026-10-24T07:00:00.000Z",
-      "published_at": "2026-10-23T21:09:47Z"
+      "published_at": "2026-10-23T21:09:47Z",
+      "tags": [
+        "shooter",
+        "multiplayer"
+      ]
     },
     {
       "id": "genex-morrowind-start-scene",
@@ -46289,7 +46340,11 @@
       "first_seen": "2026-10-24T07:00:00.000Z",
       "last_seen": "2026-10-24T07:00:00.000Z",
       "published_at": "2026-10-23T17:40:37.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "co-op",
+        "multiplayer"
+      ]
     },
     {
       "id": "stygian-j-ball",
@@ -46820,7 +46875,11 @@
       "first_seen": "2026-10-25T07:00:00.000Z",
       "last_seen": "2026-10-25T07:00:00.000Z",
       "published_at": "2026-10-24T19:59:11Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "runner",
+        "rhythm"
+      ]
     },
     {
       "id": "fruity-frank",
@@ -47169,7 +47228,10 @@
       "published_at": "2026-10-24T23:30:48Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "checked_at": "2026-11-12",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "simulation"
+      ]
     },
     {
       "id": "age-of-iteration",
@@ -47367,7 +47429,11 @@
       "last_seen": "2026-10-25T07:00:00.000Z",
       "published_at": "2026-10-24T01:38:47Z",
       "checked_at": "2026-11-12",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "sports",
+        "strategy"
+      ]
     },
     {
       "id": "voxel-empires",
@@ -47411,7 +47477,10 @@
       "first_seen": "2026-10-25T07:00:00.000Z",
       "last_seen": "2026-10-25T07:00:00.000Z",
       "published_at": "2026-10-24T20:37:42Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "strategy"
+      ]
     },
     {
       "id": "naville",
@@ -47610,7 +47679,10 @@
       "first_seen": "2026-10-25T07:00:00.000Z",
       "last_seen": "2026-10-25T07:00:00.000Z",
       "published_at": "2026-10-24T01:04:10.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "simulation"
+      ]
     },
     {
       "id": "kick-the-buddy-3d",
@@ -47679,7 +47751,10 @@
       "first_seen": "2026-10-25T07:00:00.000Z",
       "last_seen": "2026-10-25T07:00:00.000Z",
       "published_at": "2026-10-24T14:46:31.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "sandbox"
+      ]
     },
     {
       "id": "dino-ragdoll-3d",
@@ -47733,7 +47808,10 @@
       ],
       "first_seen": "2026-10-25T07:00:00.000Z",
       "last_seen": "2026-10-25T07:00:00.000Z",
-      "published_at": "2026-10-24T22:41:09.000Z"
+      "published_at": "2026-10-24T22:41:09.000Z",
+      "tags": [
+        "runner"
+      ]
     },
     {
       "id": "sprout-squad",
@@ -47917,7 +47995,10 @@
       "first_seen": "2026-10-25T07:00:00.000Z",
       "last_seen": "2026-10-25T07:00:00.000Z",
       "published_at": "2026-10-24T10:41:44.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "runner"
+      ]
     },
     {
       "id": "cyberpunk-2077",
@@ -54079,7 +54160,7 @@
       "published_at": "2026-10-26T23:17:52.000Z",
       "author_note": "Poster @prodsystems_ shared it; the creator is described only as a solo developer in Korea.",
       "tags": [],
-      "checked_at": "2026-12-30",
+      "checked_at": "2026-12-31",
       "check_result": "working"
     },
     {
@@ -69284,7 +69365,7 @@
       "screenshot_path": "videos/storm-game.jpg",
       "screenshot_score": 8.2,
       "screenshot_score_notes": "multi-frame: jets dogfighting over a neon city at dusk, canyon flight, snowy mountain run and carrier deck; flashy effects and readable HUD. Rated from 5 frames across the creator clip.",
-      "checked_at": "2026-12-18",
+      "checked_at": "2026-12-31",
       "check_result": "working",
       "added_at": "2026-12-18",
       "first_seen": "2026-12-18",
@@ -77604,10 +77685,331 @@
       "screenshot_path": "screenshots/dustfall-1.jpg",
       "screenshot_score_notes": "Rated from five gameplay screenshots. Western scenery, distinct silhouettes and a readable frontier map. Opening mission shown.",
       "added_at": "2026-12-29T21:19:29.886473Z"
+    },
+    {
+      "id": "nyc-overworld",
+      "title": "NYC Overworld",
+      "description": "Explore Manhattan on foot, catch the subway or drive across town in a pixel-art recreation of New York.",
+      "play_url": "https://nycoverworld.volkopat.me",
+      "source_url": "https://news.ycombinator.com/item?id=51065080",
+      "likes_source_url": "https://news.ycombinator.com/item?id=51065080",
+      "found_via": "Hacker News",
+      "found_via_network": "hn",
+      "author": "volkopat2",
+      "remote_likes": 25,
+      "comments": [
+        {
+          "author": "wolvoleo",
+          "url": "https://news.ycombinator.com/item?id=51066913",
+          "text": "Hmm it looks good but didn't work on mobile. Text is absolutely tiny and it doesn't support touch controls. I'll try it later on the PC"
+        },
+        {
+          "author": "volkopat2",
+          "url": "https://news.ycombinator.com/item?id=51067168",
+          "text": "Yeah it’s designed for keyboard and mouse, touch controls was implemented but I found it quite laggy.\nPart of my todo list is this and Brooklyn, Queens and Bronx"
+        },
+        {
+          "author": "ChaseRensberger",
+          "url": "https://news.ycombinator.com/item?id=51066938",
+          "text": "this is super cool!"
+        },
+        {
+          "author": "zug_zug",
+          "url": "https://news.ycombinator.com/item?id=51068742",
+          "text": "Cool little concept, voxel based gta. Has potential with a lot more effort, but as it is definitely worth a few minutes of attention"
+        },
+        {
+          "author": "gavmor",
+          "url": "https://news.ycombinator.com/item?id=51069016",
+          "text": "I wonder what sort of economics/psychology/relationships/plot AI is feasible, as well as vehicles and destructive terrain."
+        },
+        {
+          "author": "volkopat2",
+          "url": "https://news.ycombinator.com/item?id=51074950",
+          "text": "The crazy thing about this was that claude was good at getting the NPC behavior and dialogue relevant to the setting and theme of the game as well as NYC slang. Its only going to get better."
+        },
+        {
+          "author": "ramesh31",
+          "url": "https://news.ycombinator.com/item?id=51069045",
+          "text": "It's one of the most curious things you realize about New York, that for a place of such consequence to be found in every square inch of every street in Manhattan, nonetheless it's really not that big of a place, and can be completely known. When I moved there I bought an e-bike and spent a summer doing DoorDash for the fun of it up and down every neighborhood on the island. Learning New York at the street by street level as an American who grew up with the city in their collective cultural context as this ephemeral fantastic place is an amazing experience, and it's a knowledge set that will help orient you for the rest of your life with any kind of reference to it. New York serves as a sort of cultural compass that people orient to and relate over more than anywhere else."
+        },
+        {
+          "author": "volkopat2",
+          "url": "https://news.ycombinator.com/item?id=51074973",
+          "text": "Its definitely a city where I have a love-hate relationship kind of a vibe but I wouldn't go anywhere else!"
+        },
+        {
+          "author": "blincoln",
+          "url": "https://news.ycombinator.com/item?id=51076874",
+          "text": "That must have been an amazing experience. I've visited Manhattan three or four times, and it's the only place I've ever been where just about any direction I looked, from any vantage point, I recognized the view (or at least elements of the view) from a film or television.\nMost cities have the few photogenic areas that show up over and overin entertainment."
+        },
+        {
+          "author": "janpot",
+          "url": "https://news.ycombinator.com/item?id=51069824",
+          "text": "Cool, I'm actually working on a similar thing, GTA2 but for the town I grew up in. https://isoblaasveld.potoms-jan.workers.dev/"
+        },
+        {
+          "author": "fernloop",
+          "url": "https://news.ycombinator.com/item?id=51076885",
+          "text": "I moved out of New York this year and I miss it so much. I loved playing your game and walking passed my old apartment building."
+        },
+        {
+          "author": "millarwells21",
+          "url": "https://news.ycombinator.com/item?id=51085595",
+          "text": "With about 41,000 buildings at 1:1, are you streaming the city in chunks and merging the footprints per chunk, or keeping instanced geometry around? The fence and pool wall problems sound like the usual mismatch where OSM barriers are lines rather than polygons, so they need a separate collision pass from the extruded buildings. Before adding the other boroughs, a floating origin would probably help too, since Manhattan alone is already around 20 km from the Battery to 155th."
+        },
+        {
+          "author": "wojo1086",
+          "url": "https://news.ycombinator.com/item?id=51094168",
+          "text": "Awesome stuff!"
+        }
+      ],
+      "likes_source": "hn",
+      "likes_checked": "2026-12-31",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://news.ycombinator.com/item?id=51065080",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://news.ycombinator.com/item?id=51065080",
+        "verified": true
+      },
+      "tags": [
+        "sandbox",
+        "simulation"
+      ],
+      "screenshot_score": 8.5,
+      "checked_at": "2026-12-31",
+      "check_result": "working",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "video_source_url": "https://nycoverworld.volkopat.me/share/clip.mp4",
+      "video_path": "videos/nyc-overworld.mp4",
+      "video_poster": "videos/nyc-overworld.jpg",
+      "videos": [
+        {
+          "path": "videos/nyc-overworld.mp4",
+          "source": "creator"
+        }
+      ],
+      "video_source": "creator",
+      "screenshot_path": "videos/nyc-overworld.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Distinct city blocks, rainy neon streets, moving cars and detailed subway interiors.",
+      "added_at": "2026-12-30T21:07:15.731634Z",
+      "published_at": "2026-12-26T18:58:43.000Z"
+    },
+    {
+      "id": "llm-knight-test",
+      "title": "Sokol Knight",
+      "description": "Switch between a knight, samurai and zombie, swap gear and try combos in an arena full of sparring characters.",
+      "play_url": "https://floooh.github.io/llm-knight-test/",
+      "source_url": "https://github.com/floooh/llm-knight-test",
+      "likes_source_url": "https://github.com/floooh/llm-knight-test",
+      "found_via": "GitHub",
+      "found_via_network": "github",
+      "author": "floooh",
+      "remote_likes": 6,
+      "comments": [],
+      "likes_source": "github",
+      "likes_checked": "2026-12-31",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://github.com/floooh/llm-knight-test",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://github.com/floooh/llm-knight-test",
+        "verified": true
+      },
+      "tags": [
+        "sandbox",
+        "fighting",
+        "demo",
+        "screenshots"
+      ],
+      "screenshot_score": 7.5,
+      "checked_at": "2026-12-31",
+      "check_result": "working",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "screenshots": [
+        {
+          "path": "screenshots/llm-knight-test-1.jpg"
+        },
+        {
+          "path": "screenshots/llm-knight-test-2.jpg"
+        },
+        {
+          "path": "screenshots/llm-knight-test-3.jpg"
+        },
+        {
+          "path": "screenshots/llm-knight-test-4.jpg"
+        },
+        {
+          "path": "screenshots/llm-knight-test-5.jpg"
+        }
+      ],
+      "screenshot_path": "screenshots/llm-knight-test-1.jpg",
+      "screenshot_score_notes": "Rated from all 5 gameplay screenshots. Bright armor and readable poses across solo and crowd scenes. The small control legend competes with the action.",
+      "added_at": "2026-12-30T21:06:33.847705Z"
+    },
+    {
+      "id": "fallstar",
+      "title": "Fallstar",
+      "description": "Launch a pinball into a star chart, light eight stars and shoot for the center to advance to the next night.",
+      "play_url": "https://spark.charbos.com/fallstar/",
+      "source_url": "https://github.com/Charbo23/fallstar",
+      "likes_source_url": "https://github.com/Charbo23/fallstar",
+      "found_via": "GitHub",
+      "found_via_network": "github",
+      "author": "Charbo23",
+      "remote_likes": 8,
+      "comments": [],
+      "likes_source": "github",
+      "likes_checked": "2026-12-31",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://github.com/Charbo23/fallstar",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://github.com/Charbo23/fallstar",
+        "verified": true
+      },
+      "tags": [
+        "arcade",
+        "screenshots",
+        "chinese"
+      ],
+      "screenshot_score": 6.5,
+      "checked_at": "2026-12-31",
+      "check_result": "working",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "screenshots": [
+        {
+          "path": "screenshots/fallstar-1.jpg"
+        },
+        {
+          "path": "screenshots/fallstar-2.jpg"
+        },
+        {
+          "path": "screenshots/fallstar-3.jpg"
+        },
+        {
+          "path": "screenshots/fallstar-4.jpg"
+        },
+        {
+          "path": "screenshots/fallstar-5.jpg"
+        }
+      ],
+      "screenshot_path": "screenshots/fallstar-1.jpg",
+      "screenshot_score_notes": "Rated from all 5 gameplay screenshots. Warm orbit trails and brass flippers on a dark celestial table. Chinese-only launch instructions and scoring help impede play. | Chinese-only essential controls or instructions (-1 point)",
+      "added_at": "2026-12-30T21:06:33.847705Z"
+    },
+    {
+      "id": "the-longest-night",
+      "title": "The Longest Night",
+      "description": "Dodge the crook, time your guard and counter Santa in a snow-covered courtyard. Practice phases separately before the full fight.",
+      "play_url": "https://imaginativeprompting.com/santa/the-longest-night/game/",
+      "source_url": "https://github.com/Imaginative-Prompting/santa-boss-fights",
+      "likes_source_url": "https://github.com/Imaginative-Prompting/santa-boss-fights",
+      "found_via": "GitHub",
+      "found_via_network": "github",
+      "author": "Imaginative-Prompting",
+      "remote_likes": 12,
+      "comments": [],
+      "likes_source": "github",
+      "likes_checked": "2026-12-31",
+      "browser_playable": true,
+      "iframe": false,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://github.com/Imaginative-Prompting/santa-boss-fights",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://github.com/Imaginative-Prompting/santa-boss-fights",
+        "verified": true
+      },
+      "tags": [
+        "fighting"
+      ],
+      "screenshot_score": 8.5,
+      "checked_at": "2026-12-31",
+      "check_result": "working",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "page_url": "https://imaginativeprompting.com/santa/the-longest-night/",
+      "video_source_url": "https://media.imaginativeprompting.com/0ac40fd1729fdc39109d47b2b9ce88c1.mp4",
+      "video_path": "videos/the-longest-night.mp4",
+      "video_poster": "videos/the-longest-night.jpg",
+      "videos": [
+        {
+          "path": "videos/the-longest-night.mp4",
+          "source": "creator"
+        }
+      ],
+      "video_source": "creator",
+      "screenshot_path": "videos/the-longest-night.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Snowy footprints, red attack cues and candlelit buildings make the duel easy to follow.",
+      "added_at": "2026-12-30T21:06:33.847705Z"
+    },
+    {
+      "id": "cloud-surfer",
+      "title": "Cloud Surfer",
+      "description": "Ride a board across the clouds, carve between hazards and jump the gaps to stay ahead of the storm.",
+      "play_url": "https://cloud-surfer-orcin.vercel.app",
+      "source_url": "https://github.com/mmswi/cloud-surfer",
+      "likes_source_url": "https://github.com/mmswi/cloud-surfer",
+      "found_via": "GitHub",
+      "found_via_network": "github",
+      "author": "mmswi",
+      "remote_likes": 3,
+      "comments": [],
+      "likes_source": "github",
+      "likes_checked": "2026-12-31",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://github.com/mmswi/cloud-surfer",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://github.com/mmswi/cloud-surfer",
+        "verified": true
+      },
+      "tags": [
+        "runner",
+        "screenshots"
+      ],
+      "screenshot_score": 6.5,
+      "checked_at": "2026-12-31",
+      "check_result": "working",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "screenshots": [
+        {
+          "path": "screenshots/cloud-surfer-1.jpg"
+        },
+        {
+          "path": "screenshots/cloud-surfer-2.jpg"
+        },
+        {
+          "path": "screenshots/cloud-surfer-3.jpg"
+        },
+        {
+          "path": "screenshots/cloud-surfer-4.jpg"
+        },
+        {
+          "path": "screenshots/cloud-surfer-5.jpg"
+        }
+      ],
+      "screenshot_path": "screenshots/cloud-surfer-1.jpg",
+      "screenshot_score_notes": "Rated from all 5 gameplay screenshots. Readable distance counter and warm sunset lighting. The distant scenery stays soft and the sponsor panel takes up space.",
+      "added_at": "2026-12-30T21:06:33.847705Z"
     }
   ],
   "totals": {
-    "count": 974,
+    "count": 979,
     "made_with": {
       "unknown": 420,
       "opus-5.5": 346,
@@ -77616,7 +78018,7 @@
       "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 2,
-      "opus-5.6": 30,
+      "opus-5.6": 35,
       "fable-5.2": 3,
       "fable-5.1": 1,
       "fable": 1
