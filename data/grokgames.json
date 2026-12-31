@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "scoring_rubric": "screenshot_score 1-10: visual clarity, composition, how well the still shows the game, production polish. NOT gameplay quality.",
   "games": [
     {
@@ -307,7 +307,7 @@
         }
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "check_result": "working",
       "tags": [
         "shooter",
@@ -1673,7 +1673,7 @@
       "page_url": "https://sangoku.tokyoaivisuals.club/",
       "iframe": true,
       "iframe_block_reason": null,
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "check_result": "working",
       "tags": [
         "cards"
@@ -4938,7 +4938,7 @@
       "tags": [
         "soonlab"
       ],
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "check_result": "wrapper_only",
       "play_url_note": "SoonLab wrapper page: banners, then Play Now starts the game",
       "check_note": "Igor marked broken; loads only inside soonlab page with promo popups"
@@ -5852,7 +5852,7 @@
           "created_at": "2026-09-29T20:07:18Z"
         }
       ],
-      "checked_at": "2026-11-01",
+      "checked_at": "2027-01-01",
       "check_result": "working",
       "tags": [
         "shooter",
@@ -6242,7 +6242,7 @@
       "tags": [
         "mobile"
       ],
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "check_result": "working"
     },
     {
@@ -6296,8 +6296,8 @@
       "comment_count": 0,
       "likes_checked": "2026-10-12",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-11-05",
-      "check_result": "working",
+      "checked_at": "2027-01-01",
+      "check_result": "broken",
       "needs_isolation": true,
       "play_url_note": "Open in Chrome; crashes in the in-app browser",
       "check_note": "loads in headless desktop, mobile and Android WebView UA (48 MB assets, rotate prompt on phones); no crash reproduced headless; Igor report 2026-10-31",
@@ -7649,7 +7649,7 @@
           "created_at": "2026-10-01T03:03:31Z"
         }
       ],
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "check_result": "broken",
       "tags": [
         "2-player"
@@ -7821,7 +7821,7 @@
           "notes": "Synthwave canyon HUD with score/hull/missiles — in-game title screen."
         }
       ],
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "check_result": "working",
       "tags": [
         "shooter"
@@ -10095,7 +10095,7 @@
       ],
       "screenshot_score": 4.0,
       "screenshot_score_notes": "Isometric snowy Devias scene with a winged hero, monsters and full hotbar is unmistakably MU Online, though textures are low-res and the HUD is cluttered. | report: Igor marked broken; page loads to LOG IN / PLAY NOW, account needed to play (2026-11-01)",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "check_result": "timeout",
       "requires_login": true,
       "tags": [
@@ -13036,7 +13036,7 @@
       "screenshot_score": 8.3,
       "screenshot_score_notes": "Hearthstone-like board with hero portraits, minions and a hand of cards inside a purple phone frame; recognisable, but small and framed. | admin: Igor set 8.3 on 2026-11-22 (bot score was 6)",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "check_result": "timeout",
       "tags": [
         "cards"
@@ -14150,7 +14150,7 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "needs_isolation": true,
       "play_url_note": "Open in Chrome; crashes in the in-app browser",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "check_result": "timeout",
       "engine_detail": "Ryft"
     },
@@ -16463,7 +16463,7 @@
         }
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "check_result": "timeout"
     },
     {
@@ -26700,7 +26700,7 @@
         "rec"
       ],
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "check_result": "broken"
     },
     {
@@ -26810,8 +26810,8 @@
       "first_seen": "2026-10-15T01:30:00.000Z",
       "last_seen": "2026-10-15T01:30:00.000Z",
       "video_note": "trimmed to 30s (2026-10-26)",
-      "checked_at": "2026-12-31",
-      "check_result": "wrapper_only",
+      "checked_at": "2027-01-01",
+      "check_result": "timeout",
       "tags": [
         "racing"
       ]
@@ -40506,7 +40506,7 @@
       "tags": [
         "playgama"
       ],
-      "checked_at": "2026-12-29",
+      "checked_at": "2027-01-01",
       "check_result": "broken"
     },
     {
@@ -44736,7 +44736,9 @@
       ],
       "first_seen": "2026-10-22T07:00:00.000Z",
       "last_seen": "2026-10-22T07:00:00.000Z",
-      "published_at": "2026-10-21T16:20:24Z"
+      "published_at": "2026-10-21T16:20:24Z",
+      "checked_at": "2027-01-01",
+      "check_result": "wrapper_only"
     },
     {
       "id": "le-final-boss",
@@ -44791,7 +44793,9 @@
       "published_at": "2026-10-21T19:46:15Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "page_url": "https://brennor123.itch.io/le-final-boss",
-      "embed_url": "https://html-classic.itch.zone/html/19919874/index.html?v=1792568142"
+      "embed_url": "https://html-classic.itch.zone/html/19919874/index.html?v=1792568142",
+      "checked_at": "2027-01-01",
+      "check_result": "timeout"
     },
     {
       "id": "haunted-house-remastered",
@@ -44875,7 +44879,9 @@
       "first_seen": "2026-10-22T07:00:00.000Z",
       "last_seen": "2026-10-22T07:00:00.000Z",
       "published_at": "2026-10-21T13:24:06Z",
-      "engine_detail": "Pyodide"
+      "engine_detail": "Pyodide",
+      "checked_at": "2027-01-01",
+      "check_result": "wrapper_only"
     },
     {
       "id": "just-one-more",
@@ -45000,7 +45006,9 @@
       "published_at": "2026-10-20T21:44:41Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "page_url": "https://goktug-sugar.itch.io/just-one-more",
-      "embed_url": "https://html-classic.itch.zone/html/19909974-2174727/index.html?v=1792558976"
+      "embed_url": "https://html-classic.itch.zone/html/19909974-2174727/index.html?v=1792558976",
+      "checked_at": "2027-01-01",
+      "check_result": "working"
     },
     {
       "id": "wake-word-almost-home",
@@ -45049,7 +45057,9 @@
       "last_seen": "2026-10-22T07:00:00.000Z",
       "published_at": "2026-10-21T19:27:55Z",
       "page_url": "https://redrakam.itch.io/wake-word-almost-home",
-      "embed_url": "https://html-classic.itch.zone/html/20237418/index.html?v=1793645511"
+      "embed_url": "https://html-classic.itch.zone/html/20237418/index.html?v=1793645511",
+      "checked_at": "2027-01-01",
+      "check_result": "working"
     },
     {
       "id": "pyrenees-chess",
@@ -45100,7 +45110,9 @@
       "last_seen": "2026-10-22T07:00:00.000Z",
       "published_at": "2026-10-21T04:55:28Z",
       "page_url": "https://mdawg74.itch.io/pyrenees-chess",
-      "embed_url": "https://html-classic.itch.zone/html/19918728-2257505/index.html?v=1793412478"
+      "embed_url": "https://html-classic.itch.zone/html/19918728-2257505/index.html?v=1793412478",
+      "checked_at": "2027-01-01",
+      "check_result": "working"
     },
     {
       "id": "gridline",
@@ -45167,7 +45179,9 @@
       "last_seen": "2026-10-22T07:00:00.000Z",
       "published_at": "2026-10-21T22:43:23Z",
       "page_url": "https://jackdamnielz.itch.io/gridline",
-      "embed_url": "https://html-classic.itch.zone/html/19936105/index.html?v=1792622525"
+      "embed_url": "https://html-classic.itch.zone/html/19936105/index.html?v=1792622525",
+      "checked_at": "2027-01-01",
+      "check_result": "working"
     },
     {
       "id": "unwritten-meridian",
@@ -45222,7 +45236,9 @@
       "last_seen": "2026-10-22T07:00:00.000Z",
       "published_at": "2026-10-21T10:26:43Z",
       "page_url": "https://sihlem.itch.io/unwritten-meridian",
-      "embed_url": "https://html-classic.itch.zone/html/19806880/index.html?v=1792178298"
+      "embed_url": "https://html-classic.itch.zone/html/19806880/index.html?v=1792178298",
+      "checked_at": "2027-01-01",
+      "check_result": "working"
     },
     {
       "id": "true82",
@@ -45275,7 +45291,9 @@
       "comments": [],
       "first_seen": "2026-10-22T07:00:00.000Z",
       "last_seen": "2026-10-22T07:00:00.000Z",
-      "published_at": "2026-10-20T22:37:13Z"
+      "published_at": "2026-10-20T22:37:13Z",
+      "checked_at": "2027-01-01",
+      "check_result": "wrapper_only"
     },
     {
       "id": "hypernova",
@@ -45346,7 +45364,9 @@
       "video_note": "trimmed to 30s (2026-10-26)",
       "tags": [
         "shooter"
-      ]
+      ],
+      "checked_at": "2027-01-01",
+      "check_result": "working"
     },
     {
       "id": "paozu-runner",
@@ -45419,7 +45439,9 @@
       "first_seen": "2026-10-23T07:00:00.000Z",
       "last_seen": "2026-10-24T07:00:00.000Z",
       "published_at": "2026-10-23T00:28:44.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "checked_at": "2027-01-01",
+      "check_result": "working"
     },
     {
       "id": "brag",
@@ -45478,7 +45500,9 @@
       "tags": [
         "multiplayer",
         "puzzle"
-      ]
+      ],
+      "checked_at": "2027-01-01",
+      "check_result": "wrapper_only"
     },
     {
       "id": "ictus",
@@ -45579,7 +45603,9 @@
       "published_at": "2026-10-22T13:00:58Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "page_url": "https://rom838.itch.io/ictus",
-      "embed_url": "https://html-classic.itch.zone/html/19977755/index.html?v=1792781049"
+      "embed_url": "https://html-classic.itch.zone/html/19977755/index.html?v=1792781049",
+      "checked_at": "2027-01-01",
+      "check_result": "broken"
     },
     {
       "id": "breakable-js",
@@ -45647,7 +45673,9 @@
       "tags": [
         "sandbox",
         "demo"
-      ]
+      ],
+      "checked_at": "2027-01-01",
+      "check_result": "wrapper_only"
     },
     {
       "id": "sphere-of-doom",
@@ -45696,7 +45724,9 @@
       "last_seen": "2026-10-23T07:00:00.000Z",
       "published_at": "2026-10-22T11:36:31Z",
       "page_url": "https://anyadahalor.itch.io/the-sphere-of-doom",
-      "embed_url": "https://html-classic.itch.zone/html/19883370/index.html?v=1792439740"
+      "embed_url": "https://html-classic.itch.zone/html/19883370/index.html?v=1792439740",
+      "checked_at": "2027-01-01",
+      "check_result": "working"
     },
     {
       "id": "orbital-empire",
@@ -48482,7 +48512,9 @@
       "first_seen": "2026-10-25T10:15:31.000Z",
       "last_seen": "2026-10-25T10:15:31.000Z",
       "catalog_source_url": "https://github.com/gamingnews5/awesome-decomp-games",
-      "engine_detail": "Terraria.exe on a custom WebAssembly host (game Worker + OPFS)"
+      "engine_detail": "Terraria.exe on a custom WebAssembly host (game Worker + OPFS)",
+      "checked_at": "2027-01-01",
+      "check_result": "broken"
     },
     {
       "id": "le-royaume-des-pepins",
@@ -48928,7 +48960,10 @@
       "first_seen": "2026-10-26T07:00:00.000Z",
       "last_seen": "2026-10-26T07:00:00.000Z",
       "published_at": "2026-10-24T09:32:08Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "runner"
+      ]
     },
     {
       "id": "vectorclad",
@@ -49079,7 +49114,10 @@
       "first_seen": "2026-10-26T07:00:00.000Z",
       "last_seen": "2026-10-26T07:00:00.000Z",
       "published_at": "2026-10-25T17:03:49Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "sandbox"
+      ]
     },
     {
       "id": "super-league",
@@ -49384,7 +49422,11 @@
       "published_at": "2026-10-25T07:21:32Z",
       "video_note": "trimmed to 30s (2026-10-26)",
       "page_url": "https://www.llmsaga.com/",
-      "iframe_block_reason": null
+      "iframe_block_reason": null,
+      "tags": [
+        "rpg",
+        "adventure"
+      ]
     },
     {
       "id": "hunt-protocol",
@@ -49535,7 +49577,11 @@
       "first_seen": "2026-10-26T07:00:00.000Z",
       "last_seen": "2026-10-26T07:00:00.000Z",
       "published_at": "2026-10-24T07:51:58Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "cards",
+        "multiplayer"
+      ]
     },
     {
       "id": "fish-or-die-2",
@@ -49691,7 +49737,11 @@
       "first_seen": "2026-10-26T07:00:00.000Z",
       "last_seen": "2026-10-26T07:00:00.000Z",
       "published_at": "2026-10-24T02:43:56Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "shooter",
+        "multiplayer"
+      ]
     },
     {
       "id": "hl2-kart",
@@ -49942,7 +49992,10 @@
       "first_seen": "2026-10-26T07:00:00.000Z",
       "last_seen": "2026-10-26T07:00:00.000Z",
       "published_at": "2026-10-23T17:06:24Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "simulation"
+      ]
     },
     {
       "id": "midnight-holdem-poker",
@@ -50417,7 +50470,10 @@
       "first_seen": "2026-10-26T07:00:00.000Z",
       "last_seen": "2026-10-26T07:00:00.000Z",
       "published_at": "2026-10-25T18:27:22.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "racing"
+      ]
     },
     {
       "id": "street-racer",
@@ -50465,7 +50521,10 @@
       "first_seen": "2026-10-26T07:00:00.000Z",
       "last_seen": "2026-10-26T07:00:00.000Z",
       "published_at": "2026-10-23T18:47:36.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "racing"
+      ]
     },
     {
       "id": "roadscythe",
@@ -50511,7 +50570,10 @@
       "first_seen": "2026-10-26T07:00:00.000Z",
       "last_seen": "2026-10-26T07:00:00.000Z",
       "published_at": "2026-10-25T08:53:12.000Z",
-      "video_note": "trimmed to 30s (2026-10-26)"
+      "video_note": "trimmed to 30s (2026-10-26)",
+      "tags": [
+        "racing"
+      ]
     },
     {
       "id": "dungeongame",
@@ -51216,7 +51278,10 @@
       "page_url": "https://project-apache.com/",
       "iframe_block_reason": null,
       "checked_at": "2026-11-12",
-      "check_result": "working"
+      "check_result": "working",
+      "tags": [
+        "shooter"
+      ]
     },
     {
       "id": "catcopter",
@@ -51464,7 +51529,10 @@
       ],
       "first_seen": "2026-10-27T09:00:00.000Z",
       "last_seen": "2026-10-27T09:00:00.000Z",
-      "published_at": "2026-10-26T19:21:23.000Z"
+      "published_at": "2026-10-26T19:21:23.000Z",
+      "tags": [
+        "fighting"
+      ]
     },
     {
       "id": "fandoom",
@@ -51574,7 +51642,10 @@
       ],
       "first_seen": "2026-10-27T09:00:00.000Z",
       "last_seen": "2026-10-27T09:00:00.000Z",
-      "published_at": "2026-10-26T13:24:21.000Z"
+      "published_at": "2026-10-26T13:24:21.000Z",
+      "tags": [
+        "adventure"
+      ]
     },
     {
       "id": "doodle-sports-day",
@@ -51635,7 +51706,10 @@
       ],
       "first_seen": "2026-10-27T09:00:00.000Z",
       "last_seen": "2026-10-27T09:00:00.000Z",
-      "published_at": "2026-10-26T00:25:26.000Z"
+      "published_at": "2026-10-26T00:25:26.000Z",
+      "tags": [
+        "sports"
+      ]
     },
     {
       "id": "kid-goku-beyond-the-clouds",
@@ -51726,7 +51800,10 @@
       ],
       "first_seen": "2026-10-27T09:00:00.000Z",
       "last_seen": "2026-10-27T09:00:00.000Z",
-      "published_at": "2026-10-26T07:24:27.000Z"
+      "published_at": "2026-10-26T07:24:27.000Z",
+      "tags": [
+        "runner"
+      ]
     },
     {
       "id": "world-of-claudecraft",
@@ -51871,7 +51948,11 @@
       ],
       "first_seen": "2026-10-28T09:00:00.000Z",
       "last_seen": "2026-10-28T09:00:00.000Z",
-      "published_at": "2026-10-27T18:18:36Z"
+      "published_at": "2026-10-27T18:18:36Z",
+      "tags": [
+        "mmo",
+        "multiplayer"
+      ]
     },
     {
       "id": "dogfighter-io",
@@ -54160,7 +54241,7 @@
       "published_at": "2026-10-26T23:17:52.000Z",
       "author_note": "Poster @prodsystems_ shared it; the creator is described only as a solo developer in Korea.",
       "tags": [],
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "check_result": "working"
     },
     {
@@ -69365,7 +69446,7 @@
       "screenshot_path": "videos/storm-game.jpg",
       "screenshot_score": 8.2,
       "screenshot_score_notes": "multi-frame: jets dogfighting over a neon city at dusk, canyon flight, snowy mountain run and carrier deck; flashy effects and readable HUD. Rated from 5 frames across the creator clip.",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "check_result": "working",
       "added_at": "2026-12-18",
       "first_seen": "2026-12-18",
@@ -69624,8 +69705,8 @@
       "screenshot_path": "videos/low-sun.jpg",
       "screenshot_score": 9.5,
       "screenshot_score_notes": "multi-frame: Five sampled frames show distinct day and neon streets, drifting and airborne crashes with strong car silhouettes. | admin: Igor set 9.5 on 2026-12-23 (bot score was 8.3)",
-      "checked_at": "2026-12-19",
-      "check_result": "working",
+      "checked_at": "2027-01-01",
+      "check_result": "timeout",
       "added_at": "2026-12-19",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19"
@@ -70091,8 +70172,8 @@
       "screenshot_path": "videos/alien-breach.jpg",
       "screenshot_score": 8.3,
       "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Distinctive orbital opening, detailed greenhouse and corridors, readable first-person weapon and lighting.",
-      "checked_at": "2026-12-23",
-      "check_result": "working",
+      "checked_at": "2027-01-01",
+      "check_result": "broken",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "engine": "Three.js",
@@ -70281,8 +70362,8 @@
       "screenshot_path": "videos/feeling-free.jpg",
       "screenshot_score": 7.1,
       "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. The blue shadows, sunlit castle and green hillside frame the small cyclist clearly. The route looks similar throughout the clip.",
-      "checked_at": "2026-12-23",
-      "check_result": "working",
+      "checked_at": "2027-01-01",
+      "check_result": "timeout",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "engine": "Three.js",
@@ -78006,10 +78087,149 @@
       "screenshot_path": "screenshots/cloud-surfer-1.jpg",
       "screenshot_score_notes": "Rated from all 5 gameplay screenshots. Readable distance counter and warm sunset lighting. The distant scenery stays soft and the sponsor panel takes up space.",
       "added_at": "2026-12-30T21:06:33.847705Z"
+    },
+    {
+      "id": "firefly-jar",
+      "title": "Firefly Jar",
+      "description": "Catch twenty fireflies in a glass jar before dark, then let them go in a meadow behind the house.",
+      "play_url": "https://starknightt.github.io/firefly-jar/",
+      "source_url": "https://github.com/StarKnightt/firefly-jar",
+      "likes_source_url": "https://github.com/StarKnightt/firefly-jar",
+      "found_via": "GitHub",
+      "found_via_network": "github",
+      "author": "StarKnightt",
+      "remote_likes": 21,
+      "comments": [],
+      "likes_source": "github",
+      "likes_checked": "2027-01-01",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "fable-5.2",
+      "made_with_source": "https://github.com/StarKnightt/firefly-jar",
+      "model_attribution": {
+        "name": "Fable 5.2",
+        "url": "https://github.com/StarKnightt/firefly-jar",
+        "verified": true
+      },
+      "tags": [
+        "cozy",
+        "simulation"
+      ],
+      "screenshot_score": 8.2,
+      "checked_at": "2027-01-01",
+      "check_result": "working",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "video_source_url": "https://github.com/StarKnightt/firefly-jar/blob/763e0f9643f8cd7bddbb42449a98fe1713b0b4b7/trailer.mp4",
+      "video_path": "videos/firefly-jar.mp4",
+      "video_poster": "videos/firefly-jar.jpg",
+      "videos": [
+        {
+          "path": "videos/firefly-jar.mp4",
+          "source": "creator"
+        }
+      ],
+      "video_source": "creator",
+      "screenshot_path": "videos/firefly-jar.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Grass catches the low sunlight and the jar lights up as fireflies gather.",
+      "added_at": "2026-12-23T03:14:03.024085Z"
+    },
+    {
+      "id": "tiny-planet",
+      "title": "Tiny Planet",
+      "description": "Walk around a miniature globe, then take flight above its windmill and lighthouse as the village lights come on. Requires a keyboard and mouse.",
+      "play_url": "https://starknightt.github.io/tiny-planet/",
+      "source_url": "https://github.com/StarKnightt/tiny-planet",
+      "likes_source_url": "https://github.com/StarKnightt/tiny-planet",
+      "found_via": "GitHub",
+      "found_via_network": "github",
+      "author": "StarKnightt",
+      "remote_likes": 7,
+      "comments": [],
+      "likes_source": "github",
+      "likes_checked": "2027-01-01",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "fable-5.2",
+      "made_with_source": "https://github.com/StarKnightt/tiny-planet",
+      "model_attribution": {
+        "name": "Fable 5.2",
+        "url": "https://github.com/StarKnightt/tiny-planet",
+        "verified": true
+      },
+      "tags": [
+        "sandbox",
+        "cozy"
+      ],
+      "screenshot_score": 7.8,
+      "checked_at": "2027-01-01",
+      "check_result": "working",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "video_source_url": "https://github.com/StarKnightt/tiny-planet/blob/2700ef0ac483c139d56c05c0e0ca2a86b585d3e0/media/tiny-planet.gif",
+      "video_path": "videos/tiny-planet.mp4",
+      "video_poster": "videos/tiny-planet.jpg",
+      "videos": [
+        {
+          "path": "videos/tiny-planet.mp4",
+          "source": "creator"
+        }
+      ],
+      "video_source": "creator",
+      "screenshot_path": "videos/tiny-planet.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. The flyover shows the village layout, rounded clouds and shifting dusk light.",
+      "added_at": "2026-12-31T21:03:52.236707Z"
+    },
+    {
+      "id": "nine-lives-home",
+      "title": "Nine Lives Home",
+      "description": "A moving truck loses a box with an orange cat inside. Jump, climb and swipe through the city to get back to the family.",
+      "play_url": "https://starknightt.github.io/nine-lives-home/",
+      "source_url": "https://github.com/StarKnightt/nine-lives-home",
+      "likes_source_url": "https://github.com/StarKnightt/nine-lives-home",
+      "found_via": "GitHub",
+      "found_via_network": "github",
+      "author": "StarKnightt",
+      "remote_likes": 3,
+      "comments": [],
+      "likes_source": "github",
+      "likes_checked": "2027-01-01",
+      "browser_playable": true,
+      "iframe": true,
+      "made_with": "opus-5.6",
+      "made_with_source": "https://github.com/StarKnightt/nine-lives-home",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://github.com/StarKnightt/nine-lives-home",
+        "verified": true
+      },
+      "tags": [
+        "platformer",
+        "retro",
+        "rec"
+      ],
+      "screenshot_score": 8,
+      "checked_at": "2027-01-01",
+      "check_result": "working",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "video_path": "videos/nine-lives-home.mp4",
+      "video_poster": "videos/nine-lives-home.jpg",
+      "videos": [
+        {
+          "path": "videos/nine-lives-home.mp4",
+          "source": "self-recorded"
+        }
+      ],
+      "video_source": "self-recorded",
+      "screenshot_path": "videos/nine-lives-home.jpg",
+      "screenshot_score_notes": "Rated from multiple gameplay frames and the poster. Expressive cat sprites and pastel rooms, with clear platforms and small animated details.",
+      "video_note": "Local Chromium. Measured 15.10 distinct fps, played at 60 fps (3.97×).",
+      "added_at": "2026-12-30T21:06:33.847705Z"
     }
   ],
   "totals": {
-    "count": 979,
+    "count": 982,
     "made_with": {
       "unknown": 420,
       "opus-5.5": 346,
@@ -78018,8 +78238,8 @@
       "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 2,
-      "opus-5.6": 35,
-      "fable-5.2": 3,
+      "opus-5.6": 36,
+      "fable-5.2": 5,
       "fable-5.1": 1,
       "fable": 1
     }
