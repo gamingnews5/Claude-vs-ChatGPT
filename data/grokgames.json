@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "scoring_rubric": "screenshot_score 1-10: visual clarity, composition, how well the still shows the game, production polish. NOT gameplay quality.",
   "games": [
     {
@@ -79106,10 +79106,103 @@
       ],
       "creator_video_original_reported_duration_ms": 19000,
       "creator_media_rendition_note": "Official separate 720p video-only AVC DASH adaptation; source original JSON reports 1080p and 19s. No audio adaptation acquired."
+    },
+    {
+      "id": "rj-13-auto",
+      "title": "RJ 13 AUTO",
+      "author": "Nishkam Bhatia",
+      "play_url": "https://nishtek.in/rj13/",
+      "source_url": "https://nishtek.in/blog/3d-city-game-with-claude/",
+      "likes_source_url": "https://nishtek.in/blog/3d-city-game-with-claude/",
+      "published_at": "2026-12-27",
+      "made_with": "opus-5.6",
+      "model_attribution": {
+        "name": "Claude Opus 5.6",
+        "url": "https://nishtek.in/blog/3d-city-game-with-claude/",
+        "verified": true
+      },
+      "media_provenance": "creator-original-explicitly-silent-gameplay-montage-converted-to-silent-preview",
+      "creator_verified": true,
+      "local_play_unverified": true,
+      "check_result": "local_play_unverified",
+      "creator_video_metadata_verified": true,
+      "creator_video_content_reviewed": true,
+      "creator_video_post_url": "https://nishtek.in/blog/3d-city-game-with-claude/",
+      "creator_media_format": "video",
+      "creator_video_link_url": "https://nishtek.in/blog/3d-city-game-with-claude/media/rj13-demo.mp4",
+      "creator_video_link_verified": true,
+      "creator_video_link_permitted": true,
+      "creator_video_duration_ms": 40500,
+      "creator_video_reported_dimensions": [
+        1024,
+        576
+      ],
+      "creator_media_sha256": "0aecffbecbcd9f2ead96de1338349ecf4a4300f54a509b7d97e3e822df8d16f6",
+      "creator_evidence_sha256": "3f33153561ee1538972ae4d6134851b37b9452ed1f687262643bc6352867ba86",
+      "screenshot_score": 8.7,
+      "creator_visual_score_verified": true,
+      "creator_visual_score_evidence_sha256": "d1b35212063f66dbb79dda0cbd061595d675c90fcbc978e009bee8cb2a789073",
+      "creator_visual_score_basis": "creator-video-stills",
+      "screenshot_score_notes": "Nine actual creator gameplay samples and the genuine one-second poster independently reviewed. Detailed consistent green-yellow auto-rickshaw, textured Indian railway streets, signage, street vendors, trees and traffic create a cohesive setting. Readable minimap, speed/gear, fare card, race placement/countdown, stunt rewards and weather communicate several gameplay modes. Repeated street framing and rival geometry, sparse stunt yard, simplified spectators, snow and lighting reduce polish. Edited creator montage, not uninterrupted or locally controlled gameplay.",
+      "mobile_support": "supported",
+      "actual_mobile_play_verified": false,
+      "mobile_evidence": "Creator documents touch controls and phone-sized interface screenshots (race/brake/steering). Creator reports desktop phone-size tests only; no physical mobile or local play verified.",
+      "description": "Drive an auto-rickshaw through Sri Ganganagar, pick up passengers, race rivals, try stunts and explore changing weather. Creator footage shows the free-run, fare, race and stunt modes; edited original gameplay preview, local play unverified. Creator documents keyboard and touch controls; physical phone performance unverified.",
+      "video_path": "videos/rj-13-auto.mp4",
+      "video_poster": "videos/rj-13-auto.jpg",
+      "screenshot_path": "videos/rj-13-auto.jpg",
+      "videos": [
+        {
+          "path": "videos/rj-13-auto.mp4",
+          "source": "creator"
+        }
+      ],
+      "video_source": "creator",
+      "video_source_url": "https://nishtek.in/blog/3d-city-game-with-claude/",
+      "video_note": "Original creator computer recording, explicitly silent and actually single H264 video with no audio. Contiguous 3–33s natural 900-frame source montage excerpt, H264 960×540 CRF28, 30s, q3 JPEG at 1s. Original edits remain; no local or physical device play.",
+      "platforms": [
+        "pc",
+        "mobile"
+      ],
+      "tags": [
+        "simulation",
+        "racing",
+        "3d",
+        "mobile",
+        "multiplayer"
+      ],
+      "iframe": false,
+      "iframe_block_reason": "Embedding unverified; use the documented playable creator link in a new tab.",
+      "actual_gameplay_verified": false,
+      "found_via": "verified original creator publication, separately acquired actual silent creator gameplay and official reachable initial game HTML",
+      "found_via_network": "creator-web",
+      "creator_evidence_catalog_sha256": "3d01be5a13b2de697eadf16acc071393b1da6b559397e280a888ad1dce64b6e8",
+      "creator_evidence_observed_utc": "2027-01-01T21:05:48.109071+00:00",
+      "added_at": "2027-01-01T21:05:48.109071Z",
+      "checked_at": "2027-01-02",
+      "creator_video_content_review_scope": "Nine actual source frames at 3,6,9,12,15,18,22,26,32 seconds; original 1215 decoded frame timeline, contiguous source frames90..989 actual 900-frame conversion, all-frame RGB and actual1s poster independently verified. Creator montage; no local/device testing.",
+      "creator_video_type": "creator-gameplay-video",
+      "creator_video_preview_duration_ms": 30000,
+      "creator_video_segment_ms": [
+        3000,
+        33000
+      ],
+      "creator_media_audio_streams": 0,
+      "creator_media_source_access": "verified original creator explicitly silent public MP4; actual one H264 video audio0",
+      "creator_media_receipt_sha256": "4fc3ccab869e2605e0a9ebe4f3d443d062ac6bd401f317316616fee99a2ee040",
+      "creator_media_poster_receipt_sha256": "e4959345ce963dc489c1f5e99dfb3693743fa8b5f7dd2c8059ec6e003918daa8",
+      "creator_media_stage_proof_sha256": "258c0b0b6b619264b77e448b7142a9a337674e3ca52549be9e96bf9d79f4f7fa",
+      "page_url": "https://nishtek.in/blog/3d-city-game-with-claude/",
+      "creator_original_sample_receipt_sha256": "2d0cc5cc418bc7ec2043f527f12f498dfe001ef872a27e8baeead431fef290d3",
+      "creator_source_first_exact_recorded_observation": "2027-01-01T21:05:48.109071+00:00",
+      "creator_source_date_precision": "day",
+      "creator_source_publication_note": "Creator article dated Dec 27 2026; updated Dec 28. Day precision only. Creator media last-modified is a transport observation, not a publication time.",
+      "creator_media_rendition_note": "Official original explicitly silent computer recording, not a separately recreated gameplay clip; original source40.5s 1024×576 video only; selected native source3–33s, preserve original edits and timing.",
+      "remote_likes_note": "Original creator blog has no verified comparable engagement; no likes invented."
     }
   ],
   "totals": {
-    "count": 994,
+    "count": 995,
     "made_with": {
       "unknown": 420,
       "opus-5.5": 346,
@@ -79118,7 +79211,7 @@
       "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 2,
-      "opus-5.6": 41,
+      "opus-5.6": 42,
       "fable-5.2": 6,
       "fable-5.1": 1,
       "fable": 1
