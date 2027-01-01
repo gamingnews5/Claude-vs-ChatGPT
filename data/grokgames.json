@@ -78596,7 +78596,7 @@
       "tags": [
         "simulation"
       ],
-      "media_provenance": "creator-original-post-link",
+      "media_provenance": "creator-original-owner-provided-silent-video-preview",
       "creator_verified": true,
       "local_play_unverified": true,
       "check_result": "local_play_unverified",
@@ -78635,7 +78635,10 @@
         33.0,
         48.0,
         63.0
-      ]
+      ],
+      "video_path": "videos/canggu-ride.mp4",
+      "video_poster": "videos/canggu-ride.jpg",
+      "screenshot_path": "videos/canggu-ride.jpg"
     },
     {
       "id": "breakwater-skyfall",
@@ -78658,7 +78661,7 @@
         "arcade",
         "shooter"
       ],
-      "media_provenance": "creator-original-post-link",
+      "media_provenance": "creator-original-owner-provided-silent-video-preview",
       "creator_verified": true,
       "local_play_unverified": true,
       "check_result": "local_play_unverified",
@@ -78697,7 +78700,10 @@
         36.011666667,
         51.011666667,
         66.011666667
-      ]
+      ],
+      "video_path": "videos/breakwater-skyfall.mp4",
+      "video_poster": "videos/breakwater-skyfall.jpg",
+      "screenshot_path": "videos/breakwater-skyfall.jpg"
     },
     {
       "id": "foxfire-dragon-run",
@@ -78720,7 +78726,7 @@
         "runner",
         "arcade"
       ],
-      "media_provenance": "creator-original-post-link",
+      "media_provenance": "creator-original-owner-provided-silent-video-preview",
       "creator_verified": true,
       "local_play_unverified": true,
       "check_result": "local_play_unverified",
@@ -78740,7 +78746,7 @@
       "creator_visual_score_verified": true,
       "creator_visual_score_evidence_sha256": "dfd592d96a4e9f258adb2804b4d23a79fc4c303319c1b6346e1aa681d95668d8",
       "creator_visual_score_basis": "creator-video-stills",
-      "screenshot_score_notes": "Independent 1–10 visual-only rating from five meaningful original creator-video frames: Distinctive scaled dragon path, fox silhouette, rings/fire hazards, water and Japanese/astral vistas. Repeated angular trees/rocks/water, glow obscures some path edges, simplified fox and no HUD. Local play and mobile support unverified.",
+      "screenshot_score_notes": "Independent 1–10 visual-only rating from five meaningful original creator-video frames: Distinctive scaled dragon path, fox silhouette, rings/fire hazards, water and Japanese/astral vistas. Repeated angular trees/rocks/water, glow obscures some path edges, simplified fox and no HUD. Local play and handheld compatibility unverified.",
       "mobile_support": "unknown",
       "mobile_evidence": "Official landing wrapper only; no verified touch controls or runtime.",
       "actual_mobile_play_verified": false,
@@ -78759,7 +78765,10 @@
         12.0,
         15.0,
         21.0
-      ]
+      ],
+      "video_path": "videos/foxfire-dragon-run.mp4",
+      "video_poster": "videos/foxfire-dragon-run.jpg",
+      "screenshot_path": "videos/foxfire-dragon-run.jpg"
     },
     {
       "id": "hard-dock-endurance",
@@ -78782,7 +78791,7 @@
         "simulation",
         "space"
       ],
-      "media_provenance": "creator-original-post-link",
+      "media_provenance": "creator-original-owner-provided-silent-video-preview",
       "creator_verified": true,
       "local_play_unverified": true,
       "check_result": "local_play_unverified",
@@ -78821,7 +78830,10 @@
         27.0,
         39.0,
         51.0
-      ]
+      ],
+      "video_path": "videos/hard-dock-endurance.mp4",
+      "video_poster": "videos/hard-dock-endurance.jpg",
+      "screenshot_path": "videos/hard-dock-endurance.jpg"
     },
     {
       "id": "suneater",
