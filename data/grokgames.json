@@ -75502,6 +75502,7 @@
         "verified": true
       },
       "tags": [
+        "mobile",
         "racing",
         "simulation"
       ],
@@ -75759,6 +75760,7 @@
         "verified": true
       },
       "tags": [
+        "mobile",
         "racing",
         "simulation"
       ],
@@ -76364,6 +76366,8 @@
         "verified": true
       },
       "tags": [
+        "mobile",
+        "mindblown-ai",
         "simulation",
         "racing"
       ],
@@ -78919,10 +78923,193 @@
       "creator_media_receipt_sha256": "2e538ee12c22e5912f74b2046588d88a4b7ce12edbca5b32af2a44cfef60e0cb",
       "creator_media_poster_receipt_sha256": "8bf876fc93f86753b5dce353ff14f48baf5d8abbae1a01b330aa29e273c2f804",
       "creator_media_stage_proof_sha256": "3f18e22094eca8de7d06e0831c9d37cc799819e03875565a4fccbb2ab4418427"
+    },
+    {
+      "id": "sublevel-07",
+      "title": "SUBLEVEL 07",
+      "author": "wquguru",
+      "play_url": "https://wquguru.github.io/fable52-fps-repro/demos/04-fps/",
+      "source_url": "https://github.com/wquguru/fable52-fps-repro",
+      "likes_source_url": "https://github.com/wquguru/fable52-fps-repro",
+      "published_at": "2026-11-10",
+      "made_with": "fable-5.2",
+      "model_attribution": {
+        "name": "Claude Fable 5.2",
+        "url": "https://github.com/wquguru/fable52-fps-repro",
+        "verified": true
+      },
+      "media_provenance": "creator-original-animated-gif-converted-to-silent-clip",
+      "creator_verified": true,
+      "local_play_unverified": true,
+      "check_result": "local_play_unverified",
+      "creator_video_metadata_verified": true,
+      "creator_video_content_reviewed": true,
+      "creator_video_post_url": "https://github.com/wquguru/fable52-fps-repro",
+      "creator_media_format": "animated-gif",
+      "creator_video_link_url": "https://raw.githubusercontent.com/wquguru/fable52-fps-repro/main/docs/demo.gif",
+      "creator_video_link_verified": true,
+      "creator_video_link_permitted": true,
+      "creator_video_duration_ms": 7000,
+      "creator_video_reported_dimensions": [
+        720,
+        405
+      ],
+      "creator_media_sha256": "65c5d786a28ea37c9d13be75fa8bb36a33887ff5efca0dcda8a0864082f391e9",
+      "creator_evidence_sha256": "1e43c504b25098ee9f299738fac522dbd4e5230431a7cf9bd39b4681bb603ca9",
+      "screenshot_score": 8.3,
+      "creator_visual_score_verified": true,
+      "creator_visual_score_evidence_sha256": "74b67821e3b02fd5979ed1b5bbf8f231517ee96716855ac0167ce7b1ea774618",
+      "creator_visual_score_basis": "creator-video-stills",
+      "screenshot_score_notes": "The pitted, cool-toned industrial concrete, wet reflective floor, orange lockdown practicals and overhead shafts produce a coherent atmosphere. Clear scope and persistent readable HUD. Across actual seven-second samples the wave remains 1/3, vitals 100→70→60, ammunition 23→7, wave markers fill and sentry-destroyed feedback appears. GIF palette banding and intense flashes sometimes obscure targets; initial narrow sight and pillar dominate framing. One room and seven seconds only, no complete wave or player input/device test. Six actual source frames and final real one-second poster independently reviewed.",
+      "mobile_support": "unknown",
+      "actual_mobile_play_verified": false,
+      "mobile_evidence": "Creator page documents keyboard/mouse; handheld compatibility unverified, no physical/local gameplay tested.",
+      "description": "Fight through a subterranean industrial facility, survive waves and destroy hostile sentries. Original creator seven-second gameplay GIF converted to a silent preview; local gameplay unverified. Keyboard and mouse documented; handheld compatibility unverified.",
+      "video_path": "videos/sublevel-07.mp4",
+      "video_poster": "videos/sublevel-07.jpg",
+      "screenshot_path": "videos/sublevel-07.jpg",
+      "videos": [
+        {
+          "path": "videos/sublevel-07.mp4",
+          "source": "creator"
+        }
+      ],
+      "video_source": "creator",
+      "video_source_url": "https://github.com/wquguru/fable52-fps-repro",
+      "video_note": "Original 70 distinct creator GIF frames at natural 10 fps, 7.0s; output H264720×406 with one even-height pad row and no audio. Actual BB q3 JPEG poster at 1.0s. No local-play or device compatibility proof.",
+      "platforms": [
+        "pc"
+      ],
+      "tags": [
+        "shooter",
+        "3d"
+      ],
+      "iframe": false,
+      "iframe_block_reason": "Embedding not verified; open documented playable link in new tab.",
+      "actual_gameplay_verified": false,
+      "found_via": "verified original creator publication, separate source motion and official reachable game page",
+      "found_via_network": "github",
+      "creator_evidence_catalog_sha256": "53347ae809baa836b897f7c215f1043ddf3a12bee8ed90a9ddd057900ca6d81b",
+      "creator_evidence_observed_utc": "2027-01-01T15:07:04.316099+00:00",
+      "added_at": "2027-01-01T15:07:04.316099Z",
+      "checked_at": "2027-01-01",
+      "creator_video_content_review_scope": "Six actual creator GIF frames 0.2/1.4/2.9/4.4/6.0/6.7s, all 70 original decoded frames/PTS independently verified; actual final poster 1.0s. One room and partial wave only; no local controls.",
+      "creator_video_type": "creator-gameplay-gif",
+      "creator_video_preview_duration_ms": 7000,
+      "creator_video_segment_ms": [
+        0,
+        7000
+      ],
+      "creator_media_audio_streams": 0,
+      "creator_media_source_access": "verified public exact creator silent animated GIF",
+      "creator_media_receipt_sha256": "ffd498686b9c465ca89489da5b3234a75c0260e8c740775ba298923ec4a8803d",
+      "creator_media_poster_receipt_sha256": "ffd498686b9c465ca89489da5b3234a75c0260e8c740775ba298923ec4a8803d",
+      "creator_media_stage_proof_sha256": "ffd498686b9c465ca89489da5b3234a75c0260e8c740775ba298923ec4a8803d",
+      "page_url": "https://github.com/wquguru/fable52-fps-repro",
+      "creator_first_known_source_observation_utc": "2027-01-01T15:07:04.316099+00:00",
+      "creator_source_date_precision": "day",
+      "creator_source_publication_note": "Creator-authored original dated November 10, 2026, day precision only."
+    },
+    {
+      "id": "apex-aeterna",
+      "title": "Apex Aeterna",
+      "author": "sharkymcstevenson2",
+      "play_url": "https://tesana.com/game/apex-aeterna/play",
+      "source_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yrwayx/my_first_opus_56_game_blown_away_by_its_graphics/",
+      "likes_source_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yrwayx/my_first_opus_56_game_blown_away_by_its_graphics/",
+      "published_at": "2026-12-23T15:39:26Z",
+      "made_with": "opus-5.6",
+      "model_attribution": {
+        "name": "Claude Opus 5.6",
+        "url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yrwayx/my_first_opus_56_game_blown_away_by_its_graphics/",
+        "verified": true
+      },
+      "media_provenance": "creator-public-video-only-dash-rendition-converted-to-silent-clip",
+      "creator_verified": true,
+      "local_play_unverified": true,
+      "check_result": "local_play_unverified",
+      "creator_video_metadata_verified": true,
+      "creator_video_content_reviewed": true,
+      "creator_video_post_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yrwayx/my_first_opus_56_game_blown_away_by_its_graphics/",
+      "creator_media_format": "video",
+      "creator_video_link_url": "https://v.redd.it/mwtp2g3svb9i1/CMAF_720.mp4",
+      "creator_video_link_verified": true,
+      "creator_video_link_permitted": true,
+      "creator_video_duration_ms": 19667,
+      "creator_video_reported_dimensions": [
+        1280,
+        720
+      ],
+      "creator_media_sha256": "5637d4972f401dfe00f879a6a3cfb58b51476892fb7f5874194361ddbf8ff202",
+      "creator_evidence_sha256": "49f8e4ad06187b8cab0111ecf9034e86425e66e91a0f3e0e94a32aba25fc99f6",
+      "screenshot_score": 8.4,
+      "creator_visual_score_verified": true,
+      "creator_visual_score_evidence_sha256": "74b67821e3b02fd5979ed1b5bbf8f231517ee96716855ac0167ce7b1ea774618",
+      "creator_visual_score_basis": "creator-video-stills",
+      "screenshot_score_notes": "Actual HUD-gameplay shots showcase varied sci-fi combat racer silhouettes, cold ice/aurora and warm desert landscapes, striking planetary framing, coherent snow and dust trails and readable speed, rank, route, nitro/drift and interaction cues. Effects sometimes obscure vehicle contact and broad terrain is repetitive. HUD timers and track change prove an edited gameplay montage, not a continuous race; no full race or controls/device test. HUD-free 0/1/3/19.5-second cinematic samples excluded from core score. Actual representative 1.0s poster separately verified.",
+      "mobile_support": "supported",
+      "actual_mobile_play_verified": false,
+      "mobile_evidence": "Official game listing documents keyboard, gamepad and touch controls; no physical device or local gameplay tested.",
+      "description": "Race futuristic combat vehicles across icy and desert tracks, drift through corners and use nitro and items. Original edited creator gameplay highlights; local gameplay unverified. Creator documents keyboard, gamepad and touch controls, not physically tested.",
+      "video_path": "videos/apex-aeterna.mp4",
+      "video_poster": "videos/apex-aeterna.jpg",
+      "screenshot_path": "videos/apex-aeterna.jpg",
+      "videos": [
+        {
+          "path": "videos/apex-aeterna.mp4",
+          "source": "creator"
+        }
+      ],
+      "video_source": "creator",
+      "video_source_url": "https://www.reddit.com/r/ClaudeGameDev/comments/1yrwayx/my_first_opus_56_game_blown_away_by_its_graphics/",
+      "video_note": "Exact public separate video-only creator rendition, original 590 native 30Hz frames. Retained original HUD-visible frames 134–518 inclusive (4.4667–17.3s), 385 natural chronological frames at 30Hz, genuine 960×540 silent H264 preview with no upscaling/forced rate; real BB q3 poster at final preview 1s (source frame164). Creator montage edits preserved; no complete race/local controls or actual device test.",
+      "platforms": [
+        "pc",
+        "mobile"
+      ],
+      "tags": [
+        "racing",
+        "3d",
+        "mobile"
+      ],
+      "iframe": false,
+      "iframe_block_reason": "Embedding not verified; open documented playable link in new tab.",
+      "actual_gameplay_verified": false,
+      "found_via": "verified original creator publication, separate source motion and official reachable game page",
+      "found_via_network": "reddit",
+      "creator_evidence_catalog_sha256": "53347ae809baa836b897f7c215f1043ddf3a12bee8ed90a9ddd057900ca6d81b",
+      "creator_evidence_observed_utc": "2027-01-01T15:12:01.021238+00:00",
+      "added_at": "2027-01-01T15:12:01.021238Z",
+      "checked_at": "2027-01-01",
+      "creator_video_content_review_scope": "Eight original native frames, actual HUD gameplay at6/10/14/17s used for visual score, HUD-free cinema0/1/3/19.5s excluded; five actual boundary samples and final real 1s poster; all385 output frames independently timed and source correspondence separately checked.",
+      "creator_video_type": "creator-gameplay-video",
+      "creator_video_preview_duration_ms": 12833,
+      "creator_video_segment_ms": [
+        4467,
+        17300
+      ],
+      "creator_media_audio_streams": 0,
+      "creator_media_source_access": "verified public exact official video-only DASH adaptation, no audio adaptation acquired",
+      "creator_media_receipt_sha256": "60f25caf9d09a067bf80b9919bd52675d8bb930916ede7d7ef0a78efe9aad2ff",
+      "creator_media_poster_receipt_sha256": "60f25caf9d09a067bf80b9919bd52675d8bb930916ede7d7ef0a78efe9aad2ff",
+      "creator_media_stage_proof_sha256": "60f25caf9d09a067bf80b9919bd52675d8bb930916ede7d7ef0a78efe9aad2ff",
+      "page_url": "https://tesana.com/game/apex-aeterna",
+      "creator_original_sample_receipt_sha256": "0e7300d4a790748f35312b16ffdc4055da2e35d50876fd9654074278b3c1191c",
+      "creator_source_first_exact_recorded_observation": "Independent official manifest request start; earlier source post inspection exact second unavailable.",
+      "likes_source": "reddit",
+      "remote_likes": 582,
+      "remote_likes_note": "Original Reddit post public ups/score 582; not X likes.",
+      "creator_source_publication_note": "Exact original Reddit t3 created_utc=1798040366.0.",
+      "creator_video_original_reported_dimensions": [
+        1920,
+        1080
+      ],
+      "creator_video_original_reported_duration_ms": 19000,
+      "creator_media_rendition_note": "Official separate 720p video-only AVC DASH adaptation; source original JSON reports 1080p and 19s. No audio adaptation acquired."
     }
   ],
   "totals": {
-    "count": 992,
+    "count": 994,
     "made_with": {
       "unknown": 420,
       "opus-5.5": 346,
@@ -78931,8 +79118,8 @@
       "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 2,
-      "opus-5.6": 40,
-      "fable-5.2": 5,
+      "opus-5.6": 41,
+      "fable-5.2": 6,
       "fable-5.1": 1,
       "fable": 1
     }
