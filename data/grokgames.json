@@ -87204,23 +87204,735 @@
       ],
       "added_at": "2026-12-23T03:12:53.154400Z",
       "published_at": "2026-12-21T19:49:17.201Z"
+    },
+    {
+      "id": "mayday",
+      "title": "MAYDAY",
+      "author": "_MaxBlade",
+      "x_handle": "_MaxBlade",
+      "description": "Trade fire across the decks, cabins and corridors of a luxury ship.",
+      "play_url": "https://opengame.io/g/28kxsjz3pg",
+      "source_url": "https://x.com/_MaxBlade/status/2139032396557115703",
+      "likes_source_url": "https://x.com/_MaxBlade/status/2139032396557115703",
+      "likes_source": "x",
+      "remote_likes": 12220,
+      "likes_checked": "2027-01-02",
+      "made_with": "grok-5",
+      "model_attribution": {
+        "name": "Grok 5",
+        "url": "https://x.com/_MaxBlade/status/2139032396557115703",
+        "verified": true
+      },
+      "found_via_network": "opengame",
+      "found_via": "OpenGame and creator post",
+      "browser_playable": true,
+      "iframe": false,
+      "tags": [
+        "shooter",
+        "multiplayer"
+      ],
+      "platforms": [
+        "desktop"
+      ],
+      "comments": [
+        {
+          "author": "_MaxBlade",
+          "text": "you can play the whole game here! https://opengame.io/g/28kxsjz3pg",
+          "url": "https://x.com/_MaxBlade/status/2139036633307791670"
+        }
+      ],
+      "comment_count": 1037,
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator footage verified. No interactive playtest.",
+      "controls_evidence": "WASD builds the movement vector, with pointer lock for aiming. Desktop-only renderer setting.",
+      "screenshot_score": 9.1,
+      "screenshot_score_notes": "Reflections and distinct interior lighting keep firefights readable across decks. Familiar arena rules. Weighted inputs 35/25/15/15/10 — graphics 9.4, gameplay 9.1, creativity 7.8, popularity 10, production 9.1.",
+      "video_path": "videos/mayday.mp4",
+      "video_poster": "videos/mayday.jpg",
+      "screenshot_path": "videos/mayday.jpg",
+      "video_source": "opengame",
+      "video_source_url": "https://opengame.io/g/28kxsjz3pg",
+      "videos": [
+        {
+          "path": "videos/mayday.mp4",
+          "poster": "videos/mayday.jpg",
+          "source": "opengame",
+          "url": "https://opengame.io/g/28kxsjz3pg"
+        }
+      ],
+      "added_at": "2027-01-02T09:18:17.781753Z",
+      "published_at": "2027-01-01T16:13:59.296Z"
+    },
+    {
+      "id": "echoes-of-the-fallen",
+      "title": "Echoes of the Fallen",
+      "author": "CreateMeAGame",
+      "x_handle": "CreateMeAGame",
+      "description": "Switch between the Present and the Echo to solve three puzzles and expose the Warden’s core.",
+      "play_url": "https://createmeagame.com/g/game-d1e70c3c-a18c?v=2",
+      "source_url": "https://x.com/CreateMeAGame/status/2139301536341561767",
+      "likes_source_url": "https://x.com/CreateMeAGame/status/2139301536341561767",
+      "likes_source": "x",
+      "remote_likes": 74,
+      "likes_checked": "2027-01-02",
+      "made_with": "grok-5",
+      "model_attribution": {
+        "name": "Grok 5",
+        "url": "https://x.com/CreateMeAGame/status/2139301536341561767",
+        "verified": true
+      },
+      "found_via_network": "x",
+      "found_via": "Creator post",
+      "browser_playable": true,
+      "iframe": false,
+      "tags": [
+        "action",
+        "adventure",
+        "puzzle",
+        "mobile"
+      ],
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "comments": [],
+      "comment_count": 17,
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator footage verified. No interactive playtest.",
+      "controls_evidence": "Touch stick moves, tap triggers action and Shift changes realm. Warden weakness follows the active realm.",
+      "screenshot_score": 8.1,
+      "screenshot_score_notes": "Distinct realms, clear combat effects and a puzzle-to-boss progression. Crowded HUD in close fights. Weighted inputs 35/25/15/15/10 — graphics 8.9, gameplay 8.7, creativity 8.7, popularity 4.6877, production 8.5.",
+      "video_path": "videos/echoes-of-the-fallen.mp4",
+      "video_poster": "videos/echoes-of-the-fallen.jpg",
+      "screenshot_path": "videos/echoes-of-the-fallen.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/CreateMeAGame/status/2139301536341561767",
+      "videos": [
+        {
+          "path": "videos/echoes-of-the-fallen.mp4",
+          "poster": "videos/echoes-of-the-fallen.jpg",
+          "source": "x",
+          "url": "https://x.com/CreateMeAGame/status/2139301536341561767"
+        }
+      ],
+      "page_url": "https://createmeagame.com/media/game-d1e70c3c-a18c/2/game.html",
+      "added_at": "2027-01-02T12:16:38.347991Z",
+      "published_at": "2027-01-02T10:03:27.221Z"
+    },
+    {
+      "id": "fever-kipin",
+      "title": "FEVER",
+      "author": "aleksei_kipin",
+      "x_handle": "aleksei_kipin",
+      "description": "Follow a ringing phone into a first-person dream that keeps changing the rules.",
+      "play_url": "https://fever.kipin.xyz/",
+      "source_url": "https://x.com/aleksei_kipin/status/2139250068482076856",
+      "likes_source_url": "https://x.com/aleksei_kipin/status/2139250068482076856",
+      "likes_source": "x",
+      "remote_likes": 3,
+      "likes_checked": "2027-01-02",
+      "made_with": "astra",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/aleksei_kipin/status/2139250068482076856",
+        "verified": true
+      },
+      "found_via_network": "x",
+      "found_via": "Creator post",
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "adventure",
+        "arcade",
+        "mobile"
+      ],
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "comments": [],
+      "comment_count": 1,
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator footage verified. No interactive playtest.",
+      "controls_evidence": "Captured stick pointer moves the joystick and drag changes the view. Mini-game actions change with the scene.",
+      "screenshot_score": 7.6,
+      "screenshot_score_notes": "Strong graphic identity and surprising switches between arcade challenges. Fast cuts obscure a few goals. Weighted inputs 35/25/15/15/10 — graphics 8.7, gameplay 8.4, creativity 9.5, popularity 1.5051, production 8.2.",
+      "video_path": "videos/fever-kipin.mp4",
+      "video_poster": "videos/fever-kipin.jpg",
+      "screenshot_path": "videos/fever-kipin.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/aleksei_kipin/status/2139250068482076856",
+      "videos": [
+        {
+          "path": "videos/fever-kipin.mp4",
+          "poster": "videos/fever-kipin.jpg",
+          "source": "x",
+          "url": "https://x.com/aleksei_kipin/status/2139250068482076856"
+        }
+      ],
+      "added_at": "2027-01-02T12:00:57.281783Z",
+      "published_at": "2027-01-02T06:38:56.327Z"
+    },
+    {
+      "id": "watchmakers-garden",
+      "title": "Watchmaker’s Garden",
+      "author": "pradeepXkapoor",
+      "x_handle": "pradeepXkapoor",
+      "description": "Guide a small orb through a clockwork garden, vault between platforms and face its guardians.",
+      "play_url": "https://opengame.io/g/e4mtag63wv",
+      "source_url": "https://x.com/pradeepXkapoor/status/2135754408940163364",
+      "likes_source_url": "https://x.com/pradeepXkapoor/status/2135754408940163364",
+      "likes_source": "x",
+      "remote_likes": 14,
+      "likes_checked": "2027-01-02",
+      "made_with": "astra",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/pradeepXkapoor/status/2135754408940163364",
+        "verified": true
+      },
+      "found_via_network": "opengame",
+      "found_via": "OpenGame and creator post",
+      "browser_playable": true,
+      "iframe": false,
+      "tags": [
+        "platformer",
+        "adventure",
+        "mobile"
+      ],
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "comments": [],
+      "comment_count": 3,
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator footage verified. No interactive playtest.",
+      "controls_evidence": "Touch on the left half creates the movement stick. Jump, dive, cast and checkpoint logic in the inline game.",
+      "screenshot_score": 8.0,
+      "screenshot_score_notes": "Brass mechanisms and fabric paths give depth to the jumps. Several hazards and a visible boss encounter. Weighted inputs 35/25/15/15/10 — graphics 9.2, gameplay 8.8, creativity 8.6, popularity 2.9402, production 8.9.",
+      "video_path": "videos/watchmakers-garden.mp4",
+      "video_poster": "videos/watchmakers-garden.jpg",
+      "screenshot_path": "videos/watchmakers-garden.jpg",
+      "video_source": "opengame",
+      "video_source_url": "https://opengame.io/g/e4mtag63wv",
+      "videos": [
+        {
+          "path": "videos/watchmakers-garden.mp4",
+          "poster": "videos/watchmakers-garden.jpg",
+          "source": "opengame",
+          "url": "https://opengame.io/g/e4mtag63wv"
+        }
+      ],
+      "added_at": "2027-01-02T09:31:39.045922Z",
+      "published_at": "2026-12-23T15:08:26.146Z"
+    },
+    {
+      "id": "farline",
+      "title": "Farline",
+      "author": "ombrageplays",
+      "x_handle": "ombrageplays",
+      "description": "Slide, jump and chain boosts through seven parkour courses alone or against a friend.",
+      "play_url": "https://opengame.io/g/u3bmuyb2ti",
+      "source_url": "https://x.com/ombrageplays/status/2133922724364124357",
+      "likes_source_url": "https://x.com/ombrageplays/status/2133922724364124357",
+      "likes_source": "x",
+      "remote_likes": 161,
+      "likes_checked": "2027-01-02",
+      "made_with": "astra",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/ombrageplays/status/2133922724364124357",
+        "verified": true
+      },
+      "found_via_network": "opengame",
+      "found_via": "OpenGame and creator post",
+      "browser_playable": true,
+      "iframe": false,
+      "tags": [
+        "racing",
+        "platformer",
+        "multiplayer"
+      ],
+      "platforms": [
+        "desktop"
+      ],
+      "comments": [],
+      "comment_count": 15,
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator footage verified. No interactive playtest.",
+      "controls_evidence": "Keyboard movement, slide-jump timing, boost rings, sector checkpoints and finish timing. Desktop-only listing.",
+      "screenshot_score": 8.3,
+      "screenshot_score_notes": "Bright routes, clean silhouettes and distinct courses. Quick cuts shorten the view of continuous runs. Weighted inputs 35/25/15/15/10 — graphics 9.0, gameplay 8.7, creativity 8.3, popularity 5.5238, production 9.0.",
+      "video_path": "videos/farline.mp4",
+      "video_poster": "videos/farline.jpg",
+      "screenshot_path": "videos/farline.jpg",
+      "video_source": "opengame",
+      "video_source_url": "https://opengame.io/g/u3bmuyb2ti",
+      "videos": [
+        {
+          "path": "videos/farline.mp4",
+          "poster": "videos/farline.jpg",
+          "source": "opengame",
+          "url": "https://opengame.io/g/u3bmuyb2ti"
+        }
+      ],
+      "added_at": "2026-12-22T01:32:40.981027Z",
+      "published_at": "2026-12-18T13:49:58.512Z"
+    },
+    {
+      "id": "slipmas",
+      "title": "Slipmas",
+      "author": "Iceydivey",
+      "x_handle": "Iceydivey",
+      "description": "Snowboard through glowing voxel villages, duck under barriers and jump over obstacles.",
+      "play_url": "https://opengame.io/g/83i5j3m8j8",
+      "source_url": "https://x.com/Iceydivey/status/2136510758901137794",
+      "likes_source_url": "https://x.com/Iceydivey/status/2136510758901137794",
+      "likes_source": "x",
+      "remote_likes": 15,
+      "likes_checked": "2027-01-02",
+      "made_with": "astra",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/Iceydivey/status/2136510758901137794",
+        "verified": true
+      },
+      "found_via_network": "opengame",
+      "found_via": "OpenGame and creator post",
+      "browser_playable": true,
+      "iframe": false,
+      "tags": [
+        "runner",
+        "sports",
+        "mobile"
+      ],
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "comments": [],
+      "comment_count": 7,
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator footage verified. No interactive playtest.",
+      "controls_evidence": "In ride mode pointerdown tracks dragX and pointer movement steers. Jump and duck handlers change rider state.",
+      "screenshot_score": 7.6,
+      "screenshot_score_notes": "Colorful voxel villages and clear trick feedback. The repeated downhill lane layout limits variation. Weighted inputs 35/25/15/15/10 — graphics 8.6, gameplay 8.6, creativity 7.7, popularity 3.0103, production 8.3.",
+      "video_path": "videos/slipmas.mp4",
+      "video_poster": "videos/slipmas.jpg",
+      "screenshot_path": "videos/slipmas.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/Iceydivey/status/2136510758901137794",
+      "videos": [
+        {
+          "path": "videos/slipmas.mp4",
+          "poster": "videos/slipmas.jpg",
+          "source": "x",
+          "url": "https://x.com/Iceydivey/status/2136510758901137794"
+        }
+      ],
+      "added_at": "2027-01-02T13:56:26.037192Z",
+      "published_at": "2026-12-25T17:13:54.029Z"
+    },
+    {
+      "id": "yellow-shift",
+      "title": "Yellow Shift",
+      "author": "ektelligence",
+      "x_handle": "ektelligence",
+      "description": "Drive a yellow cab through Manhattan traffic against the clock.",
+      "play_url": "https://yellow-shift-nyc.vercel.app/",
+      "source_url": "https://x.com/ektelligence/status/2137914947170685301",
+      "likes_source_url": "https://x.com/ektelligence/status/2137914947170685301",
+      "likes_source": "x",
+      "remote_likes": 1115,
+      "likes_checked": "2027-01-02",
+      "made_with": "opus-5.6",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/ektelligence/status/2137914947170685301",
+        "verified": true
+      },
+      "found_via_network": "x",
+      "found_via": "Creator post",
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "driving",
+        "simulation",
+        "mobile"
+      ],
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "comments": [],
+      "comment_count": 111,
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator footage verified. No interactive playtest.",
+      "controls_evidence": "City JS routes captured data-input pointers to ArrowLeft, ArrowRight and Assist. Taxi steering, gas and braking.",
+      "screenshot_score": 8.8,
+      "screenshot_score_notes": "Wet pavement, storefront reflections and dense traffic frame a readable timed drive. Weighted inputs 35/25/15/15/10 — graphics 9.4, gameplay 8.9, creativity 8.1, popularity 7.6192, production 8.9.",
+      "video_path": "videos/yellow-shift.mp4",
+      "video_poster": "videos/yellow-shift.jpg",
+      "screenshot_path": "videos/yellow-shift.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/ektelligence/status/2137914947170685301",
+      "videos": [
+        {
+          "path": "videos/yellow-shift.mp4",
+          "poster": "videos/yellow-shift.jpg",
+          "source": "x",
+          "url": "https://x.com/ektelligence/status/2137914947170685301"
+        }
+      ],
+      "added_at": "2027-01-02T12:16:15.557978Z",
+      "published_at": "2026-12-29T14:13:38.601Z"
+    },
+    {
+      "id": "last-second",
+      "title": "Last Second",
+      "author": "HelloVyom",
+      "x_handle": "HelloVyom",
+      "description": "Aim and fire in free fall while steering a skydive.",
+      "play_url": "https://skydiveshot.vercel.app/",
+      "source_url": "https://x.com/HelloVyom/status/2138969674985750938",
+      "likes_source_url": "https://x.com/HelloVyom/status/2138969674985750938",
+      "likes_source": "x",
+      "remote_likes": 220,
+      "likes_checked": "2027-01-02",
+      "made_with": "opus-5.6",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/HelloVyom/status/2138969674985750938",
+        "verified": true
+      },
+      "found_via_network": "x",
+      "found_via": "Creator post",
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "shooter",
+        "action",
+        "mobile"
+      ],
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "comments": [],
+      "comment_count": 135,
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator footage verified. No interactive playtest.",
+      "controls_evidence": "Jump and airspeed simulation with a touch fire button, drag aim and tuck.",
+      "screenshot_score": 8.2,
+      "screenshot_score_notes": "The aerial targets and changing fall speed create an unusual challenge. Distant opponents can be hard to see. Weighted inputs 35/25/15/15/10 — graphics 8.6, gameplay 8.6, creativity 8.9, popularity 5.861, production 8.1.",
+      "video_path": "videos/last-second.mp4",
+      "video_poster": "videos/last-second.jpg",
+      "screenshot_path": "videos/last-second.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/HelloVyom/status/2138969674985750938",
+      "videos": [
+        {
+          "path": "videos/last-second.mp4",
+          "poster": "videos/last-second.jpg",
+          "source": "x",
+          "url": "https://x.com/HelloVyom/status/2138969674985750938"
+        }
+      ],
+      "added_at": "2027-01-02T12:16:15.557978Z",
+      "published_at": "2027-01-01T12:04:45.308Z"
+    },
+    {
+      "id": "blossom-moto",
+      "title": "Blossom Moto",
+      "author": "SnooptyX",
+      "x_handle": "SnooptyX",
+      "description": "Balance throttle, clutch and brakes on a mountain motocross course lined with cherry blossoms.",
+      "play_url": "https://snooptyx.dev/moto",
+      "source_url": "https://x.com/SnooptyX/status/2139075388332732684",
+      "likes_source_url": "https://x.com/SnooptyX/status/2139075388332732684",
+      "likes_source": "x",
+      "remote_likes": 93,
+      "likes_checked": "2027-01-02",
+      "made_with": "opus-5.6",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/SnooptyX/status/2139075388332732684",
+        "verified": true
+      },
+      "found_via_network": "x",
+      "found_via": "Creator post",
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "racing",
+        "sports"
+      ],
+      "platforms": [
+        "desktop"
+      ],
+      "comments": [],
+      "comment_count": 17,
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator footage verified. No interactive playtest.",
+      "controls_evidence": "Ride code computes suspension, throttle, clutch, gear and brake. Phone gate in loader. Desktop only.",
+      "screenshot_score": 8.3,
+      "screenshot_score_notes": "Low sunlight picks out the bike and ramps. Clear suspension movement and different track elevations. Weighted inputs 35/25/15/15/10 — graphics 9.3, gameplay 8.9, creativity 8.1, popularity 4.9328, production 8.8.",
+      "video_path": "videos/blossom-moto.mp4",
+      "video_poster": "videos/blossom-moto.jpg",
+      "screenshot_path": "videos/blossom-moto.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/SnooptyX/status/2139075388332732684",
+      "videos": [
+        {
+          "path": "videos/blossom-moto.mp4",
+          "poster": "videos/blossom-moto.jpg",
+          "source": "x",
+          "url": "https://x.com/SnooptyX/status/2139075388332732684"
+        }
+      ],
+      "added_at": "2027-01-02T12:16:15.557978Z",
+      "published_at": "2027-01-01T19:04:49.334Z"
+    },
+    {
+      "id": "lights-of-ventosa",
+      "title": "The Lights of Ventosa",
+      "author": "themarkvasilyev",
+      "x_handle": "themarkvasilyev",
+      "description": "Fly through cloud layers and manage the aircraft’s systems on approach to the runway.",
+      "play_url": "https://flight-simulator-game.antonmos25.workers.dev/",
+      "source_url": "https://x.com/themarkvasilyev/status/2137245136199299261",
+      "likes_source_url": "https://x.com/themarkvasilyev/status/2137245136199299261",
+      "likes_source": "x",
+      "remote_likes": 657,
+      "likes_checked": "2027-01-02",
+      "made_with": "opus-5.6",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/themarkvasilyev/status/2137245136199299261",
+        "verified": true
+      },
+      "found_via_network": "x",
+      "found_via": "Creator post",
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "simulation"
+      ],
+      "platforms": [
+        "desktop"
+      ],
+      "comments": [],
+      "comment_count": 27,
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator footage verified. No interactive playtest.",
+      "controls_evidence": "Flight gravity, gear, hydraulics and failures. Touchpad label refers to gamepad mapping, no verified touch flight controls.",
+      "screenshot_score": 8.4,
+      "screenshot_score_notes": "Detailed instruments, night lighting and layered clouds. Exterior shots leave less time to follow the controls. Weighted inputs 35/25/15/15/10 — graphics 9.2, gameplay 8.1, creativity 8.0, popularity 7.0456, production 9.1.",
+      "video_path": "videos/lights-of-ventosa.mp4",
+      "video_poster": "videos/lights-of-ventosa.jpg",
+      "screenshot_path": "videos/lights-of-ventosa.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/themarkvasilyev/status/2137245136199299261",
+      "videos": [
+        {
+          "path": "videos/lights-of-ventosa.mp4",
+          "poster": "videos/lights-of-ventosa.jpg",
+          "source": "x",
+          "url": "https://x.com/themarkvasilyev/status/2137245136199299261"
+        }
+      ],
+      "added_at": "2026-12-27T21:10:18.426414Z",
+      "published_at": "2026-12-27T17:52:03.221Z"
+    },
+    {
+      "id": "apex-torque",
+      "title": "Apex Torque",
+      "author": "beingsalluu",
+      "x_handle": "beingsalluu",
+      "description": "Race through neon streets, desert canyons and snow. Use the handbrake to drift through corners.",
+      "play_url": "https://apex-torque.alpine-run.workers.dev/",
+      "source_url": "https://x.com/beingsalluu/status/2139189751442010543",
+      "likes_source_url": "https://x.com/beingsalluu/status/2139189751442010543",
+      "likes_source": "x",
+      "remote_likes": 32,
+      "likes_checked": "2027-01-02",
+      "made_with": "opus-5.6",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/beingsalluu/status/2139189751442010543",
+        "verified": true
+      },
+      "found_via_network": "x",
+      "found_via": "Creator post",
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "racing",
+        "mobile"
+      ],
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "comments": [],
+      "comment_count": 10,
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator footage verified. No interactive playtest.",
+      "controls_evidence": "Pointer controls set steering, brake and handbrake states through data-t handlers. Drift scoring and damage.",
+      "screenshot_score": 7.7,
+      "screenshot_score_notes": "Lighting and surfaces distinguish the tracks. Several cars and views support a familiar race loop. Weighted inputs 35/25/15/15/10 — graphics 8.7, gameplay 8.5, creativity 7.4, popularity 3.7963, production 8.6.",
+      "video_path": "videos/apex-torque.mp4",
+      "video_poster": "videos/apex-torque.jpg",
+      "screenshot_path": "videos/apex-torque.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/beingsalluu/status/2139189751442010543",
+      "videos": [
+        {
+          "path": "videos/apex-torque.mp4",
+          "poster": "videos/apex-torque.jpg",
+          "source": "x",
+          "url": "https://x.com/beingsalluu/status/2139189751442010543"
+        }
+      ],
+      "added_at": "2027-01-02T12:16:15.557978Z",
+      "published_at": "2027-01-02T02:39:15.624Z"
+    },
+    {
+      "id": "streif-downhill",
+      "title": "Streif Downhill",
+      "author": "derechtemilan",
+      "x_handle": "derechtemilan",
+      "description": "Take a first-person ski run down the Streif, tucking for speed and braking into turns.",
+      "play_url": "https://downhill-streif.vercel.app",
+      "source_url": "https://x.com/derechtemilan/status/2134269402262761537",
+      "likes_source_url": "https://x.com/derechtemilan/status/2134269402262761537",
+      "likes_source": "x",
+      "remote_likes": 3,
+      "likes_checked": "2027-01-02",
+      "made_with": "astra",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/derechtemilan/status/2134269402262761537",
+        "verified": true
+      },
+      "found_via_network": "x",
+      "found_via": "Creator post",
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "sports",
+        "racing"
+      ],
+      "platforms": [
+        "desktop"
+      ],
+      "comments": [],
+      "comment_count": 2,
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator footage verified. No interactive playtest.",
+      "controls_evidence": "Race speed, tuck, braking and jump simulation. No conclusive touch steering",
+      "screenshot_score": 7.2,
+      "screenshot_score_notes": "Convincing snow, tree shadows and speed cues. The short run shows limited progression. Weighted inputs 35/25/15/15/10 — graphics 8.5, gameplay 8.1, creativity 7.8, popularity 1.5051, production 7.8.",
+      "video_path": "videos/streif-downhill.mp4",
+      "video_poster": "videos/streif-downhill.jpg",
+      "screenshot_path": "videos/streif-downhill.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/derechtemilan/status/2134269402262761537",
+      "videos": [
+        {
+          "path": "videos/streif-downhill.mp4",
+          "poster": "videos/streif-downhill.jpg",
+          "source": "x",
+          "url": "https://x.com/derechtemilan/status/2134269402262761537"
+        }
+      ],
+      "added_at": "2026-12-22T01:30:09.704871Z",
+      "published_at": "2026-12-19T12:47:32.964Z"
+    },
+    {
+      "id": "sandwake-rider",
+      "title": "Sandwake Rider",
+      "author": "ggabrielmmm",
+      "x_handle": "ggabrielmmm",
+      "description": "Steer a giant worm across the dunes, boost and breach the sand to score.",
+      "play_url": "https://sandwake-rider.brzzy.chatgpt.site",
+      "source_url": "https://x.com/ggabrielmmm/status/2134325442324594825",
+      "likes_source_url": "https://x.com/ggabrielmmm/status/2134325442324594825",
+      "likes_source": "x",
+      "remote_likes": 3,
+      "likes_checked": "2027-01-02",
+      "made_with": "astra",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/ggabrielmmm/status/2134325442324594825",
+        "verified": true
+      },
+      "found_via_network": "x",
+      "found_via": "Creator post",
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "arcade",
+        "racing",
+        "mobile"
+      ],
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "comments": [],
+      "comment_count": 2,
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator footage verified. No interactive playtest.",
+      "controls_evidence": "Breach, boost and steering data-key handlers and scoring",
+      "screenshot_score": 7.5,
+      "screenshot_score_notes": "Strong sunset silhouettes, a distinct riding mechanic and readable boost timing. Similar scenery across the run. Weighted inputs 35/25/15/15/10 — graphics 8.4, gameplay 8.6, creativity 8.9, popularity 1.5051, production 8.1.",
+      "video_path": "videos/sandwake-rider.mp4",
+      "video_poster": "videos/sandwake-rider.jpg",
+      "screenshot_path": "videos/sandwake-rider.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/ggabrielmmm/status/2134325442324594825",
+      "videos": [
+        {
+          "path": "videos/sandwake-rider.mp4",
+          "poster": "videos/sandwake-rider.jpg",
+          "source": "x",
+          "url": "https://x.com/ggabrielmmm/status/2134325442324594825"
+        }
+      ],
+      "added_at": "2026-12-22T01:30:09.704871Z",
+      "published_at": "2026-12-19T16:30:13.956Z"
     }
   ],
   "totals": {
-    "count": 1097,
+    "count": 1110,
     "made_with": {
       "unknown": 447,
       "opus-5.5": 346,
-      "astra": 219,
+      "astra": 225,
       "sonnet-5.5": 12,
       "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 2,
-      "opus-5.6": 46,
+      "opus-5.6": 51,
       "fable-5.2": 6,
       "fable-5.1": 1,
       "fable": 1,
-      "grok-5": 3
+      "grok-5": 5
     }
   },
   "removed": [
