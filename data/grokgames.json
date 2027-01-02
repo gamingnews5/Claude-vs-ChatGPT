@@ -87262,7 +87262,8 @@
         }
       ],
       "added_at": "2027-01-02T09:18:17.781753Z",
-      "published_at": "2027-01-01T16:13:59.296Z"
+      "published_at": "2027-01-01T16:13:59.296Z",
+      "play_url_note": "OpenGame serves this build inside its own game page. Open that page to play."
     },
     {
       "id": "echoes-of-the-fallen",
@@ -87270,7 +87271,7 @@
       "author": "CreateMeAGame",
       "x_handle": "CreateMeAGame",
       "description": "Switch between the Present and the Echo to solve three puzzles and expose the Warden’s core.",
-      "play_url": "https://createmeagame.com/g/game-d1e70c3c-a18c?v=2",
+      "play_url": "https://createmeagame.com/media/game-d1e70c3c-a18c/2/game.html",
       "source_url": "https://x.com/CreateMeAGame/status/2139301536341561767",
       "likes_source_url": "https://x.com/CreateMeAGame/status/2139301536341561767",
       "likes_source": "x",
@@ -87317,7 +87318,7 @@
           "url": "https://x.com/CreateMeAGame/status/2139301536341561767"
         }
       ],
-      "page_url": "https://createmeagame.com/media/game-d1e70c3c-a18c/2/game.html",
+      "page_url": "https://createmeagame.com/g/game-d1e70c3c-a18c?v=2",
       "added_at": "2027-01-02T12:16:38.347991Z",
       "published_at": "2027-01-02T10:03:27.221Z"
     },
@@ -87429,7 +87430,8 @@
         }
       ],
       "added_at": "2027-01-02T09:31:39.045922Z",
-      "published_at": "2026-12-23T15:08:26.146Z"
+      "published_at": "2026-12-23T15:08:26.146Z",
+      "play_url_note": "OpenGame serves this build inside its own game page. Open that page to play."
     },
     {
       "id": "farline",
@@ -87483,7 +87485,8 @@
         }
       ],
       "added_at": "2026-12-22T01:32:40.981027Z",
-      "published_at": "2026-12-18T13:49:58.512Z"
+      "published_at": "2026-12-18T13:49:58.512Z",
+      "play_url_note": "OpenGame serves this build inside its own game page. Open that page to play."
     },
     {
       "id": "slipmas",
@@ -87538,7 +87541,8 @@
         }
       ],
       "added_at": "2027-01-02T13:56:26.037192Z",
-      "published_at": "2026-12-25T17:13:54.029Z"
+      "published_at": "2026-12-25T17:13:54.029Z",
+      "play_url_note": "OpenGame serves this build inside its own game page. Open that page to play."
     },
     {
       "id": "yellow-shift",
