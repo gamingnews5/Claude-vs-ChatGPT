@@ -86934,19 +86934,289 @@
       "creator_evidence_observed_utc": "2027-01-02T16:07:05.969037+07:00",
       "added_at": "2027-01-02T11:08:05Z",
       "checked_at": "2027-01-02"
+    },
+    {
+      "id": "hollybrook-open",
+      "title": "Hollybrook Open",
+      "author": "vib3coded",
+      "description": "Coach a pixel-art tennis final. Choose a serve, aim the next shot and challenge a call.",
+      "play_url": "https://hollybrook-open.coordinated-handball.workers.dev/",
+      "source_url": "https://x.com/vib3coded/status/2138983583339409439",
+      "likes_source_url": "https://x.com/vib3coded/status/2138983583339409439",
+      "likes_source": "x",
+      "remote_likes": 65,
+      "likes_checked": "2027-01-02",
+      "made_with": "astra",
+      "model_attribution": {
+        "name": "Astra 6.3",
+        "url": "https://x.com/vib3coded/status/2138983583339409439",
+        "verified": true
+      },
+      "found_via_network": "x",
+      "found_via": "Creator post",
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "sports",
+        "simulation",
+        "mobile"
+      ],
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "comments": [
+        {
+          "author": "vib3coded",
+          "text": "try it here:\nClaude Sonnet 5.6 https://claude.ai/artifact/U5YNSV5eMe3jffonYVCY3H\nGPT-6.3 Astra https://hollybrook-open.coordinated-handball.workers.dev",
+          "url": "https://x.com/vib3coded/status/2138983747618005198"
+        }
+      ],
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator media verified. No interactive playtest.",
+      "controls_evidence": "Court pointer release raycasts to H.ui.aim, plus touch-action none, serve direction and line challenges",
+      "screenshot_score": 8.0,
+      "screenshot_score_notes": "Multiple gameplay frames. Detailed island courts, changing surfaces and readable rallies. Coaching gives less direct control than playing each stroke. Weighted inputs 35/25/15/15/10 — graphics 8.9, visible gameplay 8.3, creativity 8.3, popularity 4.55, completeness 8.6.",
+      "comment_count": 37,
+      "x_handle": "vib3coded",
+      "video_path": "videos/hollybrook-open.mp4",
+      "video_poster": "videos/hollybrook-open.jpg",
+      "screenshot_path": "videos/hollybrook-open.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/vib3coded/status/2138983583339409439",
+      "videos": [
+        {
+          "path": "videos/hollybrook-open.mp4",
+          "poster": "videos/hollybrook-open.jpg",
+          "source": "x",
+          "url": "https://x.com/vib3coded/status/2138983583339409439"
+        }
+      ],
+      "added_at": "2027-01-02T09:26:43.309880Z",
+      "published_at": "2027-01-01T13:00:01.318Z"
+    },
+    {
+      "id": "chemist-survivors",
+      "title": "Chemist Survivors",
+      "author": "ChemistDeFi",
+      "description": "Dodge swarms, build an arsenal and bring down bosses across randomly chosen worlds.",
+      "play_url": "https://chemistdefi.com/games/chemist-quest-survivors/index.html",
+      "source_url": "https://x.com/ChemistDeFi/status/2138988687140462706",
+      "likes_source_url": "https://x.com/ChemistDeFi/status/2138988687140462706",
+      "likes_source": "x",
+      "remote_likes": 193,
+      "likes_checked": "2027-01-02",
+      "made_with": "opus-5.6",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/ChemistDeFi/status/2138988687140462706",
+        "verified": true
+      },
+      "found_via_network": "x",
+      "found_via": "Creator post",
+      "browser_playable": true,
+      "iframe": false,
+      "tags": [
+        "action",
+        "survival",
+        "mobile"
+      ],
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "comments": [],
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator media verified. No interactive playtest.",
+      "controls_evidence": "Virtual movement stick, dashBtn and skBtns pointer handlers map to dash and skill actions",
+      "screenshot_score": 8.1,
+      "screenshot_score_notes": "Multiple gameplay frames. Bright impact effects and a broad range of enemies and upgrades. Busy fights occasionally hide the player. Weighted inputs 35/25/15/15/10 — graphics 8.6, visible gameplay 8.4, creativity 8.2, popularity 5.72, completeness 8.9.",
+      "page_url": "https://chemistdefi.com/games/chemist-quest-survivors",
+      "comment_count": 66,
+      "x_handle": "ChemistDeFi",
+      "video_path": "videos/chemist-survivors.mp4",
+      "video_poster": "videos/chemist-survivors.jpg",
+      "screenshot_path": "videos/chemist-survivors.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/ChemistDeFi/status/2138988687140462706",
+      "videos": [
+        {
+          "path": "videos/chemist-survivors.mp4",
+          "poster": "videos/chemist-survivors.jpg",
+          "source": "x",
+          "url": "https://x.com/ChemistDeFi/status/2138988687140462706"
+        }
+      ],
+      "added_at": "2027-01-02T09:12:47.435518Z"
+    },
+    {
+      "id": "slopwater-opus",
+      "title": "Slopwater",
+      "author": "theo",
+      "description": "Pilot a tiny submarine through dark water and search the ocean floor for giant creatures.",
+      "play_url": "https://games.tslop.org/slopwater-opus/",
+      "source_url": "https://x.com/theo/status/2135100311656366451",
+      "likes_source_url": "https://x.com/theo/status/2135100311656366451",
+      "likes_source": "x",
+      "remote_likes": 4040,
+      "likes_checked": "2027-01-02",
+      "made_with": "opus-5.6",
+      "model_attribution": {
+        "name": "Opus 5.6",
+        "url": "https://x.com/theo/status/2135100311656366451",
+        "verified": true
+      },
+      "found_via_network": "x",
+      "found_via": "Creator post",
+      "browser_playable": true,
+      "iframe": true,
+      "tags": [
+        "exploration",
+        "adventure"
+      ],
+      "platforms": [
+        "desktop"
+      ],
+      "comments": [
+        {
+          "author": "FletchPh",
+          "text": "@theo https://t.co/cLTazPmvRZ",
+          "url": "https://x.com/FletchPh/status/2135164783712469299"
+        },
+        {
+          "author": "RobertS96221145",
+          "text": "@theo Aside from the glitches, Opus 5.6 did a great job https://t.co/jyIa2cjtQr",
+          "url": "https://x.com/RobertS96221145/status/2135138214902108491"
+        },
+        {
+          "author": "jayypatel18",
+          "text": "@theo not the one to compare but this stopped my breath https://x.com/jayypatel18/status/2135015106996289988?a=HEEXL_DziDGHkeivyYU&s=46",
+          "url": "https://x.com/jayypatel18/status/2135134997564752061"
+        },
+        {
+          "author": "nftsasha",
+          "text": "@theo first slop I played longer than a few minutes\nI think the next bar is creating a full game, i.e. asking for game mechanics and a story/progression from start to end?\n\nwatching the eclipse with homies was cool tho https://t.co/UWnty2z0b1",
+          "url": "https://x.com/nftsasha/status/2135125991055917134"
+        },
+        {
+          "author": "Treynor87",
+          "text": "@theo @theo dude... wtf!?!?! This is insane! You've gotta make this a real game. A whole stop universe to explore. https://t.co/m8w9F339MO",
+          "url": "https://x.com/Treynor87/status/2135117765279355335"
+        },
+        {
+          "author": "leodasvinci",
+          "text": "@theo that's some good cloth sim https://t.co/asy3yME5yH",
+          "url": "https://x.com/leodasvinci/status/2135114427188007076"
+        },
+        {
+          "author": "theo",
+          "text": "If you want the unreal engine versions (will be linked on site soon)\n\n- Mac: https://files.tslop.org/2026/12/slopwater-opus-v1-2-macos-fd2258f5.zip (2.2 GB)\n- Windows: https://files.tslop.org/2026/12/slopwater-opus-v1-2-windows-19e6d45d.zip (3.4 GB)",
+          "url": "https://x.com/theo/status/2135107960305336396"
+        },
+        {
+          "author": "theo",
+          "text": "@D2KX_ @DoubleFine Oh shit! I thought it had a genuine novel creation there 😭 ty for sourcing this",
+          "url": "https://x.com/theo/status/2135107520280903842"
+        },
+        {
+          "author": "theo",
+          "text": "@80Kintsugi This took me 4 days of back and forth lmao",
+          "url": "https://x.com/theo/status/2135107249907568715"
+        },
+        {
+          "author": "robj3d3",
+          "text": "@theo Music is actually really good, sound effects still sound very Opussy",
+          "url": "https://x.com/robj3d3/status/2135106070075056320"
+        },
+        {
+          "author": "theo",
+          "text": "@notpronsh I would never take their money. In fact I actively try to give Unknown Worlds money lmao",
+          "url": "https://x.com/theo/status/2135104669584425002"
+        },
+        {
+          "author": "theo",
+          "text": "This is now playable at https://games.tslop.org/slopwater-opus/ in your browser. The trailer was made with the browser version.\n\nThe Unreal Engine 5.9 version is even better. Uploading now for MacOS and Windows.",
+          "url": "https://x.com/theo/status/2135104473207120158"
+        },
+        {
+          "author": "notpronsh",
+          "text": "@theo So when did the subnautica team hire you?",
+          "url": "https://x.com/notpronsh/status/2135103385657602102"
+        },
+        {
+          "author": "D2KX_",
+          "text": "@theo That lighthouse part is a straight rip from the recent @DoubleFine game Keeper @theo https://t.co/iN7hjyVJbJ",
+          "url": "https://x.com/D2KX_/status/2135102347361808435"
+        },
+        {
+          "author": "FarzadHayat",
+          "text": "@theo This made me cry a little",
+          "url": "https://x.com/FarzadHayat/status/2135102222413516878"
+        },
+        {
+          "author": "adonis_singh",
+          "text": "@theo this doesn't look that impr- https://t.co/ptJOk2zjwi",
+          "url": "https://x.com/adonis_singh/status/2135102074270704107"
+        },
+        {
+          "author": "80Kintsugi",
+          "text": "@theo Good grief. At least you didn't say you one shotted this.",
+          "url": "https://x.com/80Kintsugi/status/2135101963037720588"
+        },
+        {
+          "author": "kimmonismus",
+          "text": "@theo What the frick",
+          "url": "https://x.com/kimmonismus/status/2135101516604137503"
+        },
+        {
+          "author": "dwhitedesign",
+          "text": "@theo Slopfish became one of the best ways to test new models guys 🤣",
+          "url": "https://x.com/dwhitedesign/status/2135100728524095751"
+        },
+        {
+          "author": "bil0090",
+          "text": "@theo Is it better than 6.3 Astra? Like, comically better?\n\nYes/No",
+          "url": "https://x.com/bil0090/status/2135100582847242456"
+        }
+      ],
+      "checked_at": "2027-01-02",
+      "check_result": "working",
+      "check_note": "HTTP 200, game code and creator media verified. No interactive playtest.",
+      "controls_evidence": "WASD, mouse look, dive and surface transitions. No verified touch piloting",
+      "screenshot_score": 8.7,
+      "screenshot_score_notes": "Multiple gameplay frames. Underwater lighting and scale stand out. The creator trailer emphasizes exploration over objectives. Weighted inputs 35/25/15/15/10 — graphics 9.4, visible gameplay 7.8, creativity 8.7, popularity 9.02, completeness 8.5.",
+      "comment_count": 204,
+      "x_handle": "theo",
+      "video_path": "videos/slopwater-opus.mp4",
+      "video_poster": "videos/slopwater-opus.jpg",
+      "screenshot_path": "videos/slopwater-opus.jpg",
+      "video_source": "x",
+      "video_source_url": "https://x.com/theo/status/2135100311656366451",
+      "videos": [
+        {
+          "path": "videos/slopwater-opus.mp4",
+          "poster": "videos/slopwater-opus.jpg",
+          "source": "x",
+          "url": "https://x.com/theo/status/2135100311656366451"
+        }
+      ],
+      "added_at": "2026-12-23T03:12:53.154400Z",
+      "published_at": "2026-12-21T19:49:17.201Z"
     }
   ],
   "totals": {
-    "count": 1094,
+    "count": 1097,
     "made_with": {
       "unknown": 447,
       "opus-5.5": 346,
-      "astra": 218,
+      "astra": 219,
       "sonnet-5.5": 12,
       "uncertain": 7,
       "gemini-4-argon": 7,
       "gemini-neon": 2,
-      "opus-5.6": 44,
+      "opus-5.6": 46,
       "fable-5.2": 6,
       "fable-5.1": 1,
       "fable": 1,
